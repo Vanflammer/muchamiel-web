@@ -48,7 +48,7 @@ RESPONSES={
 SPEC={'Warrior':'arms','Paladin':'retribution','Hunter':'beast-mastery','Rogue':'subtlety','Priest':'shadow','Shaman':'enhancement','Mage':'frost','Druid':'feral'}
 def guide(slug,name,cls,color):
     plan,benefit,bg,gear=PLANS[cls]
-    body='<p class="eyebrow">WOW FOREVER · BETA · NIVEL 30</p><h1>'+E(name)+'</h1>'+p('26 puntos: 21 por nivel y 5 extras de Legacy. Cliente en inglés, explicaciones en español. Propuestas para probar en duelos, BGs y mundo abierto; no son un ranking de victorias ni todas las distribuciones matemáticamente posibles.')
+    body='<p class="eyebrow">WOW FOREVER · NIVEL 60</p><h1>'+E(name)+'</h1>'+p('51 puntos de talento a nivel 60. Cliente en inglés, explicaciones en español. Propuestas para probar en duelos, BGs y mundo abierto; no son un ranking de victorias ni todas las distribuciones matemáticamente posibles.')
     body+='<div class="quick">'+''.join(f'<a href="#{id}">{label}</a>' for id,label in [('inicio','Por qué macros'),('builds','Talentos'),('macros','Macros'),('duelos','Duelos'),('pvp','BGs y mundo'),('equipo','Equipo'),('fuentes','Fuentes')])+'<a href="../comunes/">Comunes y raciales</a></div>'
     body+=section('inicio','Qué mejoran las macros',p(benefit)+p('Sin estas macros tendrías que seleccionar un segundo objetivo, lanzar y volver al anterior. Con foco o mouseover reduces esos pasos y mantienes atención en posición, controles y recursos. No automatizan decisiones, no evitan el GCD ni saltan requisitos de equipo, rango o talentos.')+p(plan),True)
     builds=''
@@ -59,7 +59,7 @@ def guide(slug,name,cls,color):
             if a:content+='<p><strong>'+E(tree['name'])+':</strong> '+E('; '.join(f"{n} {rank}/{lookup[n]['max']}" for n,rank in a.items()))+'.</p>'
         content+=p(b['limits'])+'<a href="https://talentsforever.com/" target="_blank" rel="noopener noreferrer">Contrastar en el calculador Forever</a>'
         builds+=entry('B'+str(i),b['name'],content)
-    body+=section('builds','Tres builds de 26 puntos',p('Repartos comprobados contra filas, rangos y prerrequisitos del conjunto de datos de beta del 8/10/2026. Las opciones de apoyo y defensa tienen un papel específico; no son equivalentes en daño de duelo.')+builds)
+    body+=section('builds','Tres builds de 51 puntos',p('Repartos comprobados contra filas, rangos y prerrequisitos de los talentos actuales de Talents Forever. Las opciones de apoyo y defensa tienen un papel específico; no son equivalentes en daño de duelo.')+builds)
     macros=p('Crea una macro por bloque en /macro y elige el icono ?. Normal usa mouseover cuando el bloque lo indica; Shift usa foco y Alt te selecciona a ti en las curas. Si una tecla ya tiene otra acción asignada, revisa tus atajos. Usa solo los hechizos aprendidos y talentos de tu reparto.')
     for i,m in enumerate(MACROS[cls],1):macros+=entry('M'+str(i),m['title'],macro_block(m))
     body+=section('macros',str(len(MACROS[cls]))+' macros para copiar',macros)
@@ -72,13 +72,13 @@ def guide(slug,name,cls,color):
         duel+=entry('D-'+other,title,text)
     body+=section('duelos','Duelos contra las nueve clases',duel)
     body+=section('pvp','BGs y mundo abierto',p(bg)+p('En BG juega objetivos y coordina controles con el grupo. Antes de gastar una ruptura, distingue el control que debes romper del que puedes soportar. En mundo abierto revisa terreno, aliados y vías de retirada. Las reglas del torneo no se trasladan automáticamente a estos entornos.')+'<a href="../warlock/#reglas">Reglas y restricciones del torneo</a>')
-    body+=section('equipo','Equipo y referencia BiS',p(gear)+p('No se ofrece una lista de objetos como BiS universal de duelos: cambia con build, rivales y restricciones. La guía enlazada sirve para comparar mecánicas y equipo de nivel 30; su orientación de daño no determina por sí sola el mejor PvP.')+f'<a href="https://www.wowhead.com/forever/guide/classes/{slug}/{SPEC[cls]}/level-30-dps-overview" target="_blank" rel="noopener noreferrer">Wowhead Forever · {E(name)} nivel 30</a>')
+    body+=section('equipo','Equipo y referencia BiS',p(gear)+p('No se ofrece una lista de objetos como BiS universal de duelos: cambia con build, rivales y restricciones. La guía enlazada sirve para comparar mecánicas y equipo de nivel 60; su orientación de daño no determina por sí sola el mejor PvP.')+f'<a href="https://www.wowhead.com/forever/guide/classes/{slug}" target="_blank" rel="noopener noreferrer">Wowhead Forever · {E(name)}</a>')
     race_links=[]
     for faction,races in DATA['racials'].items():
         for race in races:
             if cls in race['classes']:race_links.append('<a href="../comunes/#race-'+re.sub('[^a-z0-9]+','-',race['race'].lower()).strip('-')+'">'+E(race['race'])+'</a>')
     body+=section('raciales','Raciales disponibles para esta clase','<div class="quick">'+''.join(race_links)+'</div>'+p('La raza del brujo de Muchamiel es Undead. Cada clase debe usar las raciales de su propia raza; no son botones disponibles para todo el mundo.'))
-    body+=section('fuentes','Fuentes y comprobación en la beta',p('Datos del calculador generados el 8/10/2026. Los hotfixes posteriores pueden cambiar requisitos o efectos. Se han comprobado los 26 puntos y las macros de hasta 255 caracteres; no se han ejecutado estas macros dentro del cliente.')+'<ul><li><a href="https://talentsforever.com/" target="_blank" rel="noopener noreferrer">Talents Forever · talentos, spellbooks y raciales</a>. Repartos y presentación adaptados; datos bajo <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</li><li><a href="https://news.blizzard.com/en-us/article/24304075/create-the-hero-you-want-to-be-in-world-of-warcraft-forever" target="_blank" rel="noopener noreferrer">Blizzard · clases y personalización en Forever</a>.</li><li><a href="https://raider.io/events/the-forever-open/rules-regulations-code-of-conduct" target="_blank" rel="noopener noreferrer">The Forever Open · reglas oficiales</a>.</li></ul>'+p('Antes de competir: prueba alcance, objetivo normal, foco, mouseover, modificadores, rangos aprendidos y talento requerido. Comprueba el tooltip actual de cada habilidad y verifica las restricciones con la organización.'))
+    body+=section('fuentes','Fuentes y comprobación en la beta',p('Datos del calculador generados el 8/10/2026. Los hotfixes posteriores pueden cambiar requisitos o efectos. Se han comprobado los 51 puntos y las macros de hasta 255 caracteres; no se han ejecutado estas macros dentro del cliente.')+'<ul><li><a href="https://talentsforever.com/" target="_blank" rel="noopener noreferrer">Talents Forever · talentos, spellbooks y raciales</a>. Repartos y presentación adaptados; datos bajo <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</li><li><a href="https://news.blizzard.com/en-us/article/24304075/create-the-hero-you-want-to-be-in-world-of-warcraft-forever" target="_blank" rel="noopener noreferrer">Blizzard · clases y personalización en Forever</a>.</li><li><a href="https://raider.io/events/the-forever-open/rules-regulations-code-of-conduct" target="_blank" rel="noopener noreferrer">The Forever Open · reglas oficiales</a>.</li></ul>'+p('Antes de competir: prueba alcance, objetivo normal, foco, mouseover, modificadores, rangos aprendidos y talento requerido. Comprueba el tooltip actual de cada habilidad y verifica las restricciones con la organización.'))
     write_page(slug,name,color,body)
 
 def common():
@@ -111,7 +111,7 @@ def package():
     instructions='''WOW FOREVER — COMUNIDAD DE MUCHAMIEL
 
 Entrada general con selector de las nueve clases, redes oficiales y metas de la comunidad.
-Guías PvP nivel 30: builds de 26 puntos, macros en inglés, duelos, BGs y mundo abierto.
+Guías de nivel 60: builds de 51 puntos, macros en inglés, duelos, BGs y mundo abierto.
 Incluye diez páginas de razas (Alianza/Horda) y calculadora de las nueve clases.
 La calculadora admite nivel máximo de 10 a 60 y entre 0 y 5 puntos de Legacy,
 muestra el nivel necesario del reparto y permite compartirlo por enlace.

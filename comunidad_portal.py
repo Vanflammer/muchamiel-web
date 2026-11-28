@@ -2166,7 +2166,7 @@ def run():
         print('AVISO, builds de ejemplo que no cuadran con los talentos nuevos:', errores)
     if actualizar_talentos.ULTIMO:
         actualizar_talentos.aplicar(actualizar_talentos.ULTIMO, base / 'calculadora' / 'index.html',
-                                    presets={c: b for c, b in BUILDS.items() if c != 'Warlock'}, con_fecha=False)
+                                    presets=dict(BUILDS), con_fecha=False)  # 28-11: 27 builds de 51 puntos (nivel 60), también las del Brujo
     shutil.rmtree(dist)
     shutil.copytree(base, dist)
     shutil.copyfile(dist / 'assets' / 'horde.png', dist / 'assets' / 'og.jpg')

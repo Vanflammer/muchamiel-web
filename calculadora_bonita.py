@@ -176,6 +176,7 @@ def patch_js(path):
     R = [
         ('let level=30,legacy=5,useLegacy=true,', 'let level=60,legacy=0,useLegacy=false,'),
         ("'Enlace copiado.'", "'Enlace copiado: pégalo en el chat.'"),
+        ("'Esta propuesta usa 26 puntos. Aumenta el nivel máximo o activa Legacy.'", "'Esta propuesta necesita más puntos de los que tienes. Sube el nivel máximo a 60.'"),  # 28-11: builds de 51 puntos
         ("localStorage.setItem('forever-talents-v1',", "localStorage.setItem('forever-talents-v2',"),
         ("const saved=JSON.parse(localStorage.getItem('forever-talents-v1')||'null');if(saved){Object.assign(cache,saved.cache||{});"
          "level=Math.max(10,Math.min(60,Number(saved.level)||30));legacy=Math.max(0,Math.min(5,Number(saved.legacy)||0));useLegacy=!!saved.useLegacy;",
@@ -191,13 +192,13 @@ def patch_js(path):
 
 def guide_links(s, slug, data):
     """Guía de cada clase: en cada build de ejemplo, botón que abre la calculadora con esa build cargada (Van, 15-10).
-    Son builds de 26 puntos: nivel 30 + 5 de Legado. Mismo formato de enlace que «Copiar enlace» de la calculadora."""
+    Son builds de 51 puntos: nivel 60 sin Legado (28-11). Mismo formato de enlace que «Copiar enlace» de la calculadora."""
     cls = next(c for c in data['classes'] if c['slug'] == slug)
     for i, b in enumerate(data['presets'].get(cls['key'], []), 1):
         m = re.search(rf'<details (?:class="entry" id="B{i}"|id="B{i}" class="entry")><summary>[^<]*</summary><div class="detail-body">', s)
         if not m:
             continue
         a = m[0]
-        h = urllib.parse.quote(json.dumps({'c': cls['key'], 'l': 30, 'g': 5, 'e': True, 'a': b['allocation']}, separators=(',', ':'), ensure_ascii=False), safe="!'()*-._~")
+        h = urllib.parse.quote(json.dumps({'c': cls['key'], 'l': 60, 'g': 0, 'e': False, 'a': b['allocation']}, separators=(',', ':'), ensure_ascii=False), safe="!'()*-._~")
         s = s.replace(a, a + f'<a class="btn calc-open" href="../calculadora/?class={slug}#{h}">Abrir en la calculadora con los puntos puestos</a>', 1)
     return s
