@@ -70,7 +70,7 @@ def mapa(g):
     if not g or not g.get('area_id'):
         return ''
     pin = f'<span class="m-pin" style="left:{g["x"]}%;top:{g["y"]}%"></span>' if g.get('x') is not None and g.get('y') is not None else ''
-    pie = (f'Entrada en {E(g.get("zona_en") or "")} ({g["x"]:.1f}, {g["y"]:.1f}).' if pin else f'{E(g.get("zona_en") or "")}: la entrada exacta aún no se ha publicado.')
+    pie = (f'Entrada en {E(g.get("zona_en") or "")} ({g["x"]:.1f}, {g["y"]:.1f}).' if pin else f'{E(g.get("zona_en") or "")}: aún no tenemos marcada la entrada exacta.')
     return (f'<figure class="m-mapa"><button type="button" class="m-mapa-btn" data-src="{MAPA.format("original", g["area_id"])}" aria-label="Ampliar el mapa">'
             f'<img src="{MAPA.format("zoom", g["area_id"])}" alt="" loading="lazy" width="772" height="515">{pin}<span class="m-lupa">⤢</span></button>'
             f'<figcaption>{pie} Pulsa el mapa para verlo en grande.</figcaption></figure>')
@@ -125,7 +125,7 @@ def pagina(m, todas, geo=None, bot=None):
                   else f'<div class="m-obj">{dentro}</div>')
         s += '</div><p class="fine">Pulsa un objeto para ver su ficha completa en Wowhead.</p>'
     else:
-        s += '<p class="m-aviso">El botín de esta mazmorra aún no se ha publicado. Lo añadiremos en cuanto Blizzard lo enseñe.</p>'
+        s += '<p class="m-aviso">Aún no tenemos el botín de esta mazmorra en la web. Lo añadiremos en cuanto lo comprobemos.</p>'
     if misiones:
         s += ('<div class="divider"><h2>Misiones</h2></div><table class="keys m-mis"><tr><th>Misión</th><td><strong>Facción</strong></td><td><strong>Dónde se recoge</strong></td></tr>'
               + ''.join(f'<tr><th>{E(x["nombre"])}</th><td><span class="{FACCION.get(x.get("faccion"), "fac-amb")}">{E(x.get("faccion") or "")}</span></td><td>{E(x.get("donde") or "")}</td></tr>' for x in misiones)

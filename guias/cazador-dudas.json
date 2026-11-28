@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "intro": {
-    "es": "Respuestas cortas a lo que más se pregunta del cazador en WoW Forever. Cada una lleva su estado: <b>forever</b> (Blizzard lo ha confirmado para el juego), <b>beta</b> (visto en la beta o en el cliente de la beta, que llegaba al nivel 30; puede cambiar) o <b>classic</b> (dato de WoW Classic que Forever no ha tocado, pero sin comprobar). Para la mascota en detalle, mira la guía de Mascotas; para talentos, rotación y builds, la guía del Cazador.",
-    "en": "Short answers to the most common Hunter questions in WoW Forever. Each one is tagged: <b>forever</b> (confirmed by Blizzard for the game), <b>beta</b> (seen in the beta or its client, which capped at level 30; it may change) or <b>classic</b> (WoW Classic info Forever hasn't touched, but not verified). For pets in depth see the Pets guide; for talents, rotation and builds, see the Hunter guide."
+    "es": "Respuestas cortas a lo que más se pregunta del cazador en WoW Forever. Cada una lleva su estado: <b>forever</b> (Blizzard lo ha confirmado para el juego), <b>beta</b> (visto en la beta o en los datos del juego; ningún arreglo desde el lanzamiento del 4-11 lo ha cambiado, pero Blizzard no lo ha confirmado por escrito) o <b>classic</b> (dato de WoW Classic que Forever no ha tocado, pero sin comprobar). Para la mascota en detalle, mira la guía de Mascotas; para talentos, rotación y builds, la guía del Cazador.",
+    "en": "Short answers to the most common Hunter questions in WoW Forever. Each one is tagged: <b>forever</b> (confirmed by Blizzard for the game), <b>beta</b> (seen in the beta or in the game data; no hotfix since the 4 November launch has changed it, but Blizzard hasn't confirmed it in writing) or <b>classic</b> (WoW Classic info Forever hasn't touched, but not verified). For pets in depth see the Pets guide; for talents, rotation and builds, see the Hunter guide."
   },
   "grupos": [
     {
@@ -198,8 +198,8 @@
             "en": "Flare or Enchanted Flare?"
           },
           "r": {
-            "es": "Los dos salen a nivel 32 en el cliente y revelan enemigos ocultos o invisibles en 10 metros durante 30 segundos. <b>Flare</b> tiene 15 s de reutilización; <b>Enchanted Flare</b> (nuevo) tiene 30 s pero además aparta la oscuridad mágica. Cómo conviven al lanzamiento está por confirmar.",
-            "en": "Both show up at level 32 in the client and reveal hidden or invisible enemies within 10 yards for 30 seconds. <b>Flare</b> has a 15 sec cooldown; <b>Enchanted Flare</b> (new) has 30 sec but also wards off magical darkness. How they coexist at launch is still unconfirmed."
+            "es": "<b>Flare</b>. Se aprende a nivel 32 y revela enemigos ocultos o invisibles en 10 metros durante 30 segundos, con 15 s de reutilización. <b>Enchanted Flare</b> sale en los archivos del juego, pero ningún instructor lo vende ni ningún talento lo da: hoy un cazador no puede aprenderlo (Blizzard no ha dicho nada al respecto).",
+            "en": "<b>Flare</b>. You learn it at level 32 and it reveals hidden or invisible enemies within 10 yards for 30 seconds, with a 15 sec cooldown. <b>Enchanted Flare</b> is in the game files, but no trainer sells it and no talent grants it: right now a hunter can't learn it (Blizzard hasn't said anything about it)."
           },
           "estado": "beta"
         },
@@ -346,8 +346,8 @@
             "en": "Why is my pet doing so little damage?"
           },
           "r": {
-            "es": "Casi siempre es la felicidad: contenta pega al 125 %, descontenta al 75 %. Dale comida de su dieta y cercana a su nivel, fuera de combate. Revisa también que tenga los rangos nuevos de sus habilidades.",
-            "en": "Almost always happiness: a happy pet hits at 125%, an unhappy one at 75%. Feed it food from its diet near its level, out of combat. Also check it has its latest ability ranks."
+            "es": "Casi siempre es la felicidad: contenta pega al 125 %, descontenta al 75 %. Dale comida de su dieta y cercana a su nivel, fuera de combate. Revisa también que tenga los rangos nuevos de sus habilidades. Ojo: hasta el arreglo del 25-11 las mascotas no hacían críticos cuerpo a cuerpo por un fallo; ya está corregido.",
+            "en": "Almost always happiness: a happy pet hits at 125%, an unhappy one at 75%. Feed it food from its diet near its level, out of combat. Also check it has its latest ability ranks. Note: until the 25 November hotfix pets couldn't land melee crits because of a bug; that's fixed now."
           },
           "estado": "forever"
         }
@@ -398,8 +398,8 @@
             "en": "Is Survival a melee spec?"
           },
           "r": {
-            "es": "Sí, en Forever es la rama de melé del cazador: <b>Strider Kick</b>, <b>Lacerate</b>, <b>Mongoose Bite</b> con <b>Expose Prey</b> y <b>Predator's Edge</b> (un 50 % más de daño de la mano izquierda si llevas dos armas). Necesitas un buen arma de melé.",
-            "en": "Yes, in Forever it is the Hunter's melee tree: <b>Strider Kick</b>, <b>Lacerate</b>, <b>Mongoose Bite</b> with <b>Expose Prey</b>, and <b>Predator's Edge</b> (50% more off-hand damage if you dual-wield). You need a good melee weapon."
+            "es": "Sí, en Forever es la rama de melé del cazador: <b>Strider Kick</b>, <b>Mongoose Bite</b> con <b>Expose Prey</b> y el sangrado de <b>Lacerating Strikes</b>, y <b>Predator's Edge</b> (un 50 % más de daño de la mano izquierda si llevas dos armas). Necesitas un buen arma de melé.",
+            "en": "Yes, in Forever it is the Hunter's melee tree: <b>Strider Kick</b>, <b>Mongoose Bite</b> with <b>Expose Prey</b> and the <b>Lacerating Strikes</b> bleed, and <b>Predator's Edge</b> (50% more off-hand damage if you dual-wield). You need a good melee weapon."
           },
           "estado": "beta"
         },
@@ -409,8 +409,8 @@
             "en": "How much does a respec cost?"
           },
           "r": {
-            "es": "En Classic el precio sube con cada cambio y baja con el tiempo. En la beta costaba 1 de plata de forma temporal; el precio del lanzamiento no se ha publicado.",
-            "en": "In Classic the price rises with each respec and drops over time. In the beta it cost 1 silver as a temporary measure; the launch price hasn't been published."
+            "es": "En Classic el precio sube con cada cambio y baja con el tiempo. Blizzard no ha publicado las cifras de Forever: mira lo que te pide el instructor antes de cambiar. Con la doble especialización (nivel 40) te ahorras muchos cambios.",
+            "en": "In Classic the price rises with each respec and drops over time. Blizzard hasn't published Forever's numbers: check what your trainer asks before you respec. Dual specialization (level 40) saves you a lot of respecs."
           },
           "estado": "classic"
         }
@@ -428,8 +428,8 @@
             "en": "Which stat should I look for?"
           },
           "r": {
-            "es": "Agilidad ante todo: da poder de ataque a distancia y crítico. Después golpe (hasta un 9 % contra jefes). En Marksmanship el Intelecto también vale, porque <b>Careful Aim</b> lo convierte en poder de ataque.",
-            "en": "Agility first: it gives ranged attack power and crit. Then hit (up to 9% against bosses). As Marksmanship, Intellect matters too, since <b>Careful Aim</b> turns it into attack power."
+            "es": "Agilidad ante todo: da poder de ataque a distancia y crítico. Después golpe hasta el tope contra jefes (Blizzard no ha dado la cifra; las guías calculan un 8-9 %, sin confirmar). En Marksmanship el Intelecto también vale, porque <b>Careful Aim</b> lo convierte en poder de ataque.",
+            "en": "Agility first: it gives ranged attack power and crit. Then hit up to the cap against bosses (Blizzard hasn't given the number; guides work it out at 8-9%, unconfirmed). As Marksmanship, Intellect matters too, since <b>Careful Aim</b> turns it into attack power."
           },
           "estado": "beta"
         },
@@ -606,8 +606,8 @@
             "en": "Does Tranquilizing Shot exist?"
           },
           "r": {
-            "es": "Sí. En el cliente de Forever se aprende a nivel 60: quita un efecto de frenesí a un enemigo, a 8-35 metros y con 20 segundos de reutilización. En Classic era un libro que caía en Molten Core; en Forever aún no se ha podido comprobar en el juego.",
-            "en": "Yes. In the Forever client it's learned at level 60: it removes one Frenzy effect from an enemy, at 8-35 yards with a 20-second cooldown. In Classic it was a tome dropped in Molten Core; in Forever it hasn't been checked in game yet."
+            "es": "Sí. En los datos de Forever está en el libro de hechizos a nivel 60: quita un efecto de frenesí a un enemigo, a 8-35 metros y con 20 segundos de reutilización. En Classic era un libro que caía en Molten Core; en Forever no está confirmado si lo vende el instructor.",
+            "en": "Yes. In Forever's data it's in the spellbook at level 60: it removes one Frenzy effect from an enemy, at 8-35 yards with a 20-second cooldown. In Classic it was a tome dropped in Molten Core; in Forever it's unconfirmed whether the trainer sells it."
           },
           "estado": "beta"
         },
@@ -1000,6 +1000,10 @@
     }
   ],
   "fuentes": [
+    {
+      "nombre": "Blizzard: arreglos del 25 de noviembre (mascotas)",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-25-2026/2403040/16"
+    },
     {
       "nombre": "Notas de la beta de Blizzard (foro oficial)",
       "url": "https://us.forums.blizzard.com/en/wow/t/2360696"

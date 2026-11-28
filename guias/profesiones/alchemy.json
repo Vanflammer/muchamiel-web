@@ -2,7 +2,7 @@
   "slug": "alchemy",
   "nombre": {"es": "Alquimia", "en": "Alchemy"},
   "tipo": "fabricacion",
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "Pociones de maná, elixires, aceites y, a nivel alto, frascos y transmutaciones. En Forever ya no hace las pociones de sanación normales: pasan a First Aid. A cambio gana decenas de recetas nuevas (elixires de 30 minutos, pociones arrojadizas, pociones de estadísticas cortas). Es la profesión de las bandas: tus frascos y elixires no dependen de nadie.",
     "en": "Mana potions, elixirs, oils and, at high skill, flasks and transmutes. In Forever it no longer makes the regular healing potions: those moved to First Aid. In exchange it gets dozens of new recipes (30-minute elixirs, thrown potions, short stat potions). It is the raiding profession: your own flasks and elixirs, no middleman."
@@ -53,13 +53,13 @@
      "nota": {"es": "La receta se liga al recogerla: cómprala con el personaje que sube. La venden Bronk o Logannas (Feralas), Glyx Brewright (Stranglethorn Vale) y Alchemist Pestlezugg (Tanaris).", "en": "The recipe binds on pickup, so buy it on the leveling character. Sold by Bronk or Logannas (Feralas), Glyx Brewright (Stranglethorn Vale) and Alchemist Pestlezugg (Tanaris)."}},
     {"desde": 230, "hasta": 265, "receta": "Draught of Detect Undead", "cuantas": "~45",
      "materiales": {"es": "Total: 45 Arthas' Tears, 45 Crystal Vial", "en": "Total: 45 Arthas' Tears, 45 Crystal Vial"},
-     "nota": {"es": "Antes se llamaba Elixir of Detect Undead. Se pone amarilla hacia 245, así que cuenta con fabricaciones extra.", "en": "Formerly Elixir of Detect Undead. It turns yellow around 245, so expect extra crafts."}},
+     "nota": {"es": "Antes se llamaba Elixir of Detect Undead. Naranja hasta 245, amarilla hasta 265 y gris a 285: de 245 en adelante cuenta con fabricaciones extra.", "en": "Formerly Elixir of Detect Undead. Orange until 245, yellow until 265 and grey at 285: from 245 on, expect extra crafts."}},
     {"desde": 265, "hasta": 290, "receta": "Superior Mana Potion", "cuantas": "~30",
      "materiales": {"es": "Total: 60 Sungrass, 60 Blindweed, 30 Crystal Vial", "en": "Total: 60 Sungrass, 60 Blindweed, 30 Crystal Vial"},
      "nota": {"es": "Receta de Algernon (Undercity) o Ulthir (Darnassus). Alternativas según precio: <b>Elixir of Shadow Power</b> (3 Ghost Mushroom y 1 Crystal Vial) o <b>Draught of Detect Demon</b> (2 Gromsblood y 1 Crystal Vial).", "en": "Recipe from Algernon (Undercity) or Ulthir (Darnassus). Alternatives by price: <b>Elixir of Shadow Power</b> (3 Ghost Mushroom and 1 Crystal Vial) or <b>Draught of Detect Demon</b> (2 Gromsblood and 1 Crystal Vial)."}},
     {"desde": 290, "hasta": 300, "receta": "Major Frenzy Potion", "cuantas": "~17",
      "materiales": {"es": "Total: 51 Plaguebloom, 34 Blindweed, 17 Imbued Vial", "en": "Total: 51 Plaguebloom, 34 Blindweed, 17 Imbued Vial"},
-     "nota": {"es": "Receta nueva de Forever que se compra con Favor del Mercader (Nina Surefire o Apothecary Durelle). Se pone amarilla a 295. La ruta clásica terminaba con Major Healing Potion, que ahora es de First Aid.", "en": "New Forever recipe bought with Merchant's Favor (Nina Surefire or Apothecary Durelle). Yellow at 295. The classic route ended on Major Healing Potion, which now belongs to First Aid."}}
+     "nota": {"es": "Receta nueva de Forever que se compra con Favor del Mercader (Nina Surefire o Apothecary Durelle). La receta pide 290; amarilla a 295, verde a 297 y gris a 300. La ruta clásica terminaba con Major Healing Potion, que ahora es de First Aid.", "en": "New Forever recipe bought with Merchant's Favor (Nina Surefire or Apothecary Durelle). The recipe needs 290; yellow at 295, green at 297 and grey at 300. The classic route ended on Major Healing Potion, which now belongs to First Aid."}}
   ],
   "entrenadores": [
     {"es": "Apprentice (1-75): sin nivel mínimo en Forever. Hay instructor en todas las capitales.", "en": "Apprentice (1-75): no level requirement in Forever. Every capital has a trainer."},
@@ -72,7 +72,8 @@
     {"es": "Elixires para bandas, incluidos los nuevos de Favor (Mageblood, Cleric's, Elixir of the Grizzly) y los clásicos (Mongoose, Sages, Brute Force). Las bandas abren el 9 de diciembre: ahí se disparan los precios.", "en": "Raid elixirs, including the new Favor ones (Mageblood, Cleric's, Elixir of the Grizzly) and the classics (Mongoose, Sages, Brute Force). Raids open on 9 December: that is when prices jump."},
     {"es": "Pociones de protección (Greater Fire, Shadow, Nature…): imprescindibles en ciertos jefes de banda.", "en": "Protection potions (Greater Fire, Shadow, Nature…): mandatory for certain raid bosses."},
     {"es": "Frascos a 300 y transmutaciones: lo más caro de la profesión. Necesitas la Philosopher's Stone para transmutar.", "en": "Flasks at 300 and transmutes: the priciest part of the profession. You need a Philosopher's Stone to transmute."},
-    {"es": "<b>Discolored Healing Potion</b>: la única poción de sanación que sigue siendo de Alchemy.", "en": "<b>Discolored Healing Potion</b>: the only healing potion line still made by Alchemy."}
+    {"es": "<b>Discolored Healing Potion</b>: la única poción de sanación que sigue siendo de Alchemy.", "en": "<b>Discolored Healing Potion</b>: the only healing potion line still made by Alchemy."},
+    {"es": "Transmutaciones a 275: <b>Transmute: Arcanite</b> (Thorium Bar + Arcane Crystal; receta de Alchemist Pestlezugg, en Gadgetzan) y la nueva <b>Transmute: Legionite</b> (Heavy Thorium Bar + Fel Crystal; la receta cae poco en Hyjal o se compra en la subasta). Comparten tiempo de reutilización de unas 47 horas: solo una de las dos cada vez.", "en": "Transmutes at 275: <b>Transmute: Arcanite</b> (Thorium Bar + Arcane Crystal; recipe from Alchemist Pestlezugg in Gadgetzan) and the new <b>Transmute: Legionite</b> (Heavy Thorium Bar + Fel Crystal; the recipe is a rare drop in Hyjal or an auction house buy). They share a cooldown of about 47 hours: only one of them at a time."}
   ],
   "consejos": [
     {"es": "Recoge hierbas desde el nivel 1 y no las vendas todas: la subida de 1 a 300 se come varios cientos.", "en": "Pick herbs from level 1 and don't sell them all: going 1-300 eats several hundred."},
@@ -80,12 +81,12 @@
     {"es": "No la subas rápido si vas justo de oro: guarda las hierbas y súbela con calma a partir del 40.", "en": "Don't rush it if gold is tight: bank the herbs and level it calmly from 40."},
     {"es": "Rellena los Waylaid Supplies que pidan hierbas: dan Favor del Mercader, y con él compras las mejores recetas nuevas.", "en": "Fill Waylaid Supplies that ask for herbs: they pay Merchant's Favor, which buys the best new recipes."},
     {"es": "Aprende Artisan a 200 y no a 225: así no pierdes puntos atascado en el tope.", "en": "Train Artisan at 200, not 225, so you don't waste crafts stuck at the cap."},
-    {"es": "Compara precios en la subasta antes de cada tramo: casi siempre hay una receta alternativa más barata.", "en": "Check the auction house before each step: there is usually a cheaper alternative recipe."}
+    {"es": "Compara precios en la subasta antes de cada tramo: casi siempre hay una receta alternativa más barata.", "en": "Check the auction house before each step: there is usually a cheaper alternative recipe."},
+    {"es": "Los rangos de toda la ruta, de 1 a 300, están comprobados con los datos del juego de Forever. Cada receta da puntos seguros en naranja, casi siempre en amarillo y a veces en verde; en gris ya no da.", "en": "The ranges of the whole 1-300 route are checked against Forever's game data. Each recipe gives guaranteed points while orange, nearly always while yellow and sometimes while green; grey gives nothing."},
+    {"es": "El plano del <b>Alchemy Laboratory</b> (300) lo suelta Ras Frostwhisper en Scholomance; también se vende en la subasta, pero caro.", "en": "The <b>Alchemy Laboratory</b> blueprint (300) drops from Ras Frostwhisper in Scholomance; it is also on the auction house, but pricey."}
   ],
   "pendiente": [
-    {"es": "De 225 a 300 nadie lo ha probado: la beta tenía tope de nivel 30. La ruta se ajustará en la semana del lanzamiento.", "en": "Nobody has tested 225-300: the beta was capped at level 30. The route will be adjusted in launch week."},
-    {"es": "Las guías no coinciden en los rangos exactos de cada receta (Forever movió los puntos de muchas). Si una receta se pone gris antes de lo que dice aquí, pasa a la siguiente.", "en": "Guides disagree on each recipe's exact ranges (Forever moved many of them). If a recipe turns grey earlier than listed, move on to the next one."},
-    {"es": "Los costes de Favor de cada receta y la lista de frascos de Forever son datos de la beta: pueden cambiar.", "en": "Favor costs per recipe and Forever's flask list are beta data and may change."},
+    {"es": "Cuánto Favor cuesta cada receta nueva: no está en los datos del juego y cambia según la reputación. Míralo en Nina Surefire o en Apothecary Durelle.", "en": "How much Favor each new recipe costs: it's not in the game data and depends on reputation. Check with Nina Surefire or Apothecary Durelle."},
     {"es": "Si hay especializaciones de alquimia en Forever: no hay nada oficial.", "en": "Whether Alchemy gets specializations in Forever: nothing official yet."}
   ],
   "fuentes": [

@@ -194,7 +194,7 @@ CLASSIC_FOREVER = [
         ('Comodidad', None, 'Soporte para mando, buscador de grupo y gestor de reutilizaciones con todas las clases, raciales y abalorios.', 'QNE NOTAS'),
     ]),
     ('Acceso', 'inv_misc_coin_02', [
-        ('Cómo se juega', 'Incluido con la suscripción.', 'También incluido con la suscripción. Sale el 4 de noviembre (de madrugada del 5 en España); los packs Heroico y Épico añaden célicos, reserva de nombre y cosméticos.', 'ED'),
+        ('Cómo se juega', 'Incluido con la suscripción.', 'También incluido con la suscripción. Salió el 4 de noviembre (de madrugada del 5 en España); los packs Heroico y Épico añaden célicos, reserva de nombre y cosméticos.', 'ED'),
     ]),
 ]
 

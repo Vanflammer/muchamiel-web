@@ -5,7 +5,7 @@
     "en": "Fishing"
   },
   "tipo": "secundaria",
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "Pescas en ríos, lagos y mar. Da comida buena y barata, dinero y sorpresas (cofres y objetos raros). En Forever, con la Cocina pesando más que nunca, vale todavía más. No ocupa hueco y es perfecta para los ratos muertos.",
     "en": "You fish rivers, lakes and the sea. It gives good cheap food, gold and surprises (chests and rare items). In Forever, with Cooking mattering more than ever, it's worth even more. It takes no slot and fills dead time perfectly."
@@ -20,8 +20,8 @@
       "en": "You can catch new uncommon and rare fish."
     },
     {
-      "es": "Campamento: <b>Fish Bowl</b> (20, +8 % a todas las estadísticas; no se suma a Blessing of Kings), <b>Fishing Rack</b> (peces inusuales) y <b>Fishing Hut</b> (peces poco comunes).",
-      "en": "Camp: <b>Fish Bowl</b> (20, +8% all stats; doesn't stack with Blessing of Kings), <b>Fishing Rack</b> (unusual fish) and <b>Fishing Hut</b> (uncommon fish)."
+      "es": "Campamento: <b>Fish Bowl</b> (20, +8 % a todas las estadísticas; no se suma a Blessing of Kings), <b>Fishing Rack</b> (140, peces inusuales) y <b>Fishing Hut</b> (300, peces poco comunes). Se fabrican con 1 Raw Brilliant Smallfish y 1 Empty Vial (pecera); 2 Simple Wood, 1 Crystal Vial y 2 Raw Mithril Head Trout (expositor); y 5 Simple Wood, 2 Bolt of Runecloth y 1 Seasonal Fish Steaks (cabaña). El plano del expositor lo suelta Gelihast en Cavernas de Brazanegra y el de la cabaña, Jammal'an the Prophet en el Templo Sumergido.",
+      "en": "Camp: <b>Fish Bowl</b> (20, +8% all stats; doesn't stack with Blessing of Kings), <b>Fishing Rack</b> (140, unusual fish) and <b>Fishing Hut</b> (300, uncommon fish). They're made with 1 Raw Brilliant Smallfish and 1 Empty Vial (bowl); 2 Simple Wood, 1 Crystal Vial and 2 Raw Mithril Head Trout (rack); and 5 Simple Wood, 2 Bolt of Runecloth and 1 Seasonal Fish Steaks (hut). Gelihast in Blackfathom Deeps drops the rack blueprint, and Jammal'an the Prophet in the Sunken Temple the hut one."
     },
     {
       "es": "El Chef's Knife prepara los peces únicos, y hay comida que sube la pesca un rato (Bristle Whisker Catfish +8, Filet of Redgill +18, Spinefin Halibut +18).",
@@ -88,8 +88,8 @@
         "en": "Dustwallow Marsh (best), Stranglethorn Vale, Arathi Highlands, Desolace, Alterac Mountains, Swamp of Sorrows or Thousand Needles."
       },
       "nota": {
-        "es": "Expert con el libro Expert Fishing - The Bass and You (nivel 20 y 125): lo vende Old Man Heming en Bahía del Botín. Riverglades (35-45) tiene mar y costa, pero no se ha publicado qué se pesca.",
-        "en": "Expert from the book Expert Fishing - The Bass and You (level 20 and 125): Old Man Heming sells it in Booty Bay. Riverglades (35-45) has a coast, but its fish haven't been published."
+        "es": "Expert con el libro Expert Fishing - The Bass and You (125 y nivel 20, comprobado en el juego): lo vende Old Man Heming en Bahía del Botín. Riverglades (35-45) tiene mar y costa, pero no se ha publicado qué se pesca.",
+        "en": "Expert from the book Expert Fishing - The Bass and You (125 and level 20, checked in game): Old Man Heming sells it in Booty Bay. Riverglades (35-45) has a coast, but its fish haven't been published."
       }
     },
     {
@@ -170,16 +170,16 @@
   ],
   "pendiente": [
     {
-      "es": "Qué peces nuevos hay y dónde, y qué piden el Fishing Rack y la Fishing Hut.",
-      "en": "Which new fish exist and where, and what the Fishing Rack and Fishing Hut need."
+      "es": "Qué peces nuevos hay y dónde se pescan.",
+      "en": "Which new fish exist and where to catch them."
     },
     {
       "es": "Qué se pesca en Riverglades y en la Isla de Zephras.",
       "en": "What you can catch in Riverglades and on Zephras Isle."
     },
     {
-      "es": "Desde 150 es la ruta clásica: la beta no llegaba tan lejos.",
-      "en": "From 150 up it's the classic route: the beta didn't go that far."
+      "es": "Desde 150 se sigue la ruta clásica: los datos del juego que tenemos no traen la habilidad que pide cada zona de pesca, así que no la hemos podido comprobar con ellos; desde el lanzamiento no hemos visto cambios.",
+      "en": "From 150 up it follows the classic route: the game data we have doesn't include each fishing zone's skill, so we couldn't check it there; we haven't seen any changes since launch."
     }
   ],
   "fuentes": [

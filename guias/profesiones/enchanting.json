@@ -5,7 +5,7 @@
     "en": "Enchanting"
   },
   "tipo": "fabricacion",
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "Encantas el equipo para darle estadísticas para siempre, y desencantas lo verde que no usas para sacar polvos, esencias y fragmentos. En Forever gana encantamientos de collar, varitas nuevas, reliquias y un primer tramo más barato. Muy buscada en bandas; cara de subir, pero se vende sola.",
     "en": "You enchant gear for permanent stats, and disenchant greens you don't need into dusts, essences and shards. Forever adds necklace enchants, new wands, relics and a cheaper first stretch. Highly wanted in raids; expensive to level, but it sells itself."
@@ -32,8 +32,12 @@
       "en": "With <b>Merchant's Favor</b> (39 formulas, 45 to 240 Favor): <b>Enchant Weapon - Revelation</b>, <b>Recovery</b> and <b>Insight</b>; five <b>Enchant Necklace</b> (Strength, Agility, Spell Power, Healing Power, Deflection); staves, orbs, relics and idols; and at 300 glove, bracer and two-hand weapon enchants. Sold by Alynsia at the trade camps (Redridge for Alliance, near the Crossroads for Horde)."
     },
     {
-      "es": "Acampada: <b>Enchanted Lute</b> (20; según tu nivel, de 28 a 260 de armadura, hasta +13 a todas las estadísticas y hasta +22 a todas las resistencias; no se suma a Mark of the Wild), <b>Arcane Salvager</b> (140; desencantar con más provecho) y <b>Arcane Forge</b> (300; recetas avanzadas).",
-      "en": "Camping: <b>Enchanted Lute</b> (20; depending on your level, 28 to 260 armor, up to +13 all stats and up to +22 all resistances; does not stack with Mark of the Wild), <b>Arcane Salvager</b> (140; better disenchanting) and <b>Arcane Forge</b> (300; advanced recipes)."
+      "es": "Acampada: <b>Enchanted Lute</b> (20; según tu nivel, de 28 a 260 de armadura, hasta +13 a todas las estadísticas y hasta +22 a todas las resistencias; no se suma a Mark of the Wild), <b>Arcane Salvager</b> (140; desencantar con más provecho) y <b>Arcane Forge</b> (300; recetas avanzadas; su plano lo suelta Nanaya en Shaper's Terrace).",
+      "en": "Camping: <b>Enchanted Lute</b> (20; depending on your level, 28 to 260 armor, up to +13 all stats and up to +22 all resistances; does not stack with Mark of the Wild), <b>Arcane Salvager</b> (140; better disenchanting) and <b>Arcane Forge</b> (300; advanced recipes; its blueprint drops from Nanaya at Shaper's Terrace)."
+    },
+    {
+      "es": "Arreglo de finales de noviembre: el efecto de <b>Enchant Weapon - Revelation</b> (garantiza un crítico en el siguiente hechizo) ya solo se aplica al primer golpe de los hechizos canalizados de área, como Blizzard, Hellfire o Hurricane. Antes hacía crítico todo el canalizado.",
+      "en": "Late-November hotfix: the <b>Enchant Weapon - Revelation</b> effect (a guaranteed crit on your next spell) now applies only to the first tick of channeled AoE spells such as Blizzard, Hellfire or Hurricane. It used to make the whole channel crit."
     },
     {
       "es": "Puntos de Legacy a 150, 225 y 300, y título «the Enchanter» para toda la cuenta con el certificado (300 y 1.000 de Favor).",
@@ -414,24 +418,24 @@
     {
       "es": "Ofrece encantamientos en el canal de comercio: la gente pone sus materiales y tú subes gratis.",
       "en": "Offer enchants in trade chat: people bring materials and you level for free."
+    },
+    {
+      "es": "Los rangos de toda la ruta, de 1 a 300, están comprobados con los datos del juego de Forever: coinciden con lo que pone cada tramo.",
+      "en": "The ranges of the whole 1-300 route are checked against Forever's game data: they match what each step says."
     }
   ],
   "pendiente": [
-    {
-      "es": "De 225 a 300 no se ha probado en la beta (tope de nivel 30). Según las guías, casi todos los rangos coinciden con Classic, pero lo confirmaremos la semana del lanzamiento.",
-      "en": "225-300 wasn't tested in the beta (level 30 cap). Guides say almost every range matches Classic, but we'll confirm it in launch week."
-    },
     {
       "es": "Cuánto cuestan en oro las recetas de Annora en Forever.",
       "en": "How much gold Annora's recipes cost in Forever."
     },
     {
-      "es": "El coste exacto en Favor de cada fórmula nueva (datos de la beta).",
-      "en": "Exact Favor cost of each new formula (beta data)."
+      "es": "El coste exacto en Favor de cada fórmula nueva: no está en los datos del juego y depende de la reputación; míralo en Alynsia.",
+      "en": "Exact Favor cost of each new formula: it isn't in the game data and depends on reputation; check with Alynsia."
     },
     {
-      "es": "Qué materiales da el Arcane Salvager y dónde cae su plano.",
-      "en": "What the Arcane Salvager yields and where its blueprint drops."
+      "es": "Qué materiales da el Arcane Salvager y dónde cae su plano (se sabe que pide 140 y se fabrica con 2 Vision Dust y 1 Lesser Nether Essence).",
+      "en": "What the Arcane Salvager yields and where its blueprint drops (we know it needs 140 and is made with 2 Vision Dust and 1 Lesser Nether Essence)."
     }
   ],
   "fuentes": [

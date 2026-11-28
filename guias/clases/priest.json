@@ -1,6 +1,6 @@
 {
   "slug": "priest",
-  "actualizado": "2026-11-17",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "El sacerdote de Forever sigue siendo el sanador de tela con los mejores beneficios del juego, pero ahora llega con más herramientas: <b>Penance</b>, <b>Prayer of Mending</b>, <b>Holy Binding</b> y <b>Shadow Word: Death</b>. <b>Fear Ward</b> y <b>Devouring Plague</b> ya los aprenden todas las razas. Es para quien quiere curar en grupo y en banda, o jugar Sombra: mucho aguante en solitario y un buen hueco en JcJ.",
     "en": "The Forever Priest is still the cloth healer with the best buffs in the game, but it now has more tools: <b>Penance</b>, <b>Prayer of Mending</b>, <b>Holy Binding</b> and <b>Shadow Word: Death</b>. Every race now learns <b>Fear Ward</b> and <b>Devouring Plague</b>. Pick it if you want to heal groups and raids, or play Shadow, which is very self-sufficient solo and has a real place in PvP."
@@ -115,8 +115,8 @@
       },
       "faccion": "Alianza",
       "por_que": {
-        "es": "<b>Artisan's Precision</b> da +1 % de golpe, muy útil en Sombra. <b>Stoneform</b> limpia sangrados, venenos y enfermedades. Conserva <b>Desperate Prayer</b> y gana <b>Chastise</b> (daño e inmovilización contra humanoides).",
-        "en": "<b>Artisan's Precision</b> gives +1% hit, very handy for Shadow. <b>Stoneform</b> clears bleeds, poisons and diseases. It keeps <b>Desperate Prayer</b> and gains <b>Chastise</b> (damage plus a root on humanoids)."
+        "es": "<b>Artisan's Precision</b> da +1 % de golpe, muy útil en Sombra. <b>Stoneform</b> limpia sangrados, venenos y enfermedades. Conserva <b>Desperate Prayer</b> y gana <b>Chastise</b> (daño e inmovilización contra humanoides; desde el 23-11 se puede usar en Shadowform).",
+        "en": "<b>Artisan's Precision</b> gives +1% hit, very handy for Shadow. <b>Stoneform</b> clears bleeds, poisons and diseases. It keeps <b>Desperate Prayer</b> and gains <b>Chastise</b> (damage plus a root on humanoids; usable in Shadowform since November 23)."
       }
     },
     {
@@ -700,8 +700,8 @@
   },
   "nivel60": {
     "intro": {
-      "es": "La beta solo llegó a nivel 30, así que todo lo de nivel 60 es teoría: valores del cliente de la beta y las builds más planificadas. Las más populares son Sombra 14/0/37 y 17/0/34, Disciplina 32/19/0 y 33/18/0, y Sagrado 19/32/0. La ruta de subida de esta guía (17/0/34) ya sirve como build de Sombra a 60. Las bandas llegan el 9 de diciembre de 2026. Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida, y Blizzard no prevé grandes ajustes hasta esas bandas.",
-      "en": "The beta only went to level 30, so everything at 60 is theory: beta client values and the most planned builds. The most popular are Shadow 14/0/37 and 17/0/34, Discipline 32/19/0 and 33/18/0, and Holy 19/32/0. This guide's leveling route (17/0/34) already works as a level 60 Shadow build. Raids arrive on 9 December 2026. Since November 2 every class deals more damage and high-level enemies have more health, and Blizzard doesn't plan big tuning changes until those raids."
+      "es": "Ya hay sacerdotes a 60 en mazmorras y las guías publican builds de 60 con los árboles actuales, con repartos de Sombra muy parecidos al de esta guía. Las rutas de subida de aquí terminan en repartos de 60 comprobados con los datos actuales (incluidos los arreglos del 17 y 18-11): Sombra 17/0/34, Disciplina 33/18/0 y Sagrado 19/32/0. Lo que aún no hay son registros de banda: las bandas abren el 9 de diciembre de 2026. Desde el lanzamiento, Vampiric Embrace cura el 10 % del daño de Sombra al grupo y el doble al propio sacerdote (16-11), Dark Inspiration ya no se acumula entre varios sacerdotes (16-11) y da el Espíritu correcto con Mind Flay (23-11), y Chastise se puede usar en Shadowform (23-11). Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida, y Blizzard no prevé grandes ajustes hasta esas bandas.",
+      "en": "There are level 60 priests running dungeons and guides publish level 60 builds on the current trees, with Shadow setups very close to this guide's. The leveling routes here end in level 60 setups checked against the current data (including the November 17 and 18 hotfixes): Shadow 17/0/34, Discipline 33/18/0 and Holy 19/32/0. What there isn't yet is raid logs: raids open on 9 December 2026. Since launch, Vampiric Embrace heals the group for 10% of Shadow damage and the priest for double that (November 16), Dark Inspiration no longer stacks between several priests (November 16) and gives the right Spirit with Mind Flay (November 23), and Chastise works in Shadowform (November 23). Since November 2 every class deals more damage and high-level enemies have more health, and Blizzard doesn't plan big tuning changes until those raids."
     },
     "ramas": [
       {
@@ -712,8 +712,8 @@
         },
         "estadisticas": [
           {
-            "es": "Golpe con hechizos primero, hasta el tope (el tope exacto de Forever no está confirmado). Shadow Focus ya da un 5 %.",
-            "en": "Spell hit first, up to the cap (the exact Forever cap is not confirmed). Shadow Focus already gives 5%."
+            "es": "Golpe con hechizos primero, hasta el tope: Blizzard no ha dado la cifra de Forever; las guías calculan un 17 % contra jefes de banda (sin confirmar). Shadow Focus ya da un 5 %.",
+            "en": "Spell hit first, up to the cap: Blizzard hasn't given Forever's number; guides work it out at 17% against raid bosses (unconfirmed). Shadow Focus already gives 5%."
           },
           {
             "es": "Después, poder con hechizos o daño de Sombra.",
@@ -885,8 +885,8 @@
       }
     ],
     "equipo": {
-      "es": "Aún no hay listas de mejor equipo para Forever: el botín de las mazmorras se ha renovado y las bandas (Cavernas del Túmulo, Cima Hyjal y Guarida de Onyxia) llegan el 9 de diciembre. Mientras tanto, busca tela con poder con hechizos o daño de Sombra (Sombra) o con poder de curación (Disciplina y Sagrado). Las mazmorras nuevas de nivel alto (Bastión Faucenegra y Bancal del Creador) y las clásicas de 60, más Sastrería, serán la base del equipo. El arma suele ser la mejora más grande.",
-      "en": "There are no best-in-slot lists for Forever yet: dungeon loot has been reworked and the raids (Barrow Deeps, Hyjal Summit and Onyxia's Lair) open on 9 December. Until then, look for cloth with spell power or Shadow damage (Shadow) or healing power (Discipline and Holy). The new high-level dungeons (Blackmaw Hold and Shaper's Terrace), the classic level 60 dungeons and Tailoring will be your main gear sources. Your weapon is usually the biggest upgrade."
+      "es": "No hay lista única de mejor equipo: el botín de las mazmorras se ha renovado, el de las bandas (Cavernas del Túmulo, Cima Hyjal y Guarida de Onyxia) sigue oculto hasta el 9 de diciembre y Blizzard dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). También reconoció que falta equipo con poder con hechizos entre los niveles 15 y 40 y que añadirá más en parches futuros. Desde el 17-11 los sacerdotes de Sombra pueden llevar la Night Watchman's Torch. Mientras tanto, busca tela con poder con hechizos o daño de Sombra (Sombra) o con poder de curación (Disciplina y Sagrado). Las mazmorras nuevas de nivel alto (Bastión Faucenegra y Bancal del Creador) y las clásicas de 60, más Sastrería, serán la base del equipo. El arma suele ser la mejora más grande.",
+      "en": "There is no single best-gear list: dungeon loot has been reworked, raid loot (Barrow Deeps, Hyjal Summit and Onyxia's Lair) stays hidden until 9 December and Blizzard says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). It also admitted there is too little spell power gear between levels 15 and 40 and said it will add more in future patches. Since 17 November Shadow priests can use the Night Watchman's Torch. Until then, look for cloth with spell power or Shadow damage (Shadow) or healing power (Discipline and Holy). The new high-level dungeons (Blackmaw Hold and Shaper's Terrace), the classic level 60 dungeons and Tailoring will be your main gear sources. Your weapon is usually the biggest upgrade."
     }
   },
   "pvp": [
@@ -1138,16 +1138,16 @@
   ],
   "pendiente": [
     {
-      "es": "Builds de nivel 60 probadas: la beta llegó solo a nivel 30 y los números pueden cambiar con los arreglos del lanzamiento.",
-      "en": "Tested level 60 builds: the beta only reached level 30 and numbers may change with launch hotfixes."
+      "es": "Qué rama y qué reparto rinden más en las bandas: no habrá registros hasta que abran el 9-12-2026.",
+      "en": "Which tree and setup perform best in raids: there will be no logs until raids open on 9 December 2026."
     },
     {
-      "es": "El tope de golpe con hechizos en Forever (en Classic era el 16 % contra jefes de banda).",
-      "en": "The spell hit cap in Forever (in Classic it was 16% against raid bosses)."
+      "es": "El tope de golpe con hechizos en Forever: Blizzard no lo ha dado y las guías usan cálculos propios (en Classic era el 16 % contra jefes de banda).",
+      "en": "The spell hit cap in Forever: Blizzard hasn't given it and guides use their own maths (in Classic it was 16% against raid bosses)."
     },
     {
-      "es": "El mejor equipo de mazmorras y de bandas de Forever (las bandas salen el 9-12-2026).",
-      "en": "Best-in-slot gear from Forever dungeons and raids (raids open on 9 December 2026)."
+      "es": "Equipo de banda: oculto hasta el 9-12-2026; los bonus de los conjuntos de tier fabricados son provisionales.",
+      "en": "Raid gear: hidden until 9 December 2026; the crafted tier set bonuses are placeholders."
     },
     {
       "es": "Qué consumibles de Classic siguen igual y cuáles son nuevos en Forever.",
@@ -1163,6 +1163,15 @@
     }
   ],
   "fuentes": [
+    {"nombre": "Wowhead: Blizzard quiere acabar con la idea de un único mejor equipo (pódcast de Forever, 19-11)", "url": "https://www.wowhead.com/news=383931/blizzard-wants-to-get-rid-of-bis-in-wow-forever"},
+    {
+      "nombre": "Blizzard: arreglos del 23 de noviembre (Dark Inspiration, Chastise)",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-23-2026/2403040/15"
+    },
+    {
+      "nombre": "Wowhead: Blizzard reconoce que falta equipo con poder con hechizos (pódcast de Forever)",
+      "url": "https://www.wowhead.com/news=383928/blizzard-addresses-spell-power-gear-shortage-in-wow-forever"
+    },
     {
       "nombre": "Notas de desarrollo de Blizzard (2 de noviembre)",
       "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9"

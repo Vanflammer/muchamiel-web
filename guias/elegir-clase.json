@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "intro": {
-    "es": "¿No sabes qué clase elegir para el 4 de noviembre? Aquí tienes las 9 clases de WoW Forever comparadas para alguien que empieza: lo difícil que es, lo rápido que sube, qué hace en grupo y qué tal va en JcJ. Debajo, una clasificación por niveles de cada rama. Un aviso antes de nada: la beta terminó en el nivel 30, así que <b>nadie ha jugado todavía el nivel 60 de Forever</b>. Elige la clase que te divierta: la diferencia entre ramas se nota en las bandas de élite, no en tus primeras semanas.",
-    "en": "Not sure which class to roll on November 4? Here are all 9 WoW Forever classes compared for a new player: how hard they are, how fast they level, what they do in a group and how they fare in PvP. Below that you'll find a tier list for every spec. One warning up front: the beta stopped at level 30, so <b>nobody has played Forever at level 60 yet</b>. Pick the class you enjoy: the gap between specs matters in top-end raiding, not in your first few weeks."
+    "es": "¿No sabes qué clase elegir? Aquí tienes las 9 clases de WoW Forever comparadas para alguien que empieza: lo difícil que es, lo rápido que sube, qué hace en grupo y qué tal va en JcJ. Debajo, una clasificación por niveles de cada rama. Un aviso antes de nada: las bandas abren el 9 de diciembre, así que <b>todavía no hay registros de combate de banda</b>, y Blizzard sigue retocando clases cada semana (chamán Mejora, brujo Aflicción, druida Equilibrio…). Elige la clase que te divierta: la diferencia entre ramas se nota en las bandas de élite, no en tus primeras semanas.",
+    "en": "Not sure which class to pick? Here are all 9 WoW Forever classes compared for a new player: how hard they are, how fast they level, what they do in a group and how they fare in PvP. Below that you'll find a tier list for every spec. One warning up front: raids open on December 9, so <b>there are no raid combat logs yet</b>, and Blizzard keeps adjusting classes every week (Enhancement shaman, Affliction warlock, Balance druid…). Pick the class you enjoy: the gap between specs matters in top-end raiding, not in your first few weeks."
   },
   "clases": [
     {
@@ -60,8 +60,8 @@
         "en": "Good, especially in battlegrounds: lots of control and damage from range. It suffers when an enemy gets inside its 8-yard dead zone."
       },
       "resumen": {
-        "es": "La clase que todas las guías ponen como la más rápida y segura para subir: la mascota recibe los golpes mientras tú disparas. Es muy fácil para empezar y, según las primeras simulaciones de la beta, sus ramas están entre las que más daño hacen. Hay que cuidar de la mascota y llevar munición.",
-        "en": "Every guide rates it the fastest and safest class to level: your pet takes the hits while you shoot. It is very beginner-friendly and, according to early beta simulations, its specs are among the top damage dealers. You do have to look after your pet and carry ammo."
+        "es": "La clase que todas las guías ponen como la más rápida y segura para subir: la mascota recibe los golpes mientras tú disparas. Es muy fácil para empezar y, según las simulaciones previas al lanzamiento, sus ramas están entre las que más daño hacen. Hay que cuidar de la mascota y llevar munición.",
+        "en": "Every guide rates it the fastest and safest class to level: your pet takes the hits while you shoot. It is very beginner-friendly and, according to pre-launch simulations, its specs are among the top damage dealers. You do have to look after your pet and carry ammo."
       },
       "para_ti_si": {
         "es": "Si te gusta jugar a distancia, ir con un compañero animal y subir de nivel sin apuros.",
@@ -123,8 +123,8 @@
         "en": "Good for utility: Earth Shock interrupts, Purge strips shields and Grounding Totem eats a crowd-control spell. It lacks hard control to close out duels."
       },
       "resumen": {
-        "es": "Tres papeles reales y tótems que ahora duran 5 minutos. Enhancement es la forma cómoda de subir y Restoration figura entre los mejores sanadores en las primeras listas. Va justo de maná y las misiones de tótems son largas.",
-        "en": "Three real roles, and totems now last 5 minutes. Enhancement is the comfortable way to level, and Restoration ranks among the best healers on early lists. Mana is tight and the totem quests are long."
+        "es": "Tres papeles reales y tótems que ahora duran 5 minutos. Enhancement es la forma cómoda de subir (Blizzard lo rehízo el 10-12 de noviembre para que vuelva a ir con Fuerza y Windfury) y Restoration figura entre los mejores sanadores en las primeras listas. Va justo de maná y las misiones de tótems son largas.",
+        "en": "Three real roles, and totems now last 5 minutes. Enhancement (reworked by Blizzard on November 10-12 to go back to Strength and Windfury) is the comfortable way to level, and Restoration ranks among the best healers on early lists. Mana is tight and the totem quests are long."
       },
       "para_ti_si": {
         "es": "Si te gusta ayudar a todo el grupo a la vez y tener siempre una herramienta para cada situación.",
@@ -197,8 +197,8 @@
   ],
   "tier": {
     "nota": {
-      "es": "<b>Léelo antes de mirar las letras.</b> La beta solo llegó al nivel 30, las bandas abren el 9 de diciembre y todavía no hay registros de combate de nivel 60. Estas listas son una <b>media nuestra</b> de las clasificaciones provisionales publicadas antes del lanzamiento: las de Seemeta (28-10) y RankedBoost (JcJ, octubre), las listas por papel de Noobtoboss (19-10) y una simulación de daño de la beta del 21-10. Todas se basan en los talentos del cliente de la beta y en lo que cada rama aporta, no en partidas reales. Cada rama se compara con las de su papel (tanques con tanques, sanadores con sanadores, daño con daño). Cuando las fuentes no coincidían, hicimos la media. Tómalo como una primera idea: cambiará en cuanto haya datos reales, y lo actualizaremos. Ojo: Icy Veins, una de las webs de referencia, aún no ha clasificado ninguna rama de Forever (todas «por decidir» a 26 de octubre). Lo actualizaremos cuando haya datos de nivel 60.",
-      "en": "<b>Read this before looking at the letters.</b> The beta only went to level 30, raids open on December 9 and there are no level 60 combat logs yet. These lists are <b>our average</b> of the provisional rankings published before launch: Seemeta (Oct 28) and RankedBoost (PvP, October), Noobtoboss's role lists (Oct 19) and a beta damage simulation from Oct 21. All of them are based on the beta client's talents and what each spec brings, not on real play. Each spec is compared within its role (tanks with tanks, healers with healers, damage with damage). Where sources disagreed, we averaged them. Treat it as a first impression: it will change once real data arrives, and we'll update it. Note: Icy Veins, one of the reference sites, has not ranked any Forever spec yet (all «TBD» as of October 26). We will update this once there is level 60 data."
+      "es": "<b>Léelo antes de mirar las letras.</b> Las bandas abren el 9 de diciembre y todavía no hay registros de combate de banda. Estas listas son una <b>media nuestra</b> de las clasificaciones provisionales publicadas antes del lanzamiento: las de Seemeta (28-10) y RankedBoost (JcJ, octubre), las listas por papel de Noobtoboss (19-10) y una simulación de daño del 21-10. Todas se basan en los talentos de antes del lanzamiento y en lo que cada rama aporta, no en partidas reales. Desde entonces Blizzard ha cambiado varias ramas: el chamán Mejora (Stormstrike y Maelstrom Weapon), el brujo Aflicción (Wrack), el druida Equilibrio (talentos rehechos y +10 % de daño en Moonkin Form, el 25-11), las mascotas del cazador y del brujo, y más ajustes que llegarán con datos de banda. Cada rama se compara con las de su papel (tanques con tanques, sanadores con sanadores, daño con daño). Tómalo como una primera idea: la rehacemos cuando haya registros de banda.",
+      "en": "<b>Read this before looking at the letters.</b> Raids open on December 9 and there are no raid combat logs yet. These lists are <b>our average</b> of the provisional rankings published before launch: Seemeta (Oct 28) and RankedBoost (PvP, October), Noobtoboss's role lists (Oct 19) and a damage simulation from Oct 21. All of them are based on pre-launch talents and what each spec brings, not on real play. Since then Blizzard has changed several specs: Enhancement shaman (Stormstrike and Maelstrom Weapon), Affliction warlock (Wrack), Balance druid (reworked talents and +10% damage in Moonkin Form, Nov 25), hunter and warlock pets, with more tuning to come once there's raid data. Each spec is compared within its role (tanks with tanks, healers with healers, damage with damage). Treat it as a first impression: we'll redo it once there are raid logs."
     },
     "pve": [
       {
@@ -328,8 +328,8 @@
         "en": "What's the best class for PvP?"
       },
       "respuesta": {
-        "es": "No hay una sola. Las listas provisionales coinciden en el pícaro (sobre todo Subtlety), el mago de Frost y el sacerdote (Shadow y Discipline). Para campos de batalla, el druida lleva la bandera como nadie y el cazador controla desde lejos. Ojo: aún no se ha jugado JcJ a nivel 60 en Forever.",
-        "en": "There isn't just one. Provisional lists agree on rogue (especially Subtlety), Frost mage and priest (Shadow and Discipline). In battlegrounds, druids are unmatched flag carriers and hunters control from range. Keep in mind nobody has played level 60 PvP in Forever yet."
+        "es": "No hay una sola. Las listas provisionales coinciden en el pícaro (sobre todo Subtlety), el mago de Frost y el sacerdote (Shadow y Discipline). Para campos de batalla, el druida lleva la bandera como nadie y el cazador controla desde lejos. Ojo: son listas de antes del lanzamiento y todavía no hay clasificaciones de JcJ de nivel 60 hechas con partidas reales.",
+        "en": "There isn't just one. Provisional lists agree on rogue (especially Subtlety), Frost mage and priest (Shadow and Discipline). In battlegrounds, druids are unmatched flag carriers and hunters control from range. Keep in mind these are pre-launch lists, and there are no level 60 PvP rankings based on real games yet."
       }
     },
     {
@@ -358,8 +358,8 @@
         "en": "Should I pick the spec at the top of the list?"
       },
       "respuesta": {
-        "es": "No hace falta. Las listas son teoría hasta que haya registros de nivel 60, y en mazmorras y en tus primeras bandas cualquier rama sirve si la juegas bien. Elige lo que te divierta: es lo que harás durante cientos de horas.",
-        "en": "You don't need to. The lists are theory until there are level 60 logs, and any spec works in dungeons and early raids if you play it well. Pick what you enjoy: you'll be doing it for hundreds of hours."
+        "es": "No hace falta. Las listas son teoría hasta que haya registros de banda, y en mazmorras y en tus primeras bandas cualquier rama sirve si la juegas bien. Elige lo que te divierta: es lo que harás durante cientos de horas.",
+        "en": "You don't need to. The lists are theory until there are raid logs, and any spec works in dungeons and early raids if you play it well. Pick what you enjoy: you'll be doing it for hundreds of hours."
       }
     },
     {

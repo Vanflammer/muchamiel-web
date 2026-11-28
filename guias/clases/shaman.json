@@ -1,6 +1,6 @@
 {
   "slug": "shaman",
-  "actualizado": "2026-11-17",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "El chamán es un híbrido con malla que pega, cura y apoya al grupo con tótems. En Forever deja de ser exclusivo de la Horda: el <b>enano</b> puede ser chamán en la Alianza y, en la Horda, se suma el célico Formaviento (Windshaper Skyborne). Los tótems duran 5 minutos, se ponen de cuatro en cuatro con un solo hechizo y Totemic Call te los trae a tu lado. Con las notas del 2-11 sus rayos pegan bastante más y Lava Burst desaparece. Es para quien quiere hacer de todo y no le importa gestionar el maná.",
     "en": "The Shaman is a mail-wearing hybrid that hits, heals and supports the group with totems. In Forever it is no longer Horde-only: the <b>Dwarf</b> can be a Shaman on the Alliance side, and the Horde gains the Windshaper Skyborne. Totems last 5 minutes, go down four at a time with a single spell, and Totemic Call brings them back to your side. With the November 2 notes its lightning hits a lot harder and Lava Burst is gone. It suits players who want to do a bit of everything and don't mind managing mana."
@@ -40,7 +40,7 @@
     {"raza": {"es": "Célico Formaviento", "en": "Windshaper Skyborne"}, "faccion": "Horda",
      "por_que": {"es": "Raza nueva: Wind Blessed da un 3 % de celeridad y Elemental Insight un 5 % de daño contra elementales. Empieza en la Isla de Zephras y necesita el pack Heroico o superior.", "en": "New race: Wind Blessed gives 3% haste and Elemental Insight 5% damage against elementals. Starts on Zephras Isle and needs the Heroic pack or higher."}},
     {"raza": {"es": "Enano", "en": "Dwarf"}, "faccion": "Alianza",
-     "por_que": {"es": "Única opción de chamán en la Alianza. Stoneform limpia venenos, enfermedades y sangrados y reduce el daño físico; según las notas de Blizzard, Earth Fury da un 2 % más de daño y curación críticos.", "en": "The only Alliance Shaman option. Stoneform clears poisons, diseases and bleeds and reduces physical damage; per Blizzard's notes, Earth Fury adds 2% critical damage and healing."}}
+     "por_que": {"es": "Única opción de chamán en la Alianza. Stoneform limpia venenos, enfermedades y sangrados y reduce el daño físico; Artisan's Precision da un 1 % de golpe con hechizos y ataques (la nota de Blizzard del 2-11 quitó Earth Fury).", "en": "The only Alliance Shaman option. Stoneform clears poisons, diseases and bleeds and reduces physical damage; Artisan's Precision gives 1% hit with spells and attacks (Blizzard's November 2 notes removed Earth Fury)."}}
   ],
   "subir": {
     "rama": "Enhancement",
@@ -218,8 +218,8 @@
           "niveles": "40",
           "puntos": "1/1 Lightning Mastery",
           "nota": {
-            "es": "Antes Elemental Mastery. Lightning Bolt más rápido y Chain Lightning sin recarga durante un rato. Úsalo en jefes o pulls grandes. Antes pedía Lava Burst; suponemos que ahora pide Call of Thunder (sin confirmar).",
-            "en": "Formerly Elemental Mastery. Faster Lightning Bolt and no Chain Lightning cooldown for a while. Use it on bosses or big pulls. It used to require Lava Burst; we assume it now requires Call of Thunder (unconfirmed)."
+            "es": "Antes Elemental Mastery. Lightning Bolt más rápido y Chain Lightning sin recarga durante un rato. Úsalo en jefes o pulls grandes. Antes pedía Lava Burst; ahora pide Call of Thunder (así está en los datos del juego desde el arreglo del 3-11).",
+            "en": "Formerly Elemental Mastery. Faster Lightning Bolt and no Chain Lightning cooldown for a while. Use it on bosses or big pulls. It used to require Lava Burst; it now requires Call of Thunder (that's how the game data has it since the November 3 hotfix)."
           }
         },
         {
@@ -378,14 +378,14 @@
   ],
   "nivel60": {
     "intro": {
-      "es": "Al 60 se sabe qué talentos hay y cómo funcionan (cliente de la beta), pero nadie ha jugado aún contenido de 60 de Forever: las bandas llegan el 9-12. Los repartos más planificados en la calculadora son Enhancement 18/33/0, Restoration 0/10/41 y Elemental 38/13/0. Las prioridades de estadísticas son una primera aproximación de las guías y cambiarán con el equipo real. Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida para compensar; Blizzard no prevé grandes ajustes hasta que abran las bandas en diciembre. Al chamán le tocó mucho: Lava Burst eliminado, rayos y Stormstrike más fuertes y Riptide rehecho.",
-      "en": "At 60 we know which talents exist and how they work (beta client), but nobody has played Forever's level 60 content yet: raids arrive on December 9. The most planned builds on the calculator are Enhancement 18/33/0, Restoration 0/10/41 and Elemental 38/13/0. Stat priorities are a first estimate from the guides and will change once real gear is out. Since November 2 every class deals more damage and high-level enemies have more health to make up for it; Blizzard doesn't plan big tuning changes until raids open in December. The Shaman got a lot: Lava Burst removed, stronger lightning and Stormstrike, and a reworked Riptide."
+      "es": "Los árboles del 2-11 ya están en los datos del juego (arreglos del 3 y del 10-11): Improved Ghost Wolf queda en la fila 4 sin requisito y Lightning Mastery pide Call of Thunder. Las rutas de subida de esta guía terminan en repartos de 60 comprobados con esos datos: Enhancement 18/33/0, Elemental 38/13/0 y Restoration 0/10/41. Ya hay chamanes a 60 en mazmorras, pero hasta que abran las bandas el 9-12 no hay registros de daño de banda: las prioridades de estadísticas son las de las guías. Enhancement cambió mucho tras el lanzamiento: el 12-11 Stormstrike pasó al 100 % del daño del arma cada 8 s, Mental Dexterity se recortó y Maelstrom Weapon salta menos pero reduce siempre un 20 % por carga, y desde el 10-11 puedes llevar a la vez un encantamiento de arma y un tótem de arma. Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida para compensar; Blizzard no prevé grandes ajustes hasta que abran las bandas en diciembre. Al chamán le tocó mucho: Lava Burst eliminado, rayos y Stormstrike más fuertes y Riptide rehecho.",
+      "en": "The November 2 trees are now in the game data (November 3 and 10 hotfixes): Improved Ghost Wolf sits in row 4 with no prerequisite and Lightning Mastery requires Call of Thunder. This guide's leveling routes end in level 60 setups checked against that data: Enhancement 18/33/0, Elemental 38/13/0 and Restoration 0/10/41. There are level 60 shamans running dungeons, but until raids open on December 9 there are no raid damage logs: stat priorities come from guides. Enhancement changed a lot after launch: on November 12 Stormstrike became 100% weapon damage every 8 sec, Mental Dexterity was cut and Maelstrom Weapon procs less often but always cuts 20% per stack, and since November 10 you can run a weapon imbue and a weapon totem at the same time. Since November 2 every class deals more damage and high-level enemies have more health to make up for it; Blizzard doesn't plan big tuning changes until raids open in December. The Shaman got a lot: Lava Burst removed, stronger lightning and Stormstrike, and a reworked Riptide."
     },
     "ramas": [
       {"nombre": "Enhancement", "rol": {"es": "DPS cuerpo a cuerpo", "en": "Melee DPS"},
        "estadisticas": [
-         {"es": "Golpe (Hit) primero, hasta no fallar contra jefes.", "en": "Hit first, until you stop missing bosses."},
-         {"es": "Después Fuerza e Intelecto: con Mental Dexterity (desde el 12-11, hasta el 100 % del Intelecto; antes 150 %) el Intelecto también da poder de ataque, y además maná. Hay guías que ya lo ponen por delante.", "en": "Then Strength and Intellect: with Mental Dexterity (up to 100% of Intellect since November 12; it was 150%), Intellect also gives attack power, plus mana. Some guides already rank it higher."},
+         {"es": "Golpe (Hit) primero, hasta no fallar contra jefes. Blizzard no ha dado el tope de Forever; las guías calculan un 8-9 % contra jefes (sin confirmar).", "en": "Hit first, until you stop missing bosses. Blizzard hasn't given Forever's cap; guides work it out at 8-9% against bosses (unconfirmed)."},
+         {"es": "Después Fuerza: Blizzard dijo el 6-11 que quiere que sea siempre la estadística principal de Enhancement y por eso recortó Mental Dexterity el 12-11 (hasta el 100 % del Intelecto; antes 150 %). El Intelecto sigue dando algo de poder de ataque y maná, pero ya no va por delante de la Fuerza.", "en": "Then Strength: on November 6 Blizzard said it wants it to always be Enhancement's main stat, which is why it cut Mental Dexterity on November 12 (up to 100% of Intellect; it was 150%). Intellect still gives some attack power and mana, but it no longer ranks above Strength."},
          {"es": "Luego crítico (alimenta Flurry) y Agilidad.", "en": "Then crit (feeds Flurry) and Agility."}
        ],
        "rotacion": [
@@ -437,8 +437,8 @@
        ]}
     ],
     "equipo": {
-      "es": "Aún no hay listas de mejor equipo de Forever: el botín de mazmorras está renovado y las bandas abren el 9-12. Mientras, busca armas de la cadena de clase del 30-40 (Rage of the Storm, Lightning's Grasp, Tidebringer's Claw) y de mazmorra. Enhancement: arma de dos manos lenta, golpe, Fuerza e Intelecto. Elemental y Restoration: arma de una mano y escudo u objeto de mano izquierda con poder de hechizo o de curación, e Intelecto. Recuerda que llevas malla desde el 40.",
-      "en": "There are no Forever best-in-slot lists yet: dungeon loot has been redone and raids open on December 9. Meanwhile, look for weapons from the level 30-40 class chain (Rage of the Storm, Lightning's Grasp, Tidebringer's Claw) and from dungeons. Enhancement: a slow two-hander, hit, Strength and Intellect. Elemental and Restoration: a one-hander plus shield or off-hand with spell or healing power, and Intellect. Remember you wear mail from 40."
+      "es": "No hay lista única de mejor equipo: el botín de mazmorras está renovado, el de banda sigue oculto hasta el 9-12 y Blizzard dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). Las piezas de tier fabricadas de chamán ya muestran estadísticas nuevas, pero los bonus de conjunto son provisionales. Mientras, busca armas de la cadena de clase del 30-40 (Rage of the Storm, Lightning's Grasp, Tidebringer's Claw) y de mazmorra. Enhancement: arma de dos manos lenta, golpe, Fuerza e Intelecto. Elemental y Restoration: arma de una mano y escudo u objeto de mano izquierda con poder de hechizo o de curación, e Intelecto. Recuerda que llevas malla desde el 40.",
+      "en": "There is no single best-gear list: dungeon loot has been redone, raid loot stays hidden until December 9 and Blizzard says the best gear will depend on the creature type and biome of each fight (podcast of November 19). The crafted shaman tier pieces already show new stats, but the set bonuses are placeholders. Meanwhile, look for weapons from the level 30-40 class chain (Rage of the Storm, Lightning's Grasp, Tidebringer's Claw) and from dungeons. Enhancement: a slow two-hander, hit, Strength and Intellect. Elemental and Restoration: a one-hander plus shield or off-hand with spell or healing power, and Intellect. Remember you wear mail from 40."
     }
   },
   "pvp": [
@@ -483,15 +483,15 @@
     {"nombre": {"es": "Herboristería + Alquimia", "en": "Herbalism + Alchemy"}, "por_que": {"es": "Pociones de maná y elixires: el chamán vive de su maná.", "en": "Mana potions and elixirs: the Shaman lives on mana."}}
   ],
   "pendiente": [
-    {"es": "Talentos, rangos y cifras son del cliente de la beta y de sus notas: pueden cambiar al salir el 4-11.", "en": "Talents, ranks and numbers come from the beta client and notes: they may change at launch on November 4."},
-    {"es": "Racial del enano: las notas de Blizzard hablan de Earth Fury (2 % de daño crítico), pero los datos del cliente muestran Artisan's Precision (1 % de golpe). Lo confirmaremos en el juego.", "en": "Dwarf racial: Blizzard's notes mention Earth Fury (2% crit damage), but the client data shows Artisan's Precision (1% hit). We'll confirm it in game."},
     {"es": "Pasos exactos de las misiones de tótems de la Horda y de los célicos en Forever (solo están publicadas las del enano).", "en": "Exact Horde and Skyborne totem quest steps in Forever (only the Dwarf ones are published)."},
-    {"es": "Equipo y prioridades de estadísticas reales de nivel 60 (bandas el 9-12).", "en": "Real level 60 gear and stat priorities (raids on December 9)."},
-    {"es": "Si Enhancement debe priorizar Intelecto o Fuerza al 60, y si el chamán puede tanquear de verdad a ese nivel.", "en": "Whether Enhancement should favor Intellect or Strength at 60, and whether Shamans can truly tank at that level."},
-    {"es": "El árbol nuevo del 2-11 aún no está en los datos del juego: no sabemos en qué casilla de la fila 4 queda Improved Ghost Wolf ni si pide otro talento, ni si Call of Thunder ocupa el sitio de Lava Burst y Lightning Mastery lo pide como requisito. Las builds de subida siguen las notas (filas y puntos), pero esas casillas hay que comprobarlas en el juego.", "en": "The new tree from November 2 is not in the game data yet: we don't know which row 4 slot Improved Ghost Wolf takes or whether it needs another talent, nor whether Call of Thunder takes Lava Burst's slot and Lightning Mastery requires it. The leveling builds follow the notes (rows and points), but those slots need checking in game."}
+    {"es": "Equipo de banda (oculto hasta el 9-12), tope de golpe de Forever (Blizzard no lo ha dado) y pesos reales de estadísticas a 60.", "en": "Raid gear (hidden until December 9), Forever's hit cap (Blizzard hasn't given it) and real stat weights at 60."},
+    {"es": "Si el chamán puede tanquear de verdad a nivel 60 en bandas.", "en": "Whether Shamans can truly tank raids at level 60."}
   ],
   "fuentes": [
-    {"nombre": "Talents Forever (cliente de la beta, CC BY 4.0)", "url": "https://talentsforever.com/shaman"},
+    {"nombre": "Wowhead: Blizzard quiere acabar con la idea de un único mejor equipo (pódcast de Forever, 19-11)", "url": "https://www.wowhead.com/news=383931/blizzard-wants-to-get-rid-of-bis-in-wow-forever"},
+    {"nombre": "Blizzard: arreglos del 25 de noviembre (Chain Lightning)", "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-25-2026/2403040/16"},
+    {"nombre": "Wowhead: estadísticas de los conjuntos de tier fabricados", "url": "https://www.wowhead.com/news=383946/itemization-of-crafted-tier-sets-revealed-in-wow-forevers-first-raid-tier"},
+    {"nombre": "Talents Forever (datos del juego con los arreglos, CC BY 4.0)", "url": "https://talentsforever.com/shaman"},
     {"nombre": "Notas de desarrollo de Blizzard (2 de noviembre)", "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9"},
     {"nombre": "Blizzard: lanzamiento de WoW Forever", "url": "https://news.blizzard.com/en-us/article/24302093/"},
     {"nombre": "Blizzard: célicos y la Isla de Zephras", "url": "https://news.blizzard.com/es-es/article/24302071"},

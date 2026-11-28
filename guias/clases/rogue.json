@@ -1,6 +1,6 @@
 {
   "slug": "rogue",
-  "actualizado": "2026-11-03",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "El pícaro es el especialista en cuerpo a cuerpo que pega desde las sombras: sigilo, venenos, aturdimientos y mucho daño a un solo objetivo. En Forever gana <b>Shank</b> (un golpe con la mano izquierda que te devuelve energía), <b>Mutilate</b> y <b>Venom</b> (Assassination), puede usar <b>hachas</b> y un único talento, <b>Hack and Slash</b>, sirve para cualquier arma. Es para quien disfruta eligiendo cuándo empieza la pelea y quién la termina.",
     "en": "The rogue is the melee specialist who strikes from the shadows: stealth, poisons, stuns and heavy single-target damage. Forever adds <b>Shank</b> (an off-hand strike that gives Energy back), <b>Mutilate</b> and <b>Venom</b> (Assassination), lets rogues use <b>axes</b>, and a single talent, <b>Hack and Slash</b>, now works with every weapon type. It suits players who like choosing when a fight starts and who ends it."
@@ -237,8 +237,8 @@
         "niveles": "24-26",
         "puntos": "2/2 Composure, 1/1 Flawless Execution",
         "nota": {
-          "es": "Composure (nuevo, fila 3): Poised te ahorra 10 de energía más al abrir (20 en total). Flawless Execution: Eviscerate cuesta 15 de energía menos (antes, 10). (Árbol nuevo del 2-11: la fila sale de la nota de Blizzard; columna y requisito, por confirmar en el juego.)",
-          "en": "Composure (new, row 3): Poised saves 10 more Energy on your opener (20 in total). Flawless Execution: Eviscerate costs 15 less Energy (was 10). (New November 2 tree: the row comes from Blizzard's note; column and prerequisite still to be confirmed in game.)"
+          "es": "Composure (nuevo, fila 3): Poised te ahorra 10 de energía más al abrir (20 en total). Flawless Execution: Eviscerate cuesta 15 de energía menos (antes, 10). (Árbol del 2-11, ya comprobado en los datos del juego tras el arreglo del 3-11.)",
+          "en": "Composure (new, row 3): Poised saves 10 more Energy on your opener (20 in total). Flawless Execution: Eviscerate costs 15 less Energy (was 10). (November 2 tree, now checked in the game data after the November 3 hotfix.)"
         }
       },
       {
@@ -269,8 +269,8 @@
         "niveles": "36-39",
         "puntos": "2/2 Dual Wield Specialization, 2/2 Weapon Expertise",
         "nota": {
-          "es": "Dual Wield Specialization bajó a la fila 5 y ahora tiene 2 puntos: +50 % de daño con la mano izquierda (también Shank). Weapon Expertise subió a la fila 4; antes pedía Blade Flurry, que ya tienes. Con esto llegas a 30 puntos en Combat. (Árbol nuevo del 2-11: la fila sale de la nota de Blizzard; columna y requisito, por confirmar en el juego.)",
-          "en": "Dual Wield Specialization moved down to row 5 and now has 2 ranks: +50% off-hand damage (Shank included). Weapon Expertise moved up to row 4; it used to require Blade Flurry, which you already have. This takes you to 30 points in Combat. (New November 2 tree: the row comes from Blizzard's note; column and prerequisite still to be confirmed in game.)"
+          "es": "Dual Wield Specialization bajó a la fila 5 y ahora tiene 2 puntos: +50 % de daño con la mano izquierda (también Shank). Weapon Expertise subió a la fila 4 y ahora pide Precision (3/3), que ya tienes. Con esto llegas a 30 puntos en Combat. (Árbol del 2-11, ya comprobado en los datos del juego tras el arreglo del 3-11.)",
+          "en": "Dual Wield Specialization moved down to row 5 and now has 2 ranks: +50% off-hand damage (Shank included). Weapon Expertise moved up to row 4 and now requires Precision (3/3), which you already have. This takes you to 30 points in Combat. (November 2 tree, now checked in the game data after the November 3 hotfix.)"
         }
       },
       {
@@ -624,8 +624,8 @@
       },
       "items": [
         {
-          "es": "<b>Cuándo:</b> los venenos llegan a nivel 20 con una misión de clase (las guías la sitúan entre los niveles 20 y 24). Ese nivel aprendes Instant Poison y Crippling Poison; luego, Mind-numbing (24), Deadly (30) y Wound (32), y sus rangos nuevos hasta el 60.",
-          "en": "<b>When:</b> poisons arrive at level 20 through a class quest (guides place it between levels 20 and 24). At that point you learn Instant Poison and Crippling Poison; later come Mind-numbing (24), Deadly (30) and Wound (32), with new ranks up to 60."
+          "es": "<b>Cuándo:</b> los venenos llegan a nivel 20 con una misión de clase (las guías la sitúan entre los niveles 20 y 24). Ese nivel aprendes Instant Poison y Crippling Poison; luego, Mind-numbing (24), Deadly (30) y Wound (32), y sus rangos nuevos hasta el 60. Desde el 25-11, y de forma temporal mientras Blizzard arregla un fallo, los venenos y el Blinding Powder se ligan al recogerlos: no se pueden vender ni pasar a otro personaje.",
+          "en": "<b>When:</b> poisons arrive at level 20 through a class quest (guides place it between levels 20 and 24). At that point you learn Instant Poison and Crippling Poison; later come Mind-numbing (24), Deadly (30) and Wound (32), with new ranks up to 60. Since 25 November, and only for now while Blizzard fixes a bug, poisons and Blinding Powder are bind on pickup: you can't sell them or pass them to another character."
         },
         {
           "es": "<b>Para subir:</b> Instant Poison en las dos armas. Las peleas son cortas y el daño inmediato rinde más.",
@@ -648,8 +648,8 @@
           "en": "<b>Lockpicking:</b> Pick Lock is learned from the trainer at level 16 and needs Thieves' Tools. It opens locked chests, the Junkboxes you get from Pick Pocket and some dungeon doors that work as shortcuts."
         },
         {
-          "es": "<b>Cómo subirla:</b> la habilidad sube abriendo cerraduras de tu nivel. Ve abriendo las Junkboxes que robes mientras subes y no te quedarás atrás. Cada mejora de habilidad depende de tu nivel de personaje.",
-          "en": "<b>How to raise it:</b> the skill goes up by opening locks at your level. Open the Junkboxes you steal as you level and you will not fall behind. How high it can go depends on your character level."
+          "es": "<b>Cómo subirla:</b> la habilidad sube abriendo cerraduras de tu nivel. Ve abriendo las Junkboxes que robes mientras subes y no te quedarás atrás. Cada mejora de habilidad depende de tu nivel de personaje. El tope sigue en 300 (con 300 abres la puerta de La Masacre Norte sin la Crescent Key), pero el truco de Classic de la cerradura de Shadowforge en Profundidades de Roca Negra ya no sirve: deja de dar puntos hacia los 265. Para los últimos puntos, los Scarlet Footlockers de Tyr's Hand (Tierras de la Peste del Este), entre élites.",
+          "en": "<b>How to raise it:</b> the skill goes up by opening locks at your level. Open the Junkboxes you steal as you level and you will not fall behind. How high it can go depends on your character level. The cap is still 300 (at 300 you can open the Dire Maul North door without the Crescent Key), but the Classic trick with the Shadowforge lock in Blackrock Depths no longer works: it stops giving points around 265. For the last points, use the Scarlet Footlockers in Tyr's Hand (Eastern Plaguelands), among elites."
         }
       ]
     },
@@ -766,8 +766,8 @@
   },
   "nivel60": {
     "intro": {
-      "es": "El 2-11 Blizzard reorganizó los tres árboles del pícaro y las builds de la calculadora de la beta ya no se pueden hacer. Las de abajo son las de esta guía, con las filas que da la nota: tómalas como provisionales hasta verlas en el juego. Ese mismo día subió el daño de todas las clases y la vida de los enemigos de nivel alto, y no prevé grandes ajustes hasta las bandas de diciembre. La beta se quedó en nivel 30: nadie ha probado aún el 60 en Forever.",
-      "en": "On November 2 Blizzard reorganized all three rogue trees, so the beta calculator builds can no longer be made. The ones below are this guide's, using the rows given in the note: treat them as provisional until you see them in game. The same day it raised damage for every class and health for high-level enemies, and it doesn't plan big tuning changes until the December raids. The beta stopped at level 30: nobody has played 60 in Forever yet."
+      "es": "El 2-11 Blizzard reorganizó los tres árboles del pícaro y las builds de la calculadora de la beta ya no se pueden hacer. El árbol ya está en los datos del juego (arreglo del 3-11): Weapon Expertise pide Precision, Mutilate pide Venom y Death Mark pide Preparation, y los tres repartos de 60 de esta guía (15/36/0 Combat, 37/14/0 Assassination y 18/0/33 Subtlety) encajan tal cual. Ese mismo día Blizzard subió el daño de todas las clases y la vida de los enemigos de nivel alto, y no prevé grandes ajustes hasta las bandas (abren el 9 de diciembre). Desde el lanzamiento: Shank ya no quita tus puntos de combo de otros objetivos si no llevas Boot Knife y los venenos ya no pasan de su rango máximo (16-11), Blade Flurry hace que Shank golpee a un segundo objetivo (20-11) y Poised se quita al usar Sap o Distract en sigilo (25-11). Ya hay pícaros a 60 en mazmorras, pero sin bandas no hay registros de daño de banda.",
+      "en": "On November 2 Blizzard reorganized all three rogue trees, so the beta calculator builds can no longer be made. The tree is now in the game data (November 3 hotfix): Weapon Expertise requires Precision, Mutilate requires Venom and Death Mark requires Preparation, and this guide's three level 60 setups (15/36/0 Combat, 37/14/0 Assassination and 18/0/33 Subtlety) fit as they are. The same day Blizzard raised damage for every class and health for high-level enemies, and it doesn't plan big tuning changes until raids open on 9 December. Since launch: Shank no longer wipes your combo points on other targets if you don't have Boot Knife and poisons no longer go past their top rank (November 16), Blade Flurry makes Shank hit a second target (November 20) and Poised is removed when you use Sap or Distract in stealth (November 25). There are level 60 rogues running dungeons, but with no raids there are no raid damage logs."
     },
     "ramas": [
       {
@@ -782,8 +782,8 @@
             "en": "Agility first: it gives Attack Power, crit and dodge."
           },
           {
-            "es": "Golpe (hit) hasta que no falles, luego crítico y poder de ataque; el tope exacto en Forever está por confirmar.",
-            "en": "Hit until you stop missing, then crit and Attack Power; the exact cap in Forever is not confirmed yet."
+            "es": "Golpe (hit) hasta que no falles, luego crítico y poder de ataque; Blizzard no ha dado el tope de Forever; las guías calculan un 8-9 % contra jefes con un arma y bastante más con dos (sin confirmar).",
+            "en": "Hit until you stop missing, then crit and Attack Power; Blizzard hasn't given Forever's cap; guides work it out at 8-9% against bosses with one weapon and a lot more when dual-wielding (unconfirmed)."
           },
           {
             "es": "Strength solo da poder de ataque: por detrás de Agility.",
@@ -935,8 +935,8 @@
       }
     ],
     "equipo": {
-      "es": "Aún no hay lista de mejor equipo de Forever: las mazmorras tienen botín renovado y las bandas llegan el 9 de diciembre. Busca cuero con Agility, golpe y crítico. Combat puede usar cualquier arma (espadas y hachas son lo más seguro); Assassination necesita dos dagas; Subtlety, daga en la principal para Ambush y Backstab.",
-      "en": "There is no Forever best-in-slot list yet: dungeons have reworked loot and raids arrive on 9 December. Look for leather with Agility, hit and crit. Combat can use any weapon (swords and axes are the safest bet); Assassination needs two daggers; Subtlety wants a main-hand dagger for Ambush and Backstab."
+      "es": "No hay lista única de mejor equipo: las mazmorras tienen botín renovado, el de banda sigue oculto hasta el 9 de diciembre y Blizzard dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). Desde el 20-11 el bonus de 3 piezas de Stormshroud es más flojo (3 % por golpe y 18 de energía). Busca cuero con Agility, golpe y crítico. Combat puede usar cualquier arma (espadas y hachas son lo más seguro); Assassination necesita dos dagas; Subtlety, daga en la principal para Ambush y Backstab.",
+      "en": "There is no single best-gear list: dungeons have reworked loot, raid loot stays hidden until 9 December and Blizzard says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). Since 20 November the Stormshroud 3-piece bonus is weaker (3% per hit and 18 energy). Look for leather with Agility, hit and crit. Combat can use any weapon (swords and axes are the safest bet); Assassination needs two daggers; Subtlety wants a main-hand dagger for Ambush and Backstab."
     }
   },
   "pvp": [
@@ -1180,31 +1180,44 @@
   ],
   "pendiente": [
     {
-      "es": "Nombre exacto de la misión de venenos en Forever y su nivel (en Classic eran Klaven's Tower para la Alianza y Mission: Possible But Not Probable para la Horda).",
-      "en": "Exact name and level of the poison quest in Forever (in Classic they were Klaven's Tower for the Alliance and Mission: Possible But Not Probable for the Horde)."
+      "es": "Nombre exacto de la misión de venenos en Forever: las guías coinciden en que la da el instructor a nivel 20, pero no en el nombre (en Classic eran Klaven's Tower para la Alianza y Mission: Possible But Not Probable para la Horda).",
+      "en": "Exact name of the poison quest in Forever: guides agree your trainer gives it at level 20, but not on the name (in Classic they were Klaven's Tower for the Alliance and Mission: Possible But Not Probable for the Horde)."
     },
     {
-      "es": "Tope de golpe (hit) y prioridad exacta de estadísticas a nivel 60.",
-      "en": "Hit cap and exact stat priority at level 60."
+      "es": "Tope de golpe (hit) y prioridad exacta de estadísticas a nivel 60: Blizzard no da cifras y las guías usan cálculos propios.",
+      "en": "Hit cap and exact stat priority at level 60: Blizzard gives no numbers and guides use their own maths."
     },
     {
-      "es": "Mejor equipo y armas de Forever: botín de mazmorras renovado y bandas desde el 9-12-2026.",
-      "en": "Forever's best gear and weapons: reworked dungeon loot and raids from 9 Dec 2026."
+      "es": "Equipo de banda: oculto hasta el 9-12-2026; los bonus de los conjuntos de tier fabricados son provisionales.",
+      "en": "Raid gear: hidden until 9 Dec 2026; the crafted tier set bonuses are placeholders."
     },
     {
-      "es": "Qué rama da más daño en banda: hay que esperar a los primeros registros.",
-      "en": "Which tree deals the most raid damage: we need the first logs."
+      "es": "Qué rama da más daño en banda: hay que esperar a los primeros registros, a partir del 9-12.",
+      "en": "Which tree deals the most raid damage: we need the first logs, from 9 December."
     },
     {
-      "es": "Árbol de talentos nuevo del 2-11: la nota de Blizzard da la fila de cada talento cambiado, pero no la columna ni los requisitos (flechas). Por confirmar sobre todo Weapon Expertise (antes pedía Blade Flurry), Venom y Mutilate (antes Venom pedía Mutilate), Death Mark y Dual Wield Specialization. Las tres builds toman también los talentos que eran requisito, por si siguen siéndolo; las revisaremos en cuanto el árbol esté en el juego (5-11). Tampoco se sabe si Shank da puntos de combo por sí solo (la nota no lo dice).",
-      "en": "New November 2 talent tree: Blizzard's note gives the row of every changed talent, but not the column or prerequisites (arrows). Still to confirm: Weapon Expertise (used to require Blade Flurry), Venom and Mutilate (Venom used to require Mutilate), Death Mark and Dual Wield Specialization. All three builds also take the talents that used to be prerequisites, in case they still are; we'll review them once the tree is in game (November 5). It's also unknown whether Shank awards combo points on its own (the note doesn't say)."
+      "es": "Si Shank da puntos de combo por sí solo sin Boot Knife: ni la nota de Blizzard ni el texto del hechizo lo dicen.",
+      "en": "Whether Shank awards combo points on its own without Boot Knife: neither Blizzard's note nor the spell text says so."
     },
     {
-      "es": "Si Forever cambia el tope de Pick Lock respecto a Classic y cómo se consigue Thistle Tea.",
-      "en": "Whether Forever changes Pick Lock's skill cap from Classic, and how Thistle Tea is obtained."
+      "es": "Cómo se consigue Thistle Tea en Forever: algunas guías lo unen a la misión de venenos del nivel 20, sin confirmar.",
+      "en": "How Thistle Tea is obtained in Forever: some guides tie it to the level 20 poison quest, unconfirmed."
     }
   ],
   "fuentes": [
+    {"nombre": "Wowhead: Blizzard quiere acabar con la idea de un único mejor equipo (pódcast de Forever, 19-11)", "url": "https://www.wowhead.com/news=383931/blizzard-wants-to-get-rid-of-bis-in-wow-forever"},
+    {
+      "nombre": "Blizzard: arreglos del 25 de noviembre (venenos, Poised)",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-25-2026/2403040/16"
+    },
+    {
+      "nombre": "Blizzard: arreglos del 16 y 20 de noviembre (Shank, Stormshroud)",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-20-2026/2403040/14"
+    },
+    {
+      "nombre": "Wowhead: cómo subir Lockpicking a 300 en Forever",
+      "url": "https://www.wowhead.com/news=383884/the-best-way-to-level-lockpicking-to-max-in-wow-forever"
+    },
     {
       "nombre": "Notas de desarrollo de Blizzard (2 de noviembre)",
       "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9"
@@ -1322,8 +1335,8 @@
           "niveles": "31-36",
           "puntos": "1/1 Venom, 5/5 Relentless Strikes",
           "nota": {
-            "es": "Venom bajó a la fila 5 y ahora es pasivo: tras usar Shank, tus venenos hacen un 30 % más de daño y se aplican un 20 % más durante 6 s. Relentless Strikes pasó a la fila 5 con 5 puntos: un 20 % por punto de combo de recuperar 25 de energía. (Árbol nuevo del 2-11: la fila sale de la nota de Blizzard; columna y requisito, por confirmar en el juego.)",
-            "en": "Venom moved down to row 5 and is now passive: after Shank, your poisons deal 30% more damage and apply 20% more often for 6 sec. Relentless Strikes moved to row 5 with 5 ranks: a 20% chance per combo point to restore 25 Energy. (New November 2 tree: the row comes from Blizzard's note; column and prerequisite still to be confirmed in game.)"
+            "es": "Venom bajó a la fila 5 y ahora es pasivo: tras usar Shank, tus venenos hacen un 30 % más de daño y se aplican un 20 % más durante 6 s. Relentless Strikes pasó a la fila 5 con 5 puntos: un 20 % por punto de combo de recuperar 25 de energía. (Árbol del 2-11, ya comprobado en los datos del juego tras el arreglo del 3-11.)",
+            "en": "Venom moved down to row 5 and is now passive: after Shank, your poisons deal 30% more damage and apply 20% more often for 6 sec. Relentless Strikes moved to row 5 with 5 ranks: a 20% chance per combo point to restore 25 Energy. (November 2 tree, now checked in the game data after the November 3 hotfix.)"
           }
         },
         {
@@ -1338,8 +1351,8 @@
           "niveles": "40",
           "puntos": "1/1 Mutilate",
           "nota": {
-            "es": "Desde el 2-11 es el talento final (fila 7): ya no llega al 30, sino al 40. Golpe con las dos dagas (90 % del daño del arma, antes 75 %) que da 2 puntos de combo y pega más si el objetivo está envenenado. Hasta aquí subes con Sinister Strike; busca ya dos dagas. (Árbol nuevo del 2-11: la fila sale de la nota de Blizzard; columna y requisito, por confirmar en el juego.)",
-            "en": "Since November 2 it is the final talent (row 7): it no longer comes at 30 but at 40. A strike with both daggers (90% weapon damage, was 75%) that awards 2 combo points and hits harder on poisoned targets. Until here you level with Sinister Strike; get two daggers now. (New November 2 tree: the row comes from Blizzard's note; column and prerequisite still to be confirmed in game.)"
+            "es": "Desde el 2-11 es el talento final (fila 7): ya no llega al 30, sino al 40. Golpe con las dos dagas (90 % del daño del arma, antes 75 %) que da 2 puntos de combo y pega más si el objetivo está envenenado. Hasta aquí subes con Sinister Strike; busca ya dos dagas. (Árbol del 2-11, ya comprobado en los datos del juego tras el arreglo del 3-11.)",
+            "en": "Since November 2 it is the final talent (row 7): it no longer comes at 30 but at 40. A strike with both daggers (90% weapon damage, was 75%) that awards 2 combo points and hits harder on poisoned targets. Until here you level with Sinister Strike; get two daggers now. (November 2 tree, now checked in the game data after the November 3 hotfix.)"
           }
         },
         {
@@ -1432,16 +1445,16 @@
           "niveles": "35-39",
           "puntos": "5/5 Boot Knife",
           "nota": {
-            "es": "Nuevo (fila 6), en lugar de Quietus y Cutthroat: Shank (desde el 24) siempre suma 2 puntos de combo al objetivo. (Árbol nuevo del 2-11: la fila sale de la nota de Blizzard; columna y requisito, por confirmar en el juego.)",
-            "en": "New (row 6), replacing Quietus and Cutthroat: Shank (from 24) always adds 2 combo points to the target. (New November 2 tree: the row comes from Blizzard's note; column and prerequisite still to be confirmed in game.)"
+            "es": "Nuevo (fila 6), en lugar de Quietus y Cutthroat: Shank (desde el 24) siempre suma 2 puntos de combo al objetivo. (Árbol del 2-11, ya comprobado en los datos del juego tras el arreglo del 3-11.)",
+            "en": "New (row 6), replacing Quietus and Cutthroat: Shank (from 24) always adds 2 combo points to the target. (November 2 tree, now checked in the game data after the November 3 hotfix.)"
           }
         },
         {
           "niveles": "40",
           "puntos": "1/1 Death Mark",
           "nota": {
-            "es": "Talento final nuevo, en lugar de Thousand Cuts: finalizador a 20 m que marca al objetivo, guarda parte del daño que le haces (el de Garrote y Rupture, al doble) y a los 6 s lo suelta de golpe. Antes, Thousand Cuts pedía Preparation, que ya tienes. (Árbol nuevo del 2-11: la fila sale de la nota de Blizzard; columna y requisito, por confirmar en el juego.)",
-            "en": "New final talent, replacing Thousand Cuts: a 20-yard finisher that marks the target, stores part of the damage you deal (Garrote and Rupture at double rate) and releases it after 6 sec. Thousand Cuts used to require Preparation, which you already have. (New November 2 tree: the row comes from Blizzard's note; column and prerequisite still to be confirmed in game.)"
+            "es": "Talento final nuevo, en lugar de Thousand Cuts: finalizador a 20 m que marca al objetivo, guarda parte del daño que le haces (el de Garrote y Rupture, al doble) y a los 6 s lo suelta de golpe. Pide Preparation, que ya tienes. (Árbol del 2-11, ya comprobado en los datos del juego tras el arreglo del 3-11.)",
+            "en": "New final talent, replacing Thousand Cuts: a 20-yard finisher that marks the target, stores part of the damage you deal (Garrote and Rupture at double rate) and releases it after 6 sec. It requires Preparation, which you already have. (November 2 tree, now checked in the game data after the November 3 hotfix.)"
           }
         },
         {

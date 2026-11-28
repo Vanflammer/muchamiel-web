@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "intro": {
-    "es": "Trucos para todas las clases que ahorran tiempo y oro desde el primer día: dónde aprender cada arma, cómo funcionan las habilidades de arma y cómo tener bolsas pronto. Lo que viene de la beta (tope de nivel 30) lo indicamos.",
-    "en": "Tips for every class that save time and gold from day one: where to learn each weapon, how weapon skills work and how to get bags early. Anything that comes from the beta (level cap 30) is marked as such."
+    "es": "Trucos para todas las clases que ahorran tiempo y oro desde el primer día: dónde aprender cada arma, cómo funcionan las habilidades de arma, cómo tener bolsas pronto y cuándo subir de rango las profesiones secundarias. Algunos precios son los que se vieron en la beta y lo indicamos.",
+    "en": "Tips for every class that save time and gold from day one: where to learn each weapon, how weapon skills work, how to get bags early and when to rank up the secondary professions. Some prices are the ones seen in the beta, and we say so."
   },
   "trucos": [
     {
@@ -35,8 +35,8 @@
         "en": "Bags from level 1 with Tailoring"
       },
       "texto": {
-        "es": "Aprende Sastrería (Tailoring) con el instructor de tu ciudad: el rango de aprendiz cuesta 10 de cobre. En la beta el patrón de <b>Linen Bag</b> (bolsa de 6 huecos) costaba 1 de plata y pedía solo 5 puntos de Sastrería. Cada bolsa lleva 3 <b>Bolt of Linen Cloth</b> (2 <b>Linen Cloth</b> por rollo, es decir, 6 telas) y 3 <b>Coarse Thread</b>, que se compra en el vendedor de oficios. La tela de lino cae de los humanoides de las primeras zonas, así que en pocos niveles puedes llenar tus cuatro huecos de bolsa. Si luego no quieres la profesión, la puedes olvidar.",
-        "en": "Learn Tailoring from your city's trainer: the apprentice rank costs 10 copper. In the beta the <b>Linen Bag</b> pattern (a 6-slot bag) cost 1 silver and needed only 5 Tailoring. Each bag takes 3 <b>Bolt of Linen Cloth</b> (2 <b>Linen Cloth</b> per bolt, so 6 cloth) and 3 <b>Coarse Thread</b>, sold by the trade goods vendor. Linen drops from humanoids in the starting zones, so within a few levels you can fill all four bag slots. If you don't want the profession later, you can unlearn it."
+        "es": "Aprende Sastrería (Tailoring) con el instructor de tu ciudad: el rango de aprendiz cuesta 10 de cobre. El patrón de <b>Linen Bag</b> (bolsa de 6 huecos) pide solo 5 puntos de Sastrería y cuesta muy poco (1 de plata en la beta). Cada bolsa lleva 3 <b>Bolt of Linen Cloth</b> (2 <b>Linen Cloth</b> por rollo, es decir, 6 telas) y 3 <b>Coarse Thread</b>, que se compra en el vendedor de oficios. La tela de lino cae de los humanoides de las primeras zonas, así que en pocos niveles puedes llenar tus cuatro huecos de bolsa. Además, en Forever tienes un quinto hueco solo para una bolsa de componentes (materiales de profesión): los instructores de Minería, Desuello y Herboristería venden desde el nivel 1 una pequeña para su oficio, y los sastres hacen otras más grandes. Si luego no quieres la profesión, la puedes olvidar.",
+        "en": "Learn Tailoring from your city's trainer: the apprentice rank costs 10 copper. The <b>Linen Bag</b> pattern (a 6-slot bag) needs only 5 Tailoring and costs very little (1 silver in the beta). Each bag takes 3 <b>Bolt of Linen Cloth</b> (2 <b>Linen Cloth</b> per bolt, so 6 cloth) and 3 <b>Coarse Thread</b>, sold by the trade goods vendor. Linen drops from humanoids in the starting zones, so within a few levels you can fill all four bag slots. On top of that, Forever gives you a fifth slot just for a reagent bag (profession materials): the Mining, Skinning and Herbalism trainers sell a small one for their trade from level 1, and tailors make bigger ones. If you don't want the profession later, you can unlearn it."
       },
       "icono": "inv_misc_bag_10",
       "clases": []
@@ -47,8 +47,8 @@
         "en": "Bags from the bag vendor"
       },
       "texto": {
-        "es": "Si no quieres fabricarlas, las capitales tienen un vendedor de bolsas (Bag Vendor). En la beta, en Orgrimmar: <b>Small Brown Pouch</b> (6 huecos) por 5 de plata, <b>Brown Leather Satchel</b> por 25 de plata, <b>Heavy Brown Bag</b> por 2 de oro y <b>Huge Brown Sack</b> por 10 de oro; cuanto más cara, más huecos. Al empezar, la de 5 de plata ya compensa: vende lo que no uses y compra una en tu primera visita a la ciudad.",
-        "en": "If you'd rather not craft them, capital cities have a Bag Vendor. In the beta, in Orgrimmar: <b>Small Brown Pouch</b> (6 slots) for 5 silver, <b>Brown Leather Satchel</b> for 25 silver, <b>Heavy Brown Bag</b> for 2 gold and <b>Huge Brown Sack</b> for 10 gold; the pricier, the more slots. Early on the 5-silver pouch is already worth it: sell what you don't need and buy one on your first trip to town."
+        "es": "Si no quieres fabricarlas, las capitales tienen un vendedor de bolsas (Bag Vendor). Precios vistos en la beta en Orgrimmar: <b>Small Brown Pouch</b> (6 huecos) por 5 de plata, <b>Brown Leather Satchel</b> por 25 de plata, <b>Heavy Brown Bag</b> por 2 de oro y <b>Huge Brown Sack</b> por 10 de oro; cuanto más cara, más huecos. Al empezar, la de 5 de plata ya compensa: vende lo que no uses y compra una en tu primera visita a la ciudad. Y no olvides las bolsas gratis: cada zona de inicio de Forever tiene una misión nueva que da una bolsa de 6 huecos, y varias misiones mientras subes dan bolsas de 8 a 18 huecos.",
+        "en": "If you'd rather not craft them, capital cities have a Bag Vendor. Prices seen in the beta in Orgrimmar: <b>Small Brown Pouch</b> (6 slots) for 5 silver, <b>Brown Leather Satchel</b> for 25 silver, <b>Heavy Brown Bag</b> for 2 gold and <b>Huge Brown Sack</b> for 10 gold; the pricier, the more slots. Early on the 5-silver pouch is already worth it: sell what you don't need and buy one on your first trip to town. And don't miss the free bags: every Forever starting zone has a new quest that gives a 6-slot bag, and several quests along the way give bags of 8 to 18 slots."
       },
       "icono": "inv_misc_bag_09",
       "clases": []
@@ -59,10 +59,22 @@
         "en": "Flights: stopping halfway can be cheaper"
       },
       "texto": {
-        "es": "Un vuelo directo no siempre es el más barato: el precio va por tramos y algunas rutas largas cuestan más que la suma de sus trozos. En la beta, de Cima del Trueno (Thunder Bluff) a Trinquete (Ratchet) costaba 2 de plata y 97 de cobre directo, y 2 de plata y 9 de cobre si volabas primero al Cruce (The Crossroads) y desde allí tomabas otro vuelo. Al principio, cuando cada moneda cuenta, compara con el maestro de vuelo antes de elegir destino. Dato visto en la beta: los precios pueden cambiar.",
-        "en": "A direct flight isn't always the cheapest: prices go by leg, and some long routes cost more than their parts added up. In the beta, Thunder Bluff to Ratchet cost 2 silver 97 copper direct, but 2 silver 9 copper if you flew to The Crossroads first and took a second flight from there. Early on, when every coin counts, check the flight master before picking a destination. Seen in the beta: prices may change."
+        "es": "Un vuelo directo no siempre es el más barato: el precio va por tramos y algunas rutas largas cuestan más que la suma de sus trozos. Por ejemplo, en la beta, de Cima del Trueno (Thunder Bluff) a Trinquete (Ratchet) costaba 2 de plata y 97 de cobre directo, y 2 de plata y 9 de cobre si volabas primero al Cruce (The Crossroads) y desde allí tomabas otro vuelo. Al principio, cuando cada moneda cuenta, compara con el maestro de vuelo antes de elegir destino. Si tienes el talento de Legado <b>Frequent Flier</b>, los vuelos cuestan la mitad.",
+        "en": "A direct flight isn't always the cheapest: prices go by leg, and some long routes cost more than their parts added up. For example, in the beta, Thunder Bluff to Ratchet cost 2 silver 97 copper direct, but 2 silver 9 copper if you flew to The Crossroads first and took a second flight from there. Early on, when every coin counts, check the flight master before picking a destination. With the <b>Frequent Flier</b> Legacy perk, flights cost half."
       },
       "icono": "ability_mount_wyvern_01",
+      "clases": []
+    },
+    {
+      "titulo": {
+        "es": "Profesiones secundarias: cuándo subir de rango",
+        "en": "Secondary professions: when to rank up"
+      },
+      "texto": {
+        "es": "Comprobado en el juego: el rango Experto (Expert) de <b>Primeros auxilios</b> y de <b>Sastrería</b> se aprende con el instructor a partir del nivel 17-18, y el libro de <b>Pesca</b> Experto pide nivel 20. Si te quedas atascado en 150 de habilidad antes de esos niveles, no es un fallo: espera al nivel y vuelve al instructor.",
+        "en": "Checked in game: the Expert rank of <b>First Aid</b> and <b>Tailoring</b> is learned from the trainer from level 17-18, and the Expert <b>Fishing</b> book requires level 20. If you get stuck at 150 skill before those levels, it's not a bug: wait for the level and go back to the trainer."
+      },
+      "icono": "inv_misc_book_09",
       "clases": []
     }
   ],
@@ -208,6 +220,10 @@
     {
       "nombre": "Warcraft Wiki: maestros de armas",
       "url": "https://warcraft.wiki.gg/wiki/Weapon_master"
+    },
+    {
+      "nombre": "Wowhead — bolsas y almacenamiento en Forever",
+      "url": "https://www.wowhead.com/forever/guide/bags-storage-bank"
     }
   ]
 }

@@ -954,7 +954,7 @@ A_MEDIAS = [  # (nivel, icono, título, texto, fuente)
      'En la beta hay un aprendiz de joyero en Dalaran y un escriba en Durotar que te dicen que vuelvas más adelante, y la habilidad de Inscripción ya sale en la hoja de personaje. Blizzard no lo ha anunciado.',
      'Cliente de la beta'),
     ('confirmado', 'achievement_bg_killxenemies_generalsroom', 'Reinos Hardcore',
-     'Blizzard ha dicho que llegarán, pero más adelante y sin fecha. Al lanzamiento habrá Normal, JcJ, Rol y Rol-JcJ.',
+     'Blizzard ha dicho que llegarán, pero más adelante y sin fecha. Por ahora hay Normal, JcJ, Rol y Rol-JcJ.',
      'Blizzard'),
     ('pista', 'spell_fire_fire', 'Las hogueras harán menos daño',
      'En la beta la gente usaba las hogueras para matar a otros jugadores. Dicen que lo van a revisar sin quitarles todo el daño. No han dicho cómo quedará.',
@@ -963,7 +963,7 @@ A_MEDIAS = [  # (nivel, icono, título, texto, fuente)
      'Se lo pidieron en el pódcast: que los objetos de misión salgan para todo el grupo. Respuesta: «nunca digas nunca». Ya lo han mejorado algo y no descartan ajustarlo más.',
      'Pódcast oficial, episodio 5'),
     ('pista', 'inv_misc_map_01', 'Jugar con gente de América',
-     'No al lanzamiento: Europa y América van separadas. No lo descartan para más adelante, pero tiene complicaciones técnicas. Dentro de Europa sí eliges tu idioma preferido en las opciones.',
+     'Por ahora no: Europa y América van separadas. No lo descartan para más adelante, pero tiene complicaciones técnicas. Dentro de Europa sí eliges tu idioma preferido en las opciones.',
      'Pódcast oficial, episodio 5'),
     ('pista', 'inv_misc_key_03', 'Algo parecido a una sintonización en las bandas nuevas',
      'Onyxia sigue con su cadena de siempre, por personaje. Las Cavernas del Túmulo y Cima Hyjal no tendrán una sintonización que te impida entrar, pero sí «algo parecido» que habrá que descubrir investigando para tener la experiencia completa. '
@@ -973,7 +973,7 @@ A_MEDIAS = [  # (nivel, icono, título, texto, fuente)
      'En Season of Discovery los metieron en instancias. Para Forever no lo han decidido: quieren recuperar la pelea por un recurso escaso, sin prometer nada.',
      'Pódcast oficial, episodio 4'),
     ('pista', 'achievement_bg_killxenemies_generalsroom', 'Eventos de JcJ en el mundo',
-     'Les gustaría traer eventos de Season of Discovery como la Batalla por Vallefresno o la Luna de Sangre de Tuercespina. Las torres de las Tierras de la Peste del Este y la guerra de Silithus <strong>no estarán al lanzamiento</strong>; querrían rehacerlas más adelante.',
+     'Les gustaría traer eventos de Season of Discovery como la Batalla por Vallefresno o la Luna de Sangre de Tuercespina. Las torres de las Tierras de la Peste del Este y la guerra de Silithus <strong>no llegaron con el lanzamiento</strong>; querrían rehacerlas más adelante.',
      'Pódcast oficial, episodio 4'),
     ('pista', 'inv_sword_39', 'Arena de duelos y desafíos entre grupos',
      'Ya existe una arena de duelos en un cráter del monte Hyjal (se usó en el torneo), con vendedores y quizá un PNJ que reinicia recargas, pero «no está lista». Podría abrirse en un parche futuro o por temporadas, como la Feria de la Luna Negra. '
@@ -998,9 +998,9 @@ A_MEDIAS = [  # (nivel, icono, título, texto, fuente)
     ('pista', 'inv_misc_gem_01', 'Sacerdotes cielonatos en la Horda',
      'Los cielonatos de la Horda no pueden ser sacerdotes. Lo piden mucho y la respuesta fue «nunca digas nunca».',
      'Pódcast oficial, episodio 1'),
-    ('juego', 'inv_misc_ticket_tarot_madness', 'La Feria de la Luna Negra llega primero a Bosque de Elwynn',
-     'La feria ya se ve montada en Bosque de Elwynn, así que en Forever la primera parada es de la Alianza. Según el calendario del juego, empieza este lunes y dura una semana. '
-     'Trae minijuegos, reputación que farmear y objetos raros. Las bendiciones de la feria funcionarán distinto que en Clásico: no valdrán en banda, pero sí en el mundo abierto. Blizzard no ha publicado una nota con las fechas.',
+    ('juego', 'inv_misc_ticket_tarot_madness', 'La Feria de la Luna Negra empezó en Bosque de Elwynn',
+     'La feria se montó primero en Bosque de Elwynn, así que en Forever la primera parada fue de la Alianza. Según el calendario del juego, cada visita dura una semana. '
+     'Trae minijuegos, reputación que farmear y objetos raros. Las bendiciones de la feria funcionan distinto que en Clásico: no valen en banda, pero sí en el mundo abierto. Blizzard no ha publicado una nota con las fechas.',
      'Visto en el juego (Wowhead)'),
     ('pista', 'inv_misc_coin_02', 'Las misiones no dan oro al nivel 60',
      'Al llegar al nivel máximo, las misiones dejan de dar oro, a diferencia de Era y Retail. Según el primer jugador en nivel 60, un desarrollador le contestó que es un cambio intencionado y que quizá una misión semanal dé una cantidad de oro al azar. '
@@ -1061,7 +1061,7 @@ def a_medias_page():
             '<li><strong>El lanzamiento no trae eventos grandes nuevos:</strong> primero que todo funcione, y el contenido llegará poco a poco. Rehicieron el sistema de eventos tras los problemas de la Batalla por Vallefresno.</li>'
             '<li><strong>El pódcast descansa la semana del lanzamiento</strong> y vuelve dos semanas después con un episodio de historia.</li></ul>'
             '<div class="divider"><h2>Curiosidades vistas en la beta</h2></div>'
-            '<p>Cosas que se han visto jugando la beta. Pueden cambiar al lanzamiento y algunos nombres aún no los sabemos en castellano.</p><ul>'
+            '<p>Cosas que se vieron jugando la beta. Alguna puede haber cambiado en el juego final y de algunos nombres aún no sabemos la versión en castellano.</p><ul>'
             '<li><strong>Mascota secreta en Entrañas:</strong> con un personaje de la Horda, compra comida para babosas en el Apothecarium, busca el cieno excitable de la piscina verde y báilale (/bailar) varias veces hasta que se haga amigo. Te da una misión y aprendes la mascota, que es para toda la cuenta.</li>'
             '<li><strong>La antorcha del Bosque del Ocaso:</strong> junto a los cadáveres de la Guardia Nocturna que hay por la zona se activa una misión que te da la antorcha.</li>'
             '<li><strong>Ranas cantoras en la Isla de Zephras</strong> (la zona inicial de los célicos): seleccionas una de las cinco ranas, escribes /cantar y al final aparece una que te regala una mascota. Guiño a Zelda.</li>'
@@ -1176,8 +1176,8 @@ def mando_page():
 
 # Van 05-11 (extra): avisos de Blizzard en el día del lanzamiento. Con nuestras palabras.
 def avisos_lanzamiento_page():
-    body = ('<p class="eyebrow">BLIZZARD · JUEVES 5 DE NOVIEMBRE · LANZAMIENTO</p><h1>Avisos del equipo en el día del lanzamiento</h1>'
-            '<p class="lead">Forever ya está abierto y, según los propios jugadores, la salida está siendo bastante tranquila. Estos son los avisos que ha dado el equipo de Blizzard en las primeras horas.</p>'
+    body = ('<p class="eyebrow">BLIZZARD · DESDE EL 5 DE NOVIEMBRE · LANZAMIENTO</p><h1>Avisos y arreglos de Blizzard desde el lanzamiento</h1>'
+            '<p class="lead">WoW Forever abrió el jueves 5 de noviembre. Aquí tienes, con nuestras palabras, los avisos que dio el equipo de Blizzard en las primeras horas y, más abajo, los arreglos y ajustes que han ido llegando después.</p>'
             '<div class="facts"><div class="fact ok"><h3>Barcos y zepelines perdidos</h3><ul>'
             '<li>Algunos transportes se quedaban «perdidos» en la tormenta durante mucho rato.</li>'
             '<li><strong>Arreglo temporal:</strong> han puesto portales cerca de la mayoría de los muelles y dentro de las torres de zepelines para que cambies de continente.</li>'
@@ -1351,7 +1351,7 @@ def avisos_lanzamiento_page():
             '<p>Mira también el <a href="../dia-1/">Día 1 en Forever</a> y la <a href="../faq/">FAQ</a>.</p>'
             '<p class="fine">Fuentes: <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-25-2026/2403040/16" target="_blank" rel="noopener noreferrer">Blizzard: arreglos del 25-11</a>, <a href="https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007/1" target="_blank" rel="noopener noreferrer">Blizzard: ajustes del druida Equilibrio</a>, <a href="https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/1" target="_blank" rel="noopener noreferrer">Blizzard: Valle de Alterac</a>, <a href="https://us.forums.blizzard.com/en/wow/t/get-more-from-world-of-warcraft-with-the-wow-celebration-pass/2428989/1" target="_blank" rel="noopener noreferrer">Blizzard: WoW Celebration Pass</a>, <a href="https://us.forums.blizzard.com/en/wow/t/don%E2%80%99t-miss-the-world-of-warcraft-forever-comic-%E2%80%9Calaketh-rising%E2%80%9D/2427978/1" target="_blank" rel="noopener noreferrer">Blizzard: cómic Al&#39;Aketh Rising</a>, <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-23-2026/2403040/15" target="_blank" rel="noopener noreferrer">Blizzard: arreglos del 23-11</a>, <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-20-2026/2403040/14" target="_blank" rel="noopener noreferrer">Blizzard: arreglos del 20-11</a>, <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-19-2026/2403040/13" target="_blank" rel="noopener noreferrer">Blizzard: arreglos del 19-11</a>, <a href="https://www.wowhead.com/news=383926/wow-forever-podcast-episode-8-classes-itemization-and-bis" target="_blank" rel="noopener noreferrer">Wowhead: episodio 8 del pódcast</a>, <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-17-2026/2403040/12" target="_blank" rel="noopener noreferrer">Blizzard: arreglos del 17-11</a>, <a href="https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757/1" target="_blank" rel="noopener noreferrer">Blizzard: abuso en Blackmaw Hold</a>, <a href="https://www.wowhead.com/news=383912/wow-forever-continuing-to-break-records-with-over-15-million-characters-created" target="_blank" rel="noopener noreferrer">Wowhead: cifras de las dos semanas</a>, <a href="https://us.forums.blizzard.com/en/wow/t/player-level-dungeon-xp-adjustment-november-14/2416343/1" target="_blank" rel="noopener noreferrer">Blizzard: ajuste de experiencia en mazmorras</a>, <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-16-2026/2403040/11" target="_blank" rel="noopener noreferrer">Blizzard: arreglos del 16-11</a>, <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-13-2026/2403040/10" target="_blank" rel="noopener noreferrer">Blizzard: arreglos del 13-11</a>, <a href="https://us.forums.blizzard.com/en/wow/t/lost-training-purchase-refunds-november-13/2415068/1" target="_blank" rel="noopener noreferrer">Blizzard: reembolsos</a>, <a href="https://us.forums.blizzard.com/en/wow/t/pvp-faction-balance-updates-november-10/2408781/1" target="_blank" rel="noopener noreferrer">Blizzard: equilibrio de facciones</a>, <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-9-2026/2403040/5" target="_blank" rel="noopener noreferrer">Blizzard: arreglos del 9-11</a>, <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-11-2026/2403040/9" target="_blank" rel="noopener noreferrer">Blizzard: cambios del chamán del 12-11</a>, <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-11-2026/2403040/8" target="_blank" rel="noopener noreferrer">Blizzard: arreglos del 11-11</a>, <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-10-2026/2403040/6" target="_blank" rel="noopener noreferrer">Blizzard: arreglos del 10-11</a>, <a href="https://us.forums.blizzard.com/en/wow/t/dungeon-enemy-xp-increased-november-8/2406595/1" target="_blank" rel="noopener noreferrer">Blizzard: experiencia en mazmorras</a>, <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-6-2026/2403040/4" target="_blank" rel="noopener noreferrer">Blizzard: arreglos del 6-11</a>, <a href="https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-november-10/2404092/1" target="_blank" rel="noopener noreferrer">Blizzard: ajustes del 10-11</a>, <a href="https://us.forums.blizzard.com/en/wow/t/zeppelins-broken/2401777/15" target="_blank" rel="noopener noreferrer">Blizzard: transportes</a>, <a href="https://us.forums.blizzard.com/en/wow/t/why-do-i-see-maybe-8-people-inside-the-main-city/2401806/27" target="_blank" rel="noopener noreferrer">Blizzard: población</a>, <a href="https://us.forums.blizzard.com/en/wow/t/issues-resolved-for-invite-a-friend-players/2401646/1" target="_blank" rel="noopener noreferrer">Blizzard: Invita a un amigo</a>, <a href="https://us.forums.blizzard.com/en/wow/t/set-your-campfire-ablaze-with-the-pouch-of-violet-dust/2401461/1" target="_blank" rel="noopener noreferrer">Blizzard: Polvo Violeta</a> y <a href="https://www.wowhead.com/news=383753/the-great-outdoors-quest-bugged-and-how-to-complete" target="_blank" rel="noopener noreferrer">Wowhead</a>. Texto con nuestras palabras.</p>')
     page('avisos-lanzamiento', 'Avisos de Blizzard en el lanzamiento de WoW Forever | Muchamiel',
-         'Lo que ha avisado Blizzard en el día del lanzamiento de WoW Forever: portales por barcos y zepelines rotos, zonas vacías, arreglo de Invita a un amigo y juguete de Twitch.', body)
+         'Lo que ha avisado Blizzard desde el lanzamiento de WoW Forever: los avisos del primer día y todos los arreglos urgentes y ajustes de clase de las semanas siguientes.', body)
 
 
 # Van 05-11 (extra 2): legendaria Taldramir, insignias de Twitch y misión de Discord.
@@ -1384,11 +1384,11 @@ BLIZZ_VUELVEN = 'https://worldofwarcraft.blizzard.com/en-us/news/24315643'
 
 def dia1_page():
     body = ('<p class="eyebrow">GUÍA · LANZAMIENTO · JUEVES 5 DE NOVIEMBRE</p><h1>Día 1 en WoW Forever: qué hacer antes y en las primeras horas</h1>'
-            '<p class="lead">WoW Forever sale el <strong>jueves 5 de noviembre a las 00:00</strong> (hora peninsular)*. Aquí tienes lo que conviene dejar listo antes y lo que te ahorrará tiempo en las primeras horas, con lo que ha publicado Blizzard esta semana. '
+            '<p class="lead">WoW Forever salió el <strong>jueves 5 de noviembre a las 00:00</strong> (hora peninsular)*. Si empiezas ahora, aquí tienes lo que conviene dejar listo antes de entrar y lo que te ahorrará tiempo en las primeras horas, con lo que publicó Blizzard la semana del lanzamiento. '
             '<span class="latam">* México: miércoles 4 a las 17:00 · Chile y Argentina: miércoles 4 a las 20:00.</span></p>'
-            '<div class="tfo-stats"><div><b data-countdown="2026-11-05">5 nov</b><span>sale Forever</span></div><div><b>1-60</b><span>niveles</span></div>'
+            '<div class="tfo-stats"><div><b>5 nov</b><span>salió Forever</span></div><div><b>1-60</b><span>niveles</span></div>'
             '<div><b>+1.000</b><span>misiones nuevas</span></div><div><b>9</b><span>mazmorras nuevas</span></div></div>'
-            '<div class="divider"><h2>Antes de que salga (el miércoles)</h2></div><ol class="pasos">'
+            '<div class="divider"><h2>Antes de entrar</h2></div><ol class="pasos">'
             '<li><strong>Instálalo ya</strong><span>Battle.net → World of Warcraft → en «Versión del juego», WoW: Forever → Instalar. Actualiza también los controladores de la tarjeta gráfica.</span></li>'
             '<li><strong>Suscripción o tiempo de juego activos</strong><span>Forever va incluido en la suscripción. Los packs solo añaden extras (célicos, reserva de nombres, montura…). <a href="../pagar-menos/">Cuánto cuesta y cómo pagar menos</a>.</span></li>'
             '<li><strong>Prepara los addons</strong><span>Deja instalados los que vayas a usar (interfaz, misiones, subasta). <a href="../addons/">Los addons para Forever</a>. Si jugaste la beta o la prueba de estrés, guarda las carpetas <code>WTF</code> e <code>Interface</code> y cópialas en la instalación nueva para no rehacer tu interfaz.</span></li>'
@@ -1429,7 +1429,7 @@ def dia1_page():
             f'<p class="fine">Fuentes: <a href="{BLIZZ_NUEVOS}" target="_blank" rel="noopener noreferrer">Blizzard: guía para jugadores nuevos</a> (28 de octubre) · '
             f'<a href="{BLIZZ_VUELVEN}" target="_blank" rel="noopener noreferrer">Blizzard: guía para los que vuelven</a> (29 de octubre) y las páginas de esta web.</p>')
     page('dia-1', 'Día 1 en WoW Forever: qué hacer antes y en las primeras horas | Muchamiel',
-         'Todo para el lanzamiento de WoW Forever (jueves 5 de noviembre a las 00:00): qué dejar listo antes, Clásico o Mejorado, qué hacer en las primeras horas y los errores típicos.', body)
+         'Para empezar en WoW Forever, que salió el jueves 5 de noviembre: qué dejar listo antes de entrar, Clásico o Mejorado, qué hacer en las primeras horas y los errores típicos.', body)
 
 
 # Van 29-10: lo que dijo Blizzard esta semana (entrevista a IGN y pódcast 6). Con nuestras palabras.
@@ -1596,43 +1596,43 @@ def build_pages():
     macros_portal.build()  # Van 15-10: portada de macros (elegir clase + comunes + raciales) y una página por clase
     # Noticias
     feat = VIDEOS['video'][-2]  # ¿Qué es WoW Forever?
-    body = ('<p class="eyebrow">YOUTUBE · BETA DE WOW FOREVER</p><h1>Noticias de WoW Forever</h1>'
-            '<p class="lead">Todo lo que Muchamiel ha contado de WoW Forever durante la beta y el camino al torneo de 100.000 $. Pulsa una miniatura para verlo en YouTube.</p>'
+    body = ('<p class="eyebrow">BLIZZARD Y YOUTUBE · WOW FOREVER</p><h1>Noticias de WoW Forever</h1>'
+            '<p class="lead">Lo último de WoW Forever desde el lanzamiento, lo que contamos durante la beta y los vídeos de Muchamiel, también los del camino al torneo de 100.000 $. Pulsa una miniatura para verlo en YouTube.</p>'
             '<div class="divider ultima"><h2>Última hora</h2></div>'  # Van 15-10: lo primero de Noticias (clase propia para que youtube_auto meta su bloque después)
-            '<a class="news-card" href="../cambios/"><span class="badge-new">ÚLTIMA HORA</span><span><p class="eyebrow">BLIZZARD · 2 DE NOVIEMBRE</p>'
+            '<a class="news-card" href="../avisos-lanzamiento/"><span class="badge-new">ÚLTIMA HORA</span><span><p class="eyebrow">BLIZZARD · DESDE EL 5 DE NOVIEMBRE</p>'
+            '<h3>Avisos y arreglos de Blizzard desde el lanzamiento</h3><p>Todos los arreglos urgentes y ajustes de clase publicados desde que abrió Forever, con los avisos del primer día: portales por zepelines rotos, zonas vacías, Invita a un amigo y el Polvo Violeta.</p>'
+            '</span></a>'
+            '<a class="news-card" href="../cambios/"><span><p class="eyebrow">BLIZZARD · 2 DE NOVIEMBRE</p>'
             '<h3>Blizzard cambia las nueve clases a dos días de abrir</h3><p>Última nota antes del lanzamiento: todas las clases hacen más daño y los enemigos de nivel alto tienen más vida. El druida y el cazador pegan mucho más, el guerrero y el oso generan mucha más amenaza, el pícaro estrena Shank, el chamán cambia Lava Burst por Call of Thunder, desaparece Blessing of Salvation, Shadow Word: Death castiga más y las mascotas del brujo tienen mucha menos vida. Entrenar del 1 al 60 cuesta unos 206 de oro. Blizzard no prevé grandes cambios hasta las bandas de diciembre.</p>'
             '</span></a>'
-            '<a class="news-card" href="../lanzamiento/"><span class="badge-new">ÚLTIMA HORA</span><span><p class="eyebrow">BLIZZARD · 2 DE NOVIEMBRE</p>'
-            '<h3>Mantenimiento largo antes del lanzamiento</h3><p>Blizzard ha anunciado un mantenimiento largo el miércoles 4, antes de abrir WoW Forever. La hora que circula: los servidores se cierran a las 19:00 (hora peninsular; 12:00 en México y 15:00 en Chile y Argentina) y abren con el lanzamiento, a las 00:00 del jueves 5. Aún no está en la tabla oficial de mantenimientos: lo confirmamos en cuanto salga.</p>'
+            '<a class="news-card" href="../lanzamiento/"><span><p class="eyebrow">BLIZZARD · 2 DE NOVIEMBRE</p>'
+            '<h3>Mantenimiento largo antes del lanzamiento</h3><p>Blizzard cerró los servidores el miércoles 4 para un mantenimiento largo antes de abrir WoW Forever, que se estrenó a las 00:00 del jueves 5 (hora peninsular; el 4 a las 17:00 en México y a las 20:00 en Chile y Argentina).</p>'
             '</span></a>'
-            '<a class="news-card" href="../a-medias/"><span class="badge-new">ÚLTIMA HORA</span><span><p class="eyebrow">SIN NOTA OFICIAL · 30 DE OCTUBRE</p>'
+            '<a class="news-card" href="../a-medias/"><span><p class="eyebrow">SIN NOTA OFICIAL · 30 DE OCTUBRE</p>'
             '<h3>Cambios de última hora: el druida rehace su árbol y el mago de Escarcha sube</h3><p>Han salido en los datos del servidor sin que Blizzard los anuncie: adiós a Berserk, Bloom y Predatory Discipline nuevos, Ice Lance al 300% contra congelados, Ice Barrier con más daño y más. Ya están en las guías de cada clase.</p>'
             '</span></a>'
-            '<a class="news-card" href="../a-medias/"><span class="badge-new">NUEVO</span><span><p class="eyebrow">BLIZZARD · 30 DE OCTUBRE</p>'
+            '<a class="news-card" href="../a-medias/"><span><p class="eyebrow">BLIZZARD · 30 DE OCTUBRE</p>'
             '<h3>La beta en números: 8,8 millones de personajes</h3><p>9,9 millones de muertes en JcJ, 1,1 millones de muertes por caída, el Salón de los Feudales como mazmorra más mortal y Laderas de Trabalomas como la zona con más JcJ.</p>'
             '</span></a>'
-            '<a class="news-card" href="../reserva-nombres/"><span class="badge-new">YA VA</span><span><p class="eyebrow">RESERVA DE NOMBRES · HASTA EL 3 DE NOVIEMBRE</p>'
-            '<h3>La reserva de nombres ya funciona</h3><p>Abrió con retraso el martes por la noche. Qué hacer si la Horda te sale bloqueada en JcJ o te dice que el nombre está restringido.</p>'
+            '<a class="news-card" href="../reserva-nombres/"><span><p class="eyebrow">RESERVA DE NOMBRES · TERMINADA EL 3 DE NOVIEMBRE</p>'
+            '<h3>La reserva de nombres abrió con retraso</h3><p>Empezó el martes por la noche, más tarde de lo previsto. Por qué la Horda salía bloqueada en JcJ y qué significa que un nombre esté restringido.</p>'
             '</span></a>'
-            '<a class="news-card" href="../novedades-29-octubre/"><span class="badge-new">NUEVO</span><span><p class="eyebrow">BLIZZARD · 29 DE OCTUBRE</p>'
+            '<a class="news-card" href="../novedades-29-octubre/"><span><p class="eyebrow">BLIZZARD · 29 DE OCTUBRE</p>'
             '<h3>Un parche grande cada 4 meses, y a dónde puede ir Forever</h3><p>Temporadas JcJ de 4 meses, visitas cortas a Rasganorte o Pandaria algún día (no pronto) y cómo funcionarán los servidores.</p>'
             '</span></a>'
-            '<a class="news-card" href="../a-medias/"><span class="badge-new">NUEVO</span><span><p class="eyebrow">SIN NOTA OFICIAL · 28 DE OCTUBRE</p>'
+            '<a class="news-card" href="../a-medias/"><span><p class="eyebrow">SIN NOTA OFICIAL · 28 DE OCTUBRE</p>'
             '<h3>Cambios sin anunciar: Lanza de Hielo con 8 s de reutilización y cazadores con menos poder de ataque</h3><p>Han aparecido en el juego sin notas de Blizzard: magos, cazadores y algunos objetos. Los tienes en «A medias» hasta que Blizzard los confirme.</p>'
             '</span></a>'
-            '<a class="news-card" href="../legendaria-taldramir/"><span class="badge-new">NUEVO</span><span><p class="eyebrow">BLIZZARD · 4-5 DE NOVIEMBRE</p>'
+            '<a class="news-card" href="../legendaria-taldramir/"><span><p class="eyebrow">BLIZZARD · 4-5 DE NOVIEMBRE</p>'
             '<h3>Taldramir, la primera legendaria de Forever</h3><p>Un bastón a dos manos de aire druida, forjado en directo. Más insignias de Twitch y misión de Discord.</p>'
             '</span></a>'
-            '<a class="news-card" href="../avisos-lanzamiento/"><span class="badge-new">NUEVO</span><span><p class="eyebrow">BLIZZARD · 5 DE NOVIEMBRE · LANZAMIENTO</p>'
-            '<h3>Portales por zepelines rotos, zonas vacías y juguete de Twitch</h3><p>Los avisos del equipo en el primer día: transportes perdidos, ajuste de población, Invita a un amigo arreglado y el Polvo Violeta.</p>'
-            '</span></a>'
-            '<a class="news-card" href="../mando-forever/"><span class="badge-new">NUEVO</span><span><p class="eyebrow">BLIZZARD · 3 DE NOVIEMBRE</p>'
+            '<a class="news-card" href="../mando-forever/"><span><p class="eyebrow">BLIZZARD · 3 DE NOVIEMBRE</p>'
             '<h3>Cómo jugar a Forever con mando</h3><p>Controles, cuatro barras con los gatillos, tres juegos de barras y atajos. Función en beta: el chat sigue pidiendo teclado.</p>'
             '</span></a>'
-            '<a class="news-card" href="../dia-1/"><span class="badge-new">NUEVO</span><span><p class="eyebrow">GUÍA · JUEVES 5 DE NOVIEMBRE</p>'
+            '<a class="news-card" href="../dia-1/"><span><p class="eyebrow">GUÍA · JUEVES 5 DE NOVIEMBRE</p>'
             '<h3>Día 1 en WoW Forever: qué hacer antes y en las primeras horas</h3><p>Instalación, Clásico o Mejorado, qué hacer desde el nivel 1, los errores típicos y todo lo nuevo que te vas a encontrar.</p>'
             '</span></a>'
-            '<a class="news-card" href="../raciales-forever/"><span class="badge-new">NUEVO</span><span><p class="eyebrow">BLIZZARD · 26 DE OCTUBRE</p>'
+            '<a class="news-card" href="../raciales-forever/"><span><p class="eyebrow">BLIZZARD · 26 DE OCTUBRE</p>'
             '<h3>Cambian las raciales a una semana del lanzamiento</h3><p>Humano, enano, orco, tauren, trol, no-muerto y célicos: qué gana y qué pierde cada raza en el repaso final de Blizzard.</p>'
             '</span></a>'
             '<a class="news-card" href="../a-medias/"><span class="badge-new">NUEVO</span><span><p class="eyebrow">PISTAS Y RUMORES · SIN CONFIRMAR</p>'
@@ -1641,17 +1641,17 @@ def build_pages():
             '<a class="news-card" href="../fin-beta/"><span><p class="eyebrow">BETA · TERMINADA EL 23 DE OCTUBRE</p>'
             '<h3>Fiesta de despedida de la beta: ataques y épicos en las dos facciones</h3><p>24 horas de evento en las zonas de inicio de la Alianza y de la Horda, con elementales en Ventormenta y botín del Núcleo de Magma. Más: reinos de Rol-JcJ y el podcast de fin de beta.</p>'
             '</span></a>'
-            '<a class="news-card" href="../bandas-forever/"><span class="badge-new">NUEVO</span><span><p class="eyebrow">BLIZZARD · BANDAS · 9 DE DICIEMBRE</p>'
+            '<a class="news-card" href="../bandas-forever/"><span class="badge-new">9 DIC</span><span><p class="eyebrow">BLIZZARD · BANDAS · 9 DE DICIEMBRE</p>'
             '<h3>Las bandas de Forever y cómo entrar en Onyxia</h3><p>Cavernas del Túmulo, Cima Hyjal y Onyxia: dónde están, para cuántos y la cadena del Drakefire Amulet de cada facción.</p>'
             '</span></a>'
             '<a class="news-card" href="../mazmorras-nuevas/"><span><p class="eyebrow">BLIZZARD · 20 DE OCTUBRE</p>'
             '<h3>Las 9 mazmorras nuevas de WoW Forever</h3><p>Del nivel 13 al 60: dónde está cada una y qué cuenta Blizzard. Más las novedades de la semana: mano dura con el oro comprado y el podcast de PvP.</p>'
             '</span></a>'
-            '<a class="news-card" href="../reserva-nombres/"><span class="badge-new">NUEVO</span><span><p class="eyebrow">RESERVA DE NOMBRES · 27 OCT – 3 NOV</p>'
-            '<h3>Reserva tu nombre en WoW Forever</h3><p>Nombre y apellido únicos en toda Europa, hasta tres personajes por cuenta, y ahora también en reinos de Rol-JcJ. Quién puede reservar y cómo hacerlo.</p>'
+            '<a class="news-card" href="../reserva-nombres/"><span><p class="eyebrow">RESERVA DE NOMBRES · 27 OCT – 3 NOV · TERMINADA</p>'
+            '<h3>Así fue la reserva de nombres de WoW Forever</h3><p>Nombre y apellido únicos en toda Europa, hasta tres personajes por cuenta, también en reinos de Rol-JcJ. Quién podía reservar y cómo se hacía.</p>'
             '</span></a>'
-            '<a class="news-card" href="../beta-gratis/"><span class="badge-new">NUEVO</span><span><p class="eyebrow">PRUEBA DE ESTRÉS · MIÉRCOLES 21 DE OCTUBRE · 19:00</p>'
-            '<h3>Nueva fecha: juega gratis a WoW Forever el miércoles 21 a las 19:00</h3><p>Unas horas en los servidores del lanzamiento, sin suscripción; al acabar se borra todo. Te contamos cómo preinstalarla hoy mismo en Battle.net, paso a paso.</p>'
+            '<a class="news-card" href="../beta-gratis/"><span><p class="eyebrow">PRUEBA DE ESTRÉS · TERMINADA EL 21 DE OCTUBRE</p>'
+            '<h3>La prueba gratis de WoW Forever del miércoles 21</h3><p>Unas horas en los servidores del lanzamiento, sin suscripción; al acabar se borró todo. Cómo se entraba, paso a paso.</p>'
             '</span></a>'
             '<div class="divider" id="avisos"><h2>Avisos oficiales de Blizzard</h2></div>'
             '<p class="sub">Lo último que publica Blizzard en su foro sobre WoW Forever: mantenimientos, notas de parche y anuncios. Se actualiza solo; los mensajes van en inglés, tal cual los escribe Blizzard.</p>'
@@ -1665,7 +1665,7 @@ def build_pages():
             '<div class="divider"><h2>Shorts</h2></div><div class="vgrid shorts">' + ''.join(vcard(v, 'short') for v in VIDEOS['short']) + '</div>'
             f'<div class="actions" style="justify-content:center;margin:30px 0"><a class="btn yt" href="{YT_SUB}" target="_blank" rel="noopener noreferrer">Suscribirme al canal</a><a class="btn ghost" href="{YT}/videos" target="_blank" rel="noopener noreferrer">Todos sus vídeos</a></div>')
     page('noticias', 'Noticias de WoW Forever y torneo The Forever Open | Muchamiel',
-         'Vídeos y noticias de WoW Forever de Muchamiel: beta, clases, razas, profesiones y la preparación del torneo The Forever Open de 100.000 $ (17 y 18 de octubre).', body)
+         'Noticias y vídeos de WoW Forever de Muchamiel: avisos y arreglos de Blizzard desde el lanzamiento, clases, razas, profesiones, la beta y el torneo The Forever Open de 100.000 $ (17 y 18 de octubre).', body)
     # Sorteos
     body = ('<p class="eyebrow">SORTEOS EN MARCHA</p><h1>Sorteos de Muchamiel</h1>'
             '<p class="lead">WoW gratis por apoyar al canal. Cada meta que se alcanza, se sortea. Así de sencillo.</p>' + roads() +
@@ -1834,7 +1834,7 @@ def build_pages():
 
 ZAML = 'https://wow.zamimg.com/images/wow/icons/large/'
 APARTADOS = [
-    ('lanzamiento/', ZAML + 'inv_misc_tournaments_banner_human.jpg', 'WoW Forever: el lanzamiento', 'Sale el 4 de noviembre con nivel 60: fechas, builds, mazmorras y Legacy.'),
+    ('lanzamiento/', ZAML + 'inv_misc_tournaments_banner_human.jpg', 'WoW Forever: el lanzamiento', 'Salió el 4 de noviembre con nivel 60: fechas, builds, mazmorras y Legacy.'),
     ('clases/', 'assets/warlock.jpg', 'Clases', 'Las nueve clases: del 1 al 60, cómo se juega, nivel 60 y macros.'),
     ('razas/', 'assets/race_orc_male.jpg', 'Razas', 'Alianza y Horda: raciales de cada raza con su macro.'),
     ('calculadora/', ZAML + 'inv_misc_book_11.jpg', 'Calculadora', 'Talentos del nivel 10 al 60 con Legacy. Comparte tu build.'),
@@ -1860,7 +1860,8 @@ def clases_grid(base):
 # Carrusel de la portada (Van, 16-10): lo más importante sin bajar. carrusel.js lo mueve y quita lo caducado (data-hasta).
 def carrusel(latest):
     v = latest[0]
-    slide = lambda href, fondo, hasta, ojo, titulo, txt, boton, extra='', ext=False: (
+    hoy = __import__('datetime').date.today().isoformat()  # 28-11: las caducadas ya no se escriben (antes solo las quitaba carrusel.js y seguían en el HTML)
+    slide = lambda href, fondo, hasta, ojo, titulo, txt, boton, extra='', ext=False: '' if hasta and hasta <= hoy else (
         f'<a class="car-slide {fondo}" href="{href}"' + (f' data-hasta="{hasta}"' if hasta else '') + extra
         + (' target="_blank" rel="noopener noreferrer"' if ext else '') + f'><div class="car-txt"><p class="eyebrow">{ojo}</p><h2 data-car-titulo>{titulo}</h2>'
         f'<p data-car-txt>{txt}</p></div></a>')  # Van 16-10: sin botón, se pulsa la diapositiva entera
@@ -1915,8 +1916,8 @@ def home(s):
     banner = f'<a class="live-banner" href="{TWITCH}" target="_blank" rel="noopener noreferrer"><b>MUCHAMIEL EN DIRECTO</b><span class="t">Entra a verlo en Twitch</span><span class="go"></span></a>'
     # Saludo en boca de Muchamiel: «¡Qué pasa, pililas!» lo propuso Van; «mil gracias por…» es la frase de sus bios.
     hero = ('<section class="hero"><p class="eyebrow">GUÍAS · NOTICIAS · DIRECTOS</p><h1>WoW Forever</h1><p class="greet">¡Qué pasa, pililas!</p>'
-            '<p class="lead">Vengáis de Twitch, de YouTube o de Kick, bienvenidos a mi web de WoW Forever: todo para el lanzamiento del 4 de noviembre, '
-            'builds, macros y duelos para las nueve clases, y las noticias del juego para que lleguéis con todo preparado. Mil gracias por estar aquí. ¿Por dónde empezamos?</p>'
+            '<p class="lead">Vengáis de Twitch, de YouTube o de Kick, bienvenidos a mi web de WoW Forever: '
+            'builds, macros y duelos para las nueve clases, guías para subir del 1 al 60 y las noticias del juego, al día desde el lanzamiento del 4 de noviembre. Mil gracias por estar aquí. ¿Por dónde empezamos?</p>'
             f'<p class="firma"><img src="{AVATAR}" alt="">Muchamiel</p></section>')
     cards = '<nav class="apartados" id="apartados" aria-label="Apartados de la web">' + ''.join(
         f'<a class="apartado" href="{href}"><img src="{img}" alt=""><span><strong>{E(t)}</strong><small>{E(d)}</small></span></a>' for href, img, t, d in APARTADOS) + '</nav>'

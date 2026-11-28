@@ -1,6 +1,6 @@
 {
   "slug": "warrior",
-  "actualizado": "2026-11-03",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "El guerrero es la clase de cuerpo a cuerpo con armadura de placas que vive de la ira: la gana al golpear y al recibir golpes, y la gasta en sus habilidades. En Forever llega con cambios grandes: Victory Rush para curarse tras cada muerte, Tactical Mastery para cambiar de actitud sin perder toda la ira y una rama de Protección que ya sirve para subir de nivel en solitario. Es para quien quiere tanquear o pegar fuerte con armas y no le importa depender de su equipo.",
     "en": "The Warrior is the plate-wearing melee class that runs on Rage: you earn it by hitting and getting hit, then spend it on your abilities. Forever brings big changes: Victory Rush to heal after each kill, Tactical Mastery so stance swaps no longer wipe your Rage, and a Protection tree that now works for solo leveling. Pick it if you want to tank or hit hard with weapons and don't mind leaning on your gear."
@@ -424,8 +424,8 @@
         "nombre": "Revenge",
         "nuevo": false,
         "texto": {
-          "es": "Contraataque barato tras un bloqueo, esquiva o parada. Tu botón principal como Protection. Desde el 30-10 cada rango suma un 22,5 % de tu poder de ataque: el rango 6 hace de 138 a 168 más ese 22,5 % (antes solo 138-168). Cambio visto en los datos del juego, sin nota oficial de Blizzard: puede cambiar.",
-          "en": "A cheap counterattack after a block, dodge or parry. Your main Protection button. Since 30 October every rank adds 22.5% of your attack power: rank 6 deals 138 to 168 plus that 22.5% (it used to be a flat 138-168). A change found in the game data with no official Blizzard note, so it may change."
+          "es": "Contraataque barato tras un bloqueo, esquiva o parada. Tu botón principal como Protection. Desde el 30-10 suma parte de tu poder de ataque: en los datos actuales del juego, todos los rangos añaden un 25 % (el rango 1 hace de 20 a 24 más ese 25 %; el rango 6, de 138 a 168). Blizzard no lo ha anunciado en ninguna nota.",
+          "en": "A cheap counterattack after a block, dodge or parry. Your main Protection button. Since 30 October it adds part of your attack power: in the current game data every rank adds 25% (rank 1 deals 20 to 24 plus that 25%; rank 6, 138 to 168). Blizzard hasn't announced it in any note."
         }
       },
       {
@@ -854,10 +854,10 @@
         },
         {
           "niveles": "41-43",
-          "puntos": "5/5 Dual Wield Specialization, 1/1 Raging Blows, 1/2 Improved Execute",
+          "puntos": "5/5 Dual Wield Specialization, 2/2 Improved Execute",
           "nota": {
-            "es": "Cierras la mano izquierda, Whirlwind y Cleave cuestan menos ira y Execute sale más barato para rematar.",
-            "en": "You finish off-hand damage, Whirlwind and Cleave cost less rage, and Execute is cheaper for finishing targets."
+            "es": "Cierras la mano izquierda y Execute cuesta 5 de ira menos para rematar.",
+            "en": "You finish off-hand damage and Execute costs 5 less rage for finishing targets."
           }
         },
         {
@@ -1016,8 +1016,8 @@
   ],
   "nivel60": {
     "intro": {
-      "es": "La beta acabó con el tope en 30, así que nadie ha jugado un guerrero de 60 en Forever. Las builds de abajo son las más planificadas en la calculadora con los datos del cliente; las prioridades son las de Classic adaptadas a los cambios de Forever. Las bandas llegan el 9 de diciembre: hasta entonces, mazmorras. Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida para compensar; Blizzard no prevé grandes ajustes hasta las bandas de diciembre. Ese día el guerrero cambió bastante (más amenaza en Defensive Stance, Flurry e Improved Tactical Mastery de 3 puntos, talentos nuevos en Fury), y las builds de abajo ya lo tienen en cuenta.",
-      "en": "The beta ended with a level 30 cap, so nobody has played a level 60 Forever Warrior yet. The builds below are the most planned ones in the calculator using client data; the priorities are Classic's, adjusted for Forever's changes. Raids arrive on 9 December: until then, it's dungeons. Since November 2 every class deals more damage and high-level enemies have more health to make up for it; Blizzard doesn't plan big tuning changes until the December raids. The Warrior changed quite a bit that day (more threat in Defensive Stance, 3-point Flurry and Improved Tactical Mastery, new Fury talents), and the builds below already reflect it."
+      "es": "Ya hay guerreros a 60 en mazmorras y las guías publican builds de 60, pero hasta que abran las bandas el 9 de diciembre no hay registros de daño de banda. Las rutas de esta guía terminan en repartos de 60 comprobados con los árboles que ya están en los datos del juego (arreglos del 3, 4 y 6-11): Protection 7/5/39, Fury 17/34/0 y Arms 37/14/0. Las prioridades son las de Classic adaptadas a los cambios de Forever. Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida para compensar; Blizzard no prevé grandes ajustes hasta las bandas de diciembre. Ese día el guerrero cambió bastante (más amenaza en Defensive Stance, Flurry e Improved Tactical Mastery de 3 puntos, talentos nuevos en Fury), y las builds de esta guía ya lo tienen en cuenta. Después del lanzamiento: Defiance da un 20 % más de amenaza en Defensive Stance con escudo (4-11), Gore Drinker cura un 1 % de vida en tus 3 golpes siguientes tras Enrage, Bloodthirst y otros (6-11), Sweeping Strikes ya no pierde cargas sin segundo objetivo (11-11), Berserker Rage quita Sap (13-11), Unbridled Wrath, Flurry y Reckless Swings funcionan bien con Cleave y Heroic Strike (16-11), Mortal Strike ya no se puede usar sin el talento (23-11) y Weaponmaster vuelve a aplicarse al morir en campos de batalla (25-11).",
+      "en": "There are level 60 warriors running dungeons and guides publish level 60 builds, but until raids open on 9 December there are no raid damage logs. This guide's routes end in level 60 setups checked against the trees that are now in the game data (November 3, 4 and 6 hotfixes): Protection 7/5/39, Fury 17/34/0 and Arms 37/14/0. The priorities are Classic's, adjusted for Forever's changes. Since November 2 every class deals more damage and high-level enemies have more health to make up for it; Blizzard doesn't plan big tuning changes until the December raids. The Warrior changed quite a bit that day (more threat in Defensive Stance, 3-point Flurry and Improved Tactical Mastery, new Fury talents), and this guide's builds already reflect it. After launch: Defiance adds 20% threat in Defensive Stance with a shield (November 4), Gore Drinker heals 1% health on your next 3 swings after Enrage, Bloodthirst and others (November 6), Sweeping Strikes no longer loses charges without a second target (November 11), Berserker Rage removes Sap (November 13), Unbridled Wrath, Flurry and Reckless Swings work properly with Cleave and Heroic Strike (November 16), Mortal Strike can no longer be used without the talent (November 23) and Weaponmaster reapplies after dying in battlegrounds (November 25)."
     },
     "ramas": [
       {
@@ -1036,8 +1036,8 @@
             "en": "Then crit and Strength (1 Strength = 2 attack power). Agility a bit less."
           },
           {
-            "es": "Arma lenta y potente en la mano derecha. El tope de golpe en Forever está sin confirmar.",
-            "en": "A slow, heavy main-hand weapon. Forever's hit cap is unconfirmed."
+            "es": "Arma lenta y potente en la mano derecha. Blizzard no ha dado el tope de golpe de Forever; las guías calculan un 8-9 % contra jefes para los golpes especiales y mucho más para los golpes blancos con dos armas (sin confirmar).",
+            "en": "A slow, heavy main-hand weapon. Blizzard hasn't given Forever's hit cap; guides work it out at 8-9% against bosses for special attacks and much more for dual-wield white hits (unconfirmed)."
           }
         ],
         "rotacion": [
@@ -1138,8 +1138,8 @@
             "en": "Block Value: Shield Slam scales with it, so a better shield also means more damage."
           },
           {
-            "es": "Hay otra build 0/20/31 con Enrage y Cruelty para tanquear con más daño (desde el 2-11 Enrage está en la fila 3: compruébala en la calculadora antes de usarla).",
-            "en": "There's also a 0/20/31 build with Enrage and Cruelty for a more aggressive tank (since November 2 Enrage sits on row 3: check it in the calculator before using it)."
+            "es": "Para tanquear con más daño, varias guías llevan unos 15-20 puntos en Fury (Cruelty y Enrage, que desde el 2-11 está en la fila 3) y el resto en Protection.",
+            "en": "For a tank with more damage, several guides put some 15-20 points into Fury (Cruelty and Enrage, which sits on row 3 since November 2) and the rest into Protection."
           }
         ],
         "rotacion": [
@@ -1181,8 +1181,8 @@
       }
     ],
     "equipo": {
-      "es": "Aún no hay lista de mejor equipo para Forever: el botín de las mazmorras se ha rehecho y las bandas llegan el 9 de diciembre. Compara cada pieza por sus estadísticas, no por su color. Herrería tiene placas y mallas buenas (muchas se ligan al recogerlas) y la mazmorra es la fuente principal. Fury quiere un arma lenta en la mano derecha, Arms la mejor de dos manos que encuentres y Protection un escudo con mucho valor de bloqueo. El arma a distancia sirve sobre todo por sus estadísticas.",
-      "en": "There's no best-in-slot list for Forever yet: dungeon loot was rebuilt and raids arrive on 9 December. Compare every piece by its stats, not its color. Blacksmithing makes good plate and mail (much of it bind on pickup) and dungeons are the main source. Fury wants a slow main hand, Arms the best two-hander you can find, and Protection a shield with high Block Value. Your ranged slot is mostly about its stats."
+      "es": "No hay lista única de mejor equipo: el botín de las mazmorras se ha rehecho, el de banda sigue oculto hasta el 9 de diciembre y Blizzard dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). Compara cada pieza por sus estadísticas, no por su color. Herrería tiene placas y mallas buenas (muchas se ligan al recogerlas) y la mazmorra es la fuente principal. Fury quiere un arma lenta en la mano derecha, Arms la mejor de dos manos que encuentres y Protection un escudo con mucho valor de bloqueo. El arma a distancia sirve sobre todo por sus estadísticas.",
+      "en": "There is no single best-gear list: dungeon loot was rebuilt, raid loot stays hidden until 9 December and Blizzard says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). Compare every piece by its stats, not its color. Blacksmithing makes good plate and mail (much of it bind on pickup) and dungeons are the main source. Fury wants a slow main hand, Arms the best two-hander you can find, and Protection a shield with high Block Value. Your ranged slot is mostly about its stats."
     }
   },
   "pvp": [
@@ -1435,35 +1435,44 @@
   ],
   "pendiente": [
     {
-      "es": "Prioridad de estadísticas a 60 y topes de golpe y pericia (Expertise) en Forever: nadie los ha medido todavía.",
-      "en": "Level 60 stat priority and Forever's hit and Expertise caps: nobody has measured them yet."
+      "es": "Prioridad de estadísticas a 60 y topes de golpe y pericia (Expertise) en Forever: Blizzard no los ha dado y las guías usan cálculos propios.",
+      "en": "Level 60 stat priority and Forever's hit and Expertise caps: Blizzard hasn't given them and guides use their own maths."
     },
     {
-      "es": "Si Fury o Arms es mejor daño a 60: las simulaciones publicadas son anteriores a la reforma de Fury del 1 de octubre.",
-      "en": "Whether Fury or Arms does more damage at 60: published sims predate the 1 October Fury rework."
+      "es": "Si Fury o Arms es mejor daño en banda: las guías publican las dos, pero no habrá registros de banda hasta el 9 de diciembre.",
+      "en": "Whether Fury or Arms does more raid damage: guides publish both, but there will be no raid logs until 9 December."
     },
     {
-      "es": "Equipo de banda y mejor equipo: las bandas llegan el 9 de diciembre de 2026.",
-      "en": "Raid gear and best-in-slot: raids arrive on 9 December 2026."
+      "es": "Equipo de banda: oculto hasta el 9 de diciembre de 2026; los bonus de los conjuntos de tier fabricados son provisionales.",
+      "en": "Raid gear: hidden until 9 December 2026; the crafted tier set bonuses are placeholders."
     },
     {
       "es": "Qué consumibles de Classic siguen igual con las 600 recetas nuevas de Forever.",
       "en": "Which Classic consumables stay the same with Forever's 600 new recipes."
     },
     {
-      "es": "Ajustes de última hora al lanzamiento (4 de noviembre) que cambien talentos o habilidades.",
-      "en": "Last-minute launch tuning (4 November) that changes talents or abilities."
-    },
-    {
-      "es": "El árbol de Fury y el de Arms del 2-11 aún no están en los datos del juego. Sabemos filas y puntos por las notas (Enrage a la fila 3, Reckless Swings en la 4, Gore Drinker en la 5 unido a Blood Craze, Improved Whirlwind en la 6, Flurry de 3 puntos, Bloodthirst pide Death Wish, Improved Tactical Mastery de 3 y Bloodthrill de 2), pero no las casillas ni si hay requisitos nuevos. Las builds de Fury y Arms están ajustadas para que sumen bien y respeten las filas; compruébalas en el juego antes de gastar oro en reiniciar talentos.",
-      "en": "The November 2 Fury and Arms trees are not in the game data yet. We know rows and points from the notes (Enrage to row 3, Reckless Swings on row 4, Gore Drinker on row 5 linked to Blood Craze, Improved Whirlwind on row 6, 3-point Flurry, Bloodthirst requires Death Wish, 3-point Improved Tactical Mastery and 2-point Bloodthrill), but not the exact slots or any new requirements. The Fury and Arms builds are adjusted so the points add up and respect the rows; check them in game before paying to reset talents."
-    },
-    {
-      "es": "Revenge con poder de ataque: cambio del 30-10 sacado de los datos del juego (build 1.60.1.70707), sin nota de Blizzard; aún no se conocen las cifras exactas de los rangos 1 a 5.",
-      "en": "Revenge scaling with attack power: a 30 October change taken from the game data (build 1.60.1.70707), with no Blizzard note; the exact numbers for ranks 1 to 5 aren't known yet."
+      "es": "Si Sunder Armor baja de verdad la armadura en las mazmorras: según informes de jugadores, ese efecto (y los de Faerie Fire, Expose Armor y Curse of Recklessness) solo funciona en el mundo abierto. Blizzard no lo ha confirmado (sin confirmar).",
+      "en": "Whether Sunder Armor really lowers armor in dungeons: according to player reports, that effect (and Faerie Fire, Expose Armor and Curse of Recklessness) only works in the open world. Blizzard hasn't confirmed it (unconfirmed)."
     }
   ],
   "fuentes": [
+    {"nombre": "Wowhead: Blizzard quiere acabar con la idea de un único mejor equipo (pódcast de Forever, 19-11)", "url": "https://www.wowhead.com/news=383931/blizzard-wants-to-get-rid-of-bis-in-wow-forever"},
+    {
+      "nombre": "Blizzard: arreglos del 25 de noviembre (Weaponmaster)",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-25-2026/2403040/16"
+    },
+    {
+      "nombre": "Blizzard: arreglos del 23 de noviembre (Mortal Strike)",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-23-2026/2403040/15"
+    },
+    {
+      "nombre": "Blizzard: arreglos del 16 de noviembre (Fury con Cleave y Heroic Strike)",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-16-2026/2403040/11"
+    },
+    {
+      "nombre": "Wowhead: informes de Sunder Armor en mazmorras",
+      "url": "https://www.wowhead.com/news=383969/players-reporting-that-sunder-armor-effects-dont-work-in-wow-forever-dungeons"
+    },
     {
       "nombre": "ForeverChanges: cambios sacados de los datos del juego (30-10)",
       "url": "https://foreverchanges.pro/patch-notes"

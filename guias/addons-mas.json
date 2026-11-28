@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "intro": {
-    "es": "Más addons para WoW Forever, además de los de arriba: los básicos de siempre que ya tienen versión para Forever y algunos nuevos hechos para este cliente. Hemos comprobado en su página de descarga que cada uno tiene un archivo marcado «Forever» (a 30 de octubre de 2026). Los que salen como beta funcionan, pero todavía cambian a menudo. Instala siempre el archivo de Forever, no el de Classic ni el de Retail. <b>Cómo instalarlos:</b> lo más fácil es la app de CurseForge: elige World of Warcraft, luego la versión de Forever, busca el addon y pulsa Instalar; también los mantiene al día. A mano: descarga el .zip y descomprímelo en la carpeta Interface\\AddOns de tu instalación de Forever, y reinicia el juego. También vale <b>WowUp</b> (con Forever funciona): instala lo de CurseForge y Wago en un solo programa.",
-    "en": "More add-ons for WoW Forever on top of the ones above: the usual essentials that already have a Forever build, plus a few new ones made for this client. We checked each download page for a file tagged \"Forever\" (as of 30 October 2026). The ones marked beta work, but they still change often. Always install the Forever file, not the Classic or Retail one. <b>How to install them:</b> the easiest way is the CurseForge app: pick World of Warcraft, then the Forever version, search for the addon and click Install; it also keeps them updated. By hand: download the .zip, unzip it into the Interface\\AddOns folder of your Forever install and restart the game. <b>WowUp</b> works too (it runs fine with Forever): it installs CurseForge and Wago addons from a single app."
+    "es": "Más addons para WoW Forever, además de los de arriba: los básicos de siempre que ya tienen versión para Forever y algunos nuevos hechos para este cliente. Hemos comprobado en su página de descarga que cada uno tiene un archivo marcado «Forever» (a 30 de octubre de 2026; el 28 de noviembre volvimos a mirar los de subida de nivel y OmniCC). Los que salen como beta funcionan, pero cambian a menudo. Ojo con los addons para cambiar de capa a voluntad (como Layer Swap): según Wowhead, Blizzard va a ocultar los datos que usan y dejarán de funcionar. Instala siempre el archivo de Forever, no el de Classic ni el de Retail. <b>Cómo instalarlos:</b> lo más fácil es la app de CurseForge: elige World of Warcraft, luego la versión de Forever, busca el addon y pulsa Instalar; también los mantiene al día. A mano: descarga el .zip y descomprímelo en la carpeta Interface\\AddOns de tu instalación de Forever, y reinicia el juego. También vale <b>WowUp</b> (con Forever funciona): instala lo de CurseForge y Wago en un solo programa.",
+    "en": "More add-ons for WoW Forever on top of the ones above: the usual essentials that already have a Forever build, plus a few new ones made for this client. We checked each download page for a file tagged \"Forever\" (as of 30 October 2026; on November 28 we rechecked the leveling ones and OmniCC). The ones marked beta work, but they change often. Watch out for addons that let you switch layers at will (like Layer Swap): according to Wowhead, Blizzard is hiding the data they use and they'll stop working. Always install the Forever file, not the Classic or Retail one. <b>How to install them:</b> the easiest way is the CurseForge app: pick World of Warcraft, then the Forever version, search for the addon and click Install; it also keeps them updated. By hand: download the .zip, unzip it into the Interface\\AddOns folder of your Forever install and restart the game. <b>WowUp</b> works too (it runs fine with Forever): it installs CurseForge and Wago addons from a single app."
   },
   "grupos": [
     {
@@ -121,8 +121,8 @@
           "nombre": "MiniCE (Minimalist Cooldown Edge)",
           "forever": "si",
           "que_hace": {
-            "es": "Pone los segundos que faltan encima de cada habilidad y objeto en enfriamiento, con letra, colores y bordes a tu gusto. OmniCC todavía no tiene versión para Forever; este es el recambio que sí la tiene. Para todos, sobre todo en JcJ.",
-            "en": "Shows the seconds left on every ability and item cooldown, with your choice of font, colors and edges. OmniCC has no Forever build yet; this replacement does. Useful for everyone, especially in PvP."
+            "es": "Pone los segundos que faltan encima de cada habilidad y objeto en enfriamiento, con letra, colores y bordes a tu gusto. OmniCC sigue sin versión para Forever (a 28 de noviembre, su última versión es de diciembre de 2025); este es el recambio que sí la tiene. Para todos, sobre todo en JcJ.",
+            "en": "Shows the seconds left on every ability and item cooldown, with your choice of font, colors and edges. OmniCC still has no Forever build (as of November 28, its latest release is from December 2025); this replacement does. Useful for everyone, especially in PvP."
           },
           "url": "https://www.curseforge.com/wow/addons/minimalistcooldownedge"
         },
@@ -227,8 +227,8 @@
           "nombre": "RestedXP Guide",
           "forever": "si",
           "que_hace": {
-            "es": "Guía paso a paso dentro del juego: qué misión hacer, por dónde ir y en qué orden, con flecha y aceptación automática de misiones. El addon es gratis y trae los primeros niveles; la ruta completa es de pago y la parte alta de Forever todavía la están escribiendo. Para quien quiere subir rápido sin pensar la ruta.",
-            "en": "Step-by-step in-game guide: which quest to do, where to go and in what order, with an arrow and auto-accept. The add-on is free and covers the first levels; the full route is paid, and the higher Forever levels are still being written. For players who want to level fast without planning a route."
+            "es": "Guía paso a paso dentro del juego: qué misión hacer, por dónde ir y en qué orden, con flecha y aceptación automática de misiones. El addon es gratis y trae los primeros niveles; la ruta completa es de pago y su tramo 35-60 de Forever estaba previsto para después del lanzamiento: a 28 de noviembre no hemos encontrado confirmación de que ya esté. Para quien quiere subir rápido sin pensar la ruta.",
+            "en": "Step-by-step in-game guide: which quest to do, where to go and in what order, with an arrow and auto-accept. The add-on is free and covers the first levels; the full route is paid, and its Forever 35-60 range was planned for after launch: as of November 28 we haven't found confirmation that it's out. For players who want to level fast without planning a route."
           },
           "url": "https://www.curseforge.com/wow/addons/restedxp-guide"
         },
@@ -307,6 +307,14 @@
     {
       "nombre": "CurseForge: ForeverThreat - Threat Meter for WoW Forever",
       "url": "https://www.curseforge.com/wow/addons/foreverthreat-threat-meter-for-wow-forever"
+    },
+    {
+      "nombre": "Wowhead — los addons de capas dejarán de funcionar",
+      "url": "https://www.wowhead.com/news=383943/layer-swap-and-other-targeted-layering-addons-will-be-disabled-soon-in-wow"
+    },
+    {
+      "nombre": "GitHub: OmniCC (versiones)",
+      "url": "https://github.com/tullamods/OmniCC/releases"
     }
   ]
 }

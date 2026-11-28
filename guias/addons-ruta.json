@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "intro": {
-    "es": "Un addon de ruta te dice qué misión aceptar, dónde entregarla y a qué zona ir después, paso a paso y con una flecha. No es lo mismo que Questie, que solo marca las misiones en el mapa. Forever cambió muchas misiones y añadió zonas nuevas, así que las rutas de Classic ya no sirven tal cual. A 30 de octubre ninguna guía tiene comprobado el tramo 30-60 de Forever, porque la beta solo llegaba al nivel 30. Esta lista dice qué funciona hoy y qué falta.",
-    "en": "A route addon tells you which quest to pick up, where to turn it in and which zone to head to next, step by step with an arrow. That's different from Questie, which only marks quests on the map. Forever changed a lot of quests and added new zones, so Classic routes don't work as they are. As of October 30, no guide has a tested 30-60 Forever route, because the beta stopped at level 30. Here's what works today and what's still missing."
+    "es": "Un addon de ruta te dice qué misión aceptar, dónde entregarla y a qué zona ir después, paso a paso y con una flecha. No es lo mismo que Questie, que solo marca las misiones en el mapa. Forever cambió muchas misiones y añadió zonas nuevas, así que las rutas de Classic ya no sirven tal cual. A 28 de noviembre, la única guía gratuita que hemos comprobado con ruta propia de Forever del 1 al 60 (Riverglades, Shen'dralas y Monte Hyjal incluidas) es Polestar. Esta lista dice qué funciona hoy y qué falta.",
+    "en": "A route addon tells you which quest to pick up, where to turn it in and which zone to head to next, step by step with an arrow. That's different from Questie, which only marks quests on the map. Forever changed a lot of quests and added new zones, so Classic routes don't work as they are. As of November 28, the only free guide we've verified with its own Forever route from 1 to 60 (Riverglades, Shen'dralas and Mount Hyjal included) is Polestar. Here's what works today and what's still missing."
   },
   "addons": [
     {
@@ -17,8 +17,8 @@
         "en": "Free."
       },
       "nota": {
-        "es": "Funciona en el cliente de Forever desde finales de septiembre y se actualiza casi cada semana: ya trae datos de Forever, arreglos de la Isla de Zephras y las mazmorras nuevas en su diario. Aun así, algunas misiones nuevas de Forever todavía faltan o están mal colocadas. Muchos addons de ruta lo usan como base, así que conviene tenerlo siempre.",
-        "en": "It has worked on the Forever client since late September and gets updates almost every week: it already has Forever data, Zephras Isle fixes and the new dungeons in its journal. Even so, some new Forever quests are still missing or misplaced. Many route addons rely on it, so it's worth keeping installed."
+        "es": "Funciona en Forever y se actualiza varias veces por semana (versión 12.16.0 del 28 de noviembre), con arreglos propios de Forever. Aun así, algunas misiones nuevas pueden faltar o estar mal colocadas. Muchos addons de ruta lo usan como base, así que conviene tenerlo siempre.",
+        "en": "It works on Forever and gets updates several times a week (version 12.16.0 on November 28), with Forever-specific fixes. Even so, some new quests may be missing or misplaced. Many route addons rely on it, so it's worth keeping installed."
       },
       "url": "https://www.curseforge.com/wow/addons/questie"
     },
@@ -34,8 +34,8 @@
         "en": "Free and open source."
       },
       "nota": {
-        "es": "Incluye la Isla de Zephras (inicio de los Skyborne). Sus propios autores avisan de que está en beta y de que las rutas se han probado en un simulador, no jugando en Forever. El contenido nuevo del 30 al 60 (Riverglades, Shen'dralas, Monte Hyjal) aún no está en sus datos; dicen que lo añadirán tras el lanzamiento.",
-        "en": "Covers Zephras Isle (the Skyborne starting zone). Its own authors say it's in beta and that routes were tested in a simulator, not played on Forever. The new 30-60 content (Riverglades, Shen'dralas, Mount Hyjal) isn't in its data yet; they plan to add it after launch."
+        "es": "Desde la versión 0.4.2 (21 de noviembre) trae ruta completa del 1 al 60 para las dos facciones, con la Isla de Zephras, Riverglades, Shen'dralas y Monte Hyjal, y en la 0.4.3 (25-26 de noviembre) arregló pasos de Hyjal y de las mazmorras. Sus autores siguen llamándolo beta: si un paso se atasca, se puede saltar.",
+        "en": "Since version 0.4.2 (November 21) it has a full 1-60 route for both factions, including Zephras Isle, Riverglades, Shen'dralas and Mount Hyjal, and 0.4.3 (November 25-26) fixed steps in Hyjal and the dungeons. Its authors still call it a beta: if a step gets stuck, you can skip it."
       },
       "url": "https://www.curseforge.com/wow/addons/polestar-guides"
     },
@@ -51,8 +51,8 @@
         "en": "The addon is free and includes the starter routes for free (roughly up to level 20-22, Zephras Isle included). The full Forever guide is paid: about $30 per faction or $45 for both, according to affiliate sites. Check the price in their store."
       },
       "nota": {
-        "es": "Es la que más avanzada está en Forever: rutas propias hasta el nivel 35 más o menos y guía de mazmorras. Del 35 al 60 usa por ahora las rutas de Classic, que no pasan por las zonas nuevas; las rutas de Forever para ese tramo llegan después del lanzamiento, sin fecha. Se actualiza casi a diario.",
-        "en": "It's the furthest along on Forever: its own routes up to about level 35 plus a dungeon guide. From 35 to 60 it uses Classic routes for now, which skip the new zones; Forever routes for that range come after launch, with no date. Updated almost daily."
+        "es": "Tiene rutas propias de Forever hasta el nivel 35 más o menos y guía de mazmorras. Del tramo 35-60 de Forever anunciaron que llegaría después del lanzamiento, y a 28 de noviembre no hemos encontrado confirmación de que ya esté. Se actualiza casi a diario (en noviembre, sobre todo pesos de estadísticas y avisos de mejoras de equipo para Forever).",
+        "en": "It has its own Forever routes up to about level 35 plus a dungeon guide. They announced the 35-60 Forever range for after launch, and as of November 28 we haven't found confirmation that it's out. It's updated almost daily (in November, mostly Forever stat weights and gear-upgrade alerts)."
       },
       "url": "https://www.restedxp.com/"
     },
@@ -68,8 +68,8 @@
         "en": "Paid, through the Elite subscription: $15 a month or $40 every three months (prices from their site)."
       },
       "nota": {
-        "es": "Las guías de Forever salen el día del lanzamiento, no durante la beta. Anuncian rutas por las zonas nuevas (Isla de Zephras, Riverglades, Shen'dralas, Monte Hyjal, Dalaran) y nueve mazmorras nuevas, pero avisan de que al principio el 1-60 puede estar incompleto por los límites de nivel de la beta.",
-        "en": "The Forever guides arrive on launch day, not during the beta. They promise routes through the new zones (Zephras Isle, Riverglades, Shen'dralas, Mount Hyjal, Dalaran) and nine new dungeons, but warn that the 1-60 may be incomplete at first because of the beta's level cap."
+        "es": "Sus guías de Forever salieron con el juego, con rutas anunciadas por las zonas nuevas (Isla de Zephras, Riverglades, Shen'dralas, Monte Hyjal, Dalaran) y las nueve mazmorras nuevas. No hemos podido comprobar cuánto del 1-60 cubren hoy, porque solo se ven con la suscripción.",
+        "en": "Its Forever guides came out with the game, with routes announced through the new zones (Zephras Isle, Riverglades, Shen'dralas, Mount Hyjal, Dalaran) and the nine new dungeons. We haven't been able to check how much of 1-60 they cover today, since they're only visible with a subscription."
       },
       "url": "https://www.zygorguides.com/forever"
     },
@@ -85,8 +85,8 @@
         "en": "Free (both the addon and the community packs)."
       },
       "nota": {
-        "es": "Tiene soporte para Forever desde la versión 6.000 (24 de septiembre) y su web dice que lo tendrá completo. Lo que cubras depende del paquete que instales: hay alguno con las zonas de inicio y el tramo hasta el 30 escrito en la beta, y del 30 al 60 queda pendiente. Conviene instalarlo junto con Questie.",
-        "en": "It has supported Forever since version 6.000 (September 24) and its page says full support is coming. Coverage depends on the pack you install: some cover the starting zones and up to level 30, written during the beta, with 30-60 still to come. Best used together with Questie."
+        "es": "Tiene soporte para Forever desde la versión 6.000 y se actualiza a menudo (6.026, del 21 de noviembre). Lo que cubras depende del paquete de guías que instales, y ninguno que hayamos visto confirma el tramo 30-60 de Forever. Conviene instalarlo junto con Questie.",
+        "en": "It has supported Forever since version 6.000 and gets frequent updates (6.026, November 21). Coverage depends on the guide pack you install, and none we've seen confirms Forever's 30-60 range. Best used together with Questie."
       },
       "url": "https://www.curseforge.com/wow/addons/guidelime"
     },
@@ -102,8 +102,8 @@
         "en": "Free."
       },
       "nota": {
-        "es": "Tiene versión para Forever y guías nuevas de la Isla de Zephras (1-12, para las dos facciones). El resto de rutas del 12 al 60 son las de Classic adaptadas y no pasan por Riverglades, Shen'dralas ni Monte Hyjal, así que más adelante pueden fallar.",
-        "en": "It has a Forever version and new Zephras Isle guides (1-12, both factions). The rest of the 12-60 routes are adapted Classic ones and don't go through Riverglades, Shen'dralas or Mount Hyjal, so they may break further along."
+        "es": "Tiene versión para Forever (la última, del 21 de noviembre) y guías nuevas de la Isla de Zephras (1-12, para las dos facciones). Para que funcione en Forever pide instalar aparte una versión de prueba de Ace3 (r1424-alpha), según sus notas. El resto de rutas del 12 al 60 son las de Classic adaptadas y no pasan por Riverglades, Shen'dralas ni Monte Hyjal.",
+        "en": "It has a Forever version (latest on November 21) and new Zephras Isle guides (1-12, both factions). According to its notes, on Forever it needs a test build of Ace3 (r1424-alpha) installed separately. The rest of the 12-60 routes are adapted Classic ones and don't go through Riverglades, Shen'dralas or Mount Hyjal."
       },
       "url": "https://www.curseforge.com/wow/addons/wow-pro"
     },
@@ -143,8 +143,8 @@
     }
   ],
   "consejo": {
-    "es": "Hoy recomendaríamos Questie siempre, más una guía de ruta. Si no quieres pagar, RestedXP gratis para los primeros niveles (es la ruta más probada en la beta) y Polestar para seguir, que además está en castellano. Si quieres una guía de pago, RestedXP es la que más tramo de Forever tiene escrito hoy; Zygor no se puede valorar hasta que salga el 4 de noviembre. Del 35 al 60 ninguna está lista todavía: en las zonas nuevas, guíate por Questie y por el mapa del juego hasta que se actualicen.",
-    "en": "Our pick today: always Questie, plus a route guide. If you don't want to pay, use RestedXP's free starter routes for the first levels (the most tested route from the beta) and Polestar after that, which is also available in Spanish. If you want a paid guide, RestedXP has the most Forever-specific route written right now; Zygor can't be judged until it comes out on November 4. None of them is ready for 35-60 yet: in the new zones, rely on Questie and the in-game map until they catch up."
+    "es": "Hoy recomendamos Questie siempre, más una guía de ruta. Si no quieres pagar, <b>Polestar</b>: es la única gratuita con ruta de Forever del 1 al 60 por las zonas nuevas, y además está en castellano; RestedXP gratis también va bien en los primeros niveles. Si quieres una guía de pago, RestedXP tiene la ruta más pulida hasta el 35, pero no hemos confirmado su tramo 35-60; de Zygor no podemos opinar sin suscripción. En las zonas nuevas, ten Questie siempre puesto por si la guía se queda atrás.",
+    "en": "Our pick today: always Questie, plus a route guide. If you don't want to pay, <b>Polestar</b>: it's the only free one with a Forever route from 1 to 60 through the new zones, and it's also available in Spanish; RestedXP's free routes are fine for the early levels too. If you want a paid guide, RestedXP has the most polished route up to 35, but we haven't confirmed its 35-60 range; we can't judge Zygor without a subscription. In the new zones, keep Questie on in case your guide falls behind."
   },
   "fuentes": [
     {"nombre": "Questie: notas de versión (GitHub)", "url": "https://github.com/Questie/Questie/releases"},

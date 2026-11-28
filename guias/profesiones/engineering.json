@@ -2,7 +2,7 @@
   "slug": "engineering",
   "nombre": {"es": "Ingeniería", "en": "Engineering"},
   "tipo": "fabricacion",
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "Bombas, granadas, dinamita, gafas, artilugios y trastos de todo tipo. No es la que más dinero da, pero en PvP no tiene rival: una granada que aturde o una red ganan duelos que con la build sola se pierden. Mantiene las especializaciones gnómica y goblin.",
     "en": "Bombs, grenades, dynamite, goggles, gadgets and all kinds of gizmos. It's not the best money maker, but in PvP nothing beats it: a stunning grenade or a net wins duels your build alone would lose. It keeps the Gnomish and Goblin specializations."
@@ -15,7 +15,7 @@
     {"es": "El racial de los gnomos cambia: ya no da +15 a Engineering. Ahora sus artilugios fallan o se vuelven en contra menos a menudo. Los gnomos suben igual que todos.", "en": "The gnome racial changes: no more +15 Engineering. Instead their devices fail or backfire less often. Gnomes level it like everyone else."},
     {"es": "Siguen <b>Gnomish Engineering</b> y <b>Goblin Engineering</b> (a 200 de habilidad). Los teletransportes de cada una (a Gadgetzan y a Everlook) llegan a 260.", "en": "<b>Gnomish Engineering</b> and <b>Goblin Engineering</b> remain (at skill 200). Each branch's teleporter (to Gadgetzan and to Everlook) comes at 260."},
     {"es": "28 esquemas con <b>Favor del Mercader</b>: la línea «SAF-T» y «EZ-Thro» (bombas más seguras y fáciles de lanzar), Satchel of Copper/Bronze/Iron/Dark Iron Bombs, gafas, cinturones, <b>Gnomish Army Knife</b>, <b>Loot-A-Rang</b> y, a 300, Gnomish Poultryizer, Stealthman 52 y <b>Ultralight Goblin Glider</b>. Los venden Fritz Fizzle (Alianza, Redridge) y Fizzlefuse (Horda, junto al Cruce).", "en": "28 <b>Merchant's Favor</b> schematics: the \"SAF-T\" and \"EZ-Thro\" line (safer, easier-to-throw bombs), Satchel of Copper/Bronze/Iron/Dark Iron Bombs, goggles, belts, <b>Gnomish Army Knife</b>, <b>Loot-A-Rang</b> and, at 300, Gnomish Poultryizer, Stealthman 52 and <b>Ultralight Goblin Glider</b>. Sold by Fritz Fizzle (Alliance, Redridge) and Fizzlefuse (Horde, near the Crossroads)."},
-    {"es": "Acampada: <b>Reagent Bot</b> (20; vende componentes a todos), <b>Repair Bot</b> (140; vende y repara) y <b>Anarchist's Workbench</b> (300; recetas avanzadas).", "en": "Camping: <b>Reagent Bot</b> (20; sells reagents to everyone), <b>Repair Bot</b> (140; sells and repairs) and <b>Anarchist's Workbench</b> (300; advanced recipes)."},
+    {"es": "Acampada: <b>Reagent Bot</b> (20; vende componentes a todos), <b>Repair Bot</b> (140; vende y repara; su plano cae de Sneed en Las Minas de la Muerte) y <b>Anarchist's Workbench</b> (300; recetas avanzadas; su plano lo suelta Ezra Grimm en Stratholme).", "en": "Camping: <b>Reagent Bot</b> (20; sells reagents to everyone), <b>Repair Bot</b> (140; sells and repairs; its blueprint drops from Sneed in the Deadmines) and <b>Anarchist's Workbench</b> (300; advanced recipes; its blueprint drops from Ezra Grimm in Stratholme)."},
     {"es": "El esquema de <b>Thorium Tube</b> se liga al recogerlo en Forever: cómpralo con el personaje que sube.", "en": "The <b>Thorium Tube</b> schematic binds on pickup in Forever: buy it on the leveling character."},
     {"es": "Puntos de Legacy a 150, 225 y 300, y título «the Engineer» para toda la cuenta con el certificado (300 y 1.000 de Favor).", "en": "Legacy points at 150, 225 and 300, and the account-wide title \"the Engineer\" with the certification (300 and 1,000 Favor)."}
   ],
@@ -49,7 +49,7 @@
      "nota": {"es": "Sin Moss Agate, haz Heavy Blasting Powder.", "en": "No Moss Agate? Make Heavy Blasting Powder instead."}},
     {"desde": 135, "hasta": 150, "receta": "Heavy Blasting Powder + Whirring Bronze Gizmo", "cuantas": "~30 + ~15",
      "materiales": {"es": "Total: 30 Heavy Stone; 30 Bronze Bar y 15 Wool Cloth", "en": "Total: 30 Heavy Stone; 30 Bronze Bar and 15 Wool Cloth"},
-     "nota": {"es": "Haz las dos cosas, en este orden: las ovejas de 160 piden ambas. Haz 2 Gizmo de más si quieres el Repair Bot.", "en": "Make both, in this order: the sheep at 160 need both. Make 2 extra Gizmos if you want the Repair Bot."}},
+     "nota": {"es": "Haz las dos cosas, en este orden: las ovejas de 160 piden ambas. La pólvora se pone verde a 135 y gris a 145; el Gizmo sigue amarillo hasta 150, así que los últimos puntos salen con él. Haz 2 Gizmo de más si quieres el Repair Bot.", "en": "Make both, in this order: the sheep at 160 need both. The powder turns green at 135 and grey at 145; the Gizmo stays yellow until 150, so the last points come from it. Make 2 extra Gizmos if you want the Repair Bot."}},
     {"desde": 150, "hasta": 160, "receta": "Bronze Framework", "cuantas": "~15",
      "materiales": {"es": "Total: 30 Bronze Bar, 15 Medium Leather, 15 Wool Cloth", "en": "Total: 30 Bronze Bar, 15 Medium Leather, 15 Wool Cloth"},
      "nota": {"es": "Guárdalos para las ovejas.", "en": "Keep them for the sheep."}},
@@ -58,7 +58,7 @@
      "nota": {"es": "Guarda 5 por si eliges Goblin Engineering a 200.", "en": "Keep 5 in case you pick Goblin Engineering at 200."}},
     {"desde": 175, "hasta": 194, "receta": "Solid Blasting Powder / Iron Grenade", "cuantas": "~60 / ~10 + ~20",
      "materiales": {"es": "Ruta clásica: 120 Solid Stone. Ruta barata: 20 Solid Stone (10 pólvoras) y 20 Iron Bar, 20 Heavy Blasting Powder, 20 Silk Cloth (20 granadas)", "en": "Classic route: 120 Solid Stone. Cheaper route: 20 Solid Stone (10 powders) plus 20 Iron Bar, 20 Heavy Blasting Powder, 20 Silk Cloth (20 grenades)"},
-     "nota": {"es": "En la beta la Solid Stone estaba cara: la <b>Iron Grenade</b> es la mejor arma de PvP de este nivel, así que no la desperdicias. Las 20 Heavy Blasting Powder de las granadas son aparte de las de las ovejas. Ojo: de 200 a 250 vas a gastar 60 Solid Blasting Powder, así que guarda las que hagas.", "en": "Solid Stone was expensive in the beta: <b>Iron Grenade</b> is the best PvP tool at this level, so it isn't wasted. The 20 Heavy Blasting Powder for the grenades are on top of the ones for the sheep. Heads-up: 200-250 uses 60 Solid Blasting Powder, so keep any you make."}},
+     "nota": {"es": "Si la Solid Stone está cara en tu reino, la ruta de granadas sale mejor: la <b>Iron Grenade</b> es la mejor arma de PvP de este nivel, así que no la desperdicias. Las 20 Heavy Blasting Powder de las granadas son aparte de las de las ovejas. Ojo: de 200 a 250 vas a gastar 60 Solid Blasting Powder, así que guarda las que hagas.", "en": "If Solid Stone is pricey on your realm, the grenade route works out better: <b>Iron Grenade</b> is the best PvP tool at this level, so it isn't wasted. The 20 Heavy Blasting Powder for the grenades are on top of the ones for the sheep. Heads-up: 200-250 uses 60 Solid Blasting Powder, so keep any you make."}},
     {"desde": 194, "hasta": 195, "receta": "Gyromatic Micro-Adjustor", "cuantas": "1",
      "materiales": {"es": "4 Steel Bar", "en": "4 Steel Bar"},
      "nota": {"es": "Guárdalo: es herramienta.", "en": "Keep it: it's a tool."}},
@@ -76,7 +76,7 @@
      "nota": {"es": "Muy buena en PvP y en grupos de mobs.", "en": "Great in PvP and on mob packs."}},
     {"desde": 250, "hasta": 260, "receta": "Dense Blasting Powder", "cuantas": "~30",
      "materiales": {"es": "Total: 60 Dense Stone", "en": "Total: 60 Dense Stone"},
-     "nota": {"es": "Amarilla desde 250: puede que necesites alguna más.", "en": "Yellow from 250: you may need a few extra."}},
+     "nota": {"es": "Amarilla de 250 a 255, verde hasta 260 y gris a 260: lleva piedra de sobra para los últimos puntos.", "en": "Yellow from 250 to 255, then green up to 260, where it turns grey: bring spare stone for the last points."}},
     {"desde": 260, "hasta": 285, "receta": "Thorium Widget", "cuantas": "~35",
      "materiales": {"es": "Total: 105 Thorium Bar, 35 Runecloth", "en": "Total: 105 Thorium Bar, 35 Runecloth"},
      "nota": {"es": "Esquema de Sovik (Orgrimmar) o Gearcutter Cogspinner (Ironforge). Guarda 2 para el Anarchist's Workbench.", "en": "Schematic from Sovik (Orgrimmar) or Gearcutter Cogspinner (Ironforge). Keep 2 for the Anarchist's Workbench."}},
@@ -95,20 +95,22 @@
     {"es": "Gafas de ingeniero: de lo mejor para la cabeza mientras subes de nivel.", "en": "Engineer goggles: some of the best head pieces while leveling."},
     {"es": "Lo nuevo de Favor: <b>Ultralight Goblin Glider</b>, <b>Loot-A-Rang</b>, <b>Gnomish Army Knife</b> y las bolsas de bombas (Satchel).", "en": "New Favor items: <b>Ultralight Goblin Glider</b>, <b>Loot-A-Rang</b>, <b>Gnomish Army Knife</b> and the bomb satchels."},
     {"es": "Teletransportes a Gadgetzan (gnómica) o a Everlook (goblin) desde 260.", "en": "Teleporters to Gadgetzan (Gnomish) or Everlook (Goblin) from 260."},
-    {"es": "El Repair Bot en el campamento: reparar en mitad de la nada.", "en": "The Repair Bot at camp: repairs in the middle of nowhere."}
+    {"es": "El Repair Bot en el campamento: reparar en mitad de la nada.", "en": "The Repair Bot at camp: repairs in the middle of nowhere."},
+    {"es": "<b>Salt Shaker</b> (amarillo a 270; Mithril Casing, 6 Thorium Bar, Gold Power Core y 4 Unstable Trigger): los peleteros lo usan cada pocos días para refinar sal y lo compran.", "en": "<b>Salt Shaker</b> (yellow at 270; Mithril Casing, 6 Thorium Bar, Gold Power Core and 4 Unstable Trigger): leatherworkers use it every few days to refine salt and buy it."}
   ],
   "consejos": [
     {"es": "Guarda todo lo que la ruta dice que guardes (pólvoras, tornillos, tubos, casings): los tramos siguientes los consumen.", "en": "Keep everything the route says to keep (powders, bolts, tubes, casings): later steps consume them."},
     {"es": "No la dejes fabricando sola en 75 sin haber aprendido Journeyman: perderás puntos.", "en": "Don't leave it crafting unattended at 75 without Journeyman trained: you'll waste points."},
     {"es": "Para PvP, ve con Mining y lleva siempre granadas en la barra.", "en": "For PvP, pair it with Mining and always keep grenades on your bar."},
     {"es": "Elige especialización con calma a 200: Goblin para bombas y daño, Gnomish para artilugios y utilidad. Las recetas compartidas no cambian la ruta.", "en": "Pick your specialization calmly at 200: Goblin for bombs and damage, Gnomish for gadgets and utility. Shared recipes don't change the route."},
-    {"es": "Rellena los Waylaid Supplies de mineral y lingotes: el Favor compra esquemas que no se consiguen de otra forma.", "en": "Fill Waylaid Supplies with ore and bars: Favor buys schematics you can't get otherwise."}
+    {"es": "Rellena los Waylaid Supplies de mineral y lingotes: el Favor compra esquemas que no se consiguen de otra forma.", "en": "Fill Waylaid Supplies with ore and bars: Favor buys schematics you can't get otherwise."},
+    {"es": "Los rangos de toda la ruta, de 1 a 300, están comprobados con los datos del juego de Forever. Coinciden con cada tramo; solo cambia el detalle de 135-150 (la pólvora se agota a 145).", "en": "The ranges of the whole 1-300 route are checked against Forever's game data. They match every step; the only tweak is 135-150 (the powder runs out at 145)."},
+    {"es": "Arreglo del 23-11: al aprender <b>Goblin Mortar</b> ya se aprende también <b>The Mortar: Reloaded</b>, y los Renewal Gift de ingeniero gnómico y goblin ya no salen como objetos rotos.", "en": "23-11 hotfix: learning <b>Goblin Mortar</b> now also teaches <b>The Mortar: Reloaded</b>, and the Gnomish and Goblin Engineer's Renewal Gifts no longer show up as broken items."}
   ],
   "pendiente": [
-    {"es": "De 225 a 300 se usa la ruta clásica, que no se ha podido probar en la beta (tope de nivel 30). La revisaremos la semana del lanzamiento.", "en": "225-300 uses the classic route, which couldn't be tested in the beta (level 30 cap). We'll review it in launch week."},
     {"es": "Las misiones y recetas exactas de Gnomish y Goblin en Forever: se espera que sean como en Classic.", "en": "The exact Gnomish and Goblin quests and recipes in Forever: expected to match Classic."},
     {"es": "Cuánto reduce exactamente el nuevo racial de los gnomos los fallos de los artilugios.", "en": "How much exactly the new gnome racial reduces device failures."},
-    {"es": "Coste exacto en Favor de cada esquema (datos de la beta).", "en": "Exact Favor cost per schematic (beta data)."}
+    {"es": "Coste exacto en Favor de cada esquema: no está en los datos del juego y depende de la reputación; míralo en Fritz Fizzle o Fizzlefuse.", "en": "Exact Favor cost per schematic: it isn't in the game data and depends on reputation; check with Fritz Fizzle or Fizzlefuse."}
   ],
   "fuentes": [
     {"nombre": "Blizzard: repaso a fondo de Forever (profesiones y acampada)", "url": "https://news.blizzard.com/es-es/article/24303313/world-of-warcraft-forever-resumen-de-la-mesa-redonda-repaso-a-fondo"},

@@ -5,7 +5,7 @@
     "en": "Herbalism"
   },
   "tipo": "recoleccion",
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "Recoges plantas del mundo y las vendes o las usas. No cuesta dinero: lo da. En Forever además te salen semillas que puedes plantar en tu campamento, y las hierbas también sirven a Primeros auxilios, que ahora hace las pociones de sanación. Ideal para cualquiera que quiera dinero mientras sube.",
     "en": "You pick plants out in the world and sell or use them. It costs nothing and earns gold. In Forever you also find seeds you can grow at your camp, and herbs now feed First Aid too, since it makes the healing potions. Great for anyone who wants gold while leveling."
@@ -36,12 +36,16 @@
       "en": "Seeds in four tiers (Commonplace, Uncommon, Unusual and Scarce). They drop while picking and you plant them in your greenhouse."
     },
     {
-      "es": "Campamento: <b>Incense Candle</b> (20, de 2 a 25 de intelecto según tu nivel, no se suma a Arcane Intellect), <b>Greenhouse</b> (140, hace crecer hierbas de semillas; el plano lo suelta Shadetooth en la Excavación de los Humedales) y <b>Seed Hybridizer</b> (300, combina semillas en una calidad mejor).",
-      "en": "Camp: <b>Incense Candle</b> (20, 2 to 25 Intellect depending on your level, doesn't stack with Arcane Intellect), <b>Greenhouse</b> (140, grows herbs from seeds; Shadetooth at the Wetlands Excavation Site drops the blueprint) and <b>Seed Hybridizer</b> (300, combines seeds into a better tier)."
+      "es": "Campamento: <b>Incense Candle</b> (20, de 2 a 25 de intelecto según tu nivel, no se suma a Arcane Intellect), <b>Greenhouse</b> (140, hace crecer hierbas de semillas; el plano lo suelta Shadetooth en la Excavación de los Humedales) y <b>Seed Hybridizer</b> (300, combina semillas en una calidad mejor; el plano lo suelta Tendris Warpwood en La Masacre).",
+      "en": "Camp: <b>Incense Candle</b> (20, 2 to 25 Intellect depending on your level, doesn't stack with Arcane Intellect), <b>Greenhouse</b> (140, grows herbs from seeds; Shadetooth at the Wetlands Excavation Site drops the blueprint) and <b>Seed Hybridizer</b> (300, combines seeds into a better tier; Tendris Warpwood in Dire Maul drops the blueprint)."
     },
     {
       "es": "Rastreo: Find Herbs ya se puede llevar a la vez que el rastreo de cazador o Find Treasure, pero <b>no</b> junto a Find Minerals.",
       "en": "Tracking: Find Herbs can now run alongside Hunter tracking or Find Treasure, but <b>not</b> with Find Minerals."
+    },
+    {
+      "es": "Arreglo del 19-11: el Seed Hybridizer vuelve a estar disponible y Cultivation funciona mejor en hierbas para las que tienes habilidad.",
+      "en": "19-11 hotfix: the Seed Hybridizer is available again and Cultivation works more reliably on herbs you have the skill for."
     },
     {
       "es": "Tauren: Cultivation duplica la hierba en el suelo. Desde la beta pide un nivel de personaje: la habilidad de la hierba dividida entre 5.",
@@ -241,12 +245,8 @@
       "en": "Where Marefoil, Demonsage and Stranglevine grow, and what skill they need."
     },
     {
-      "es": "Los tramos de 170 en adelante son la ruta clásica: la beta se paró en el nivel 30 y no se han probado en Forever.",
-      "en": "Everything from 170 up is the classic route: the beta stopped at level 30, so it hasn't been tested in Forever."
-    },
-    {
-      "es": "De dónde sale el plano del Seed Hybridizer.",
-      "en": "Where the Seed Hybridizer blueprint comes from."
+      "es": "Los tramos de 170 en adelante siguen la ruta clásica. Los datos del juego que tenemos no incluyen la habilidad que pide cada hierba, así que no lo hemos podido comprobar con ellos; desde el lanzamiento no hemos visto cambios.",
+      "en": "Everything from 170 up follows the classic route. The game data we have doesn't include the skill each herb needs, so we couldn't check it there; we haven't seen any changes since launch."
     }
   ],
   "fuentes": [

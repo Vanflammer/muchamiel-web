@@ -1,6 +1,6 @@
 {
   "slug": "mage",
-  "actualizado": "2026-11-03",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "El mago es el lanzador de hechizos a distancia por excelencia: mucho daño, control (ovejas, congelaciones, ralentizaciones) y utilidad que nadie más tiene, como comida y agua gratis, teletransportes y portales. En Forever estrena Ice Lance, Frostfire Bolt, un Arcano rehecho alrededor de Arcane Blast y Arcane Wrath, y un sistema propio para descifrar pergaminos. Es para quien disfruta jugando a distancia, controlando la pelea y no le importa morir rápido si se equivoca.",
     "en": "The mage is the classic ranged caster: big damage, crowd control (sheep, freezes, slows) and utility no one else brings, like free food and water, teleports and portals. Forever adds Ice Lance, Frostfire Bolt, an Arcane tree rebuilt around Arcane Blast and Arcane Wrath, and a mage-only system for deciphering scrolls. It suits players who like fighting from range and controlling the fight, and who accept dying fast when they slip up."
@@ -731,8 +731,8 @@
   },
   "nivel60": {
     "intro": {
-      "es": "Las bandas llegan el 9 de diciembre, así que aún no hay registros reales de daño ni lista de equipo de Forever. Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida, y Blizzard no prevé grandes ajustes hasta que abran las bandas. Su nota de ese día confirmó los cambios del árbol del 28 y el 30 de octubre: desaparecen Piercing Ice, Arcane Focus y el hechizo Frost Blast; Precision vuelve a 3 puntos (6 % de golpe con todo), Incineration pasa a 5 rangos y Critical Mass a 3; Ice Lance pega un 300 % más a congelados y comparte 8 s con Fire Blast; Ice Barrier y Winter's Chill suben mucho; Arcane Resilience pasa a la fila 1 con 3 rangos y Missile Barrage a la fila 2; y Arcane Blast da menos poder pero cuesta menos. Las builds de 60 que más se planificaron en la beta (0/29/22 Fuego, 0/0/51 Escarcha y 47/4/0 Arcano) ya no encajan tal cual: el árbol de Escarcha solo admite 48 puntos. Lo de abajo son prioridades, no builds cerradas.",
-      "en": "Raids open on 9 December, so there are no real damage logs or Forever gear lists yet. Since 2 November every class deals more damage and high-level enemies have more health, and Blizzard doesn't plan big tuning changes until raids open. That day's notes confirmed the tree changes from 28 and 30 October: Piercing Ice, Arcane Focus and the Frost Blast spell are gone; Precision is back to 3 points (6% hit with everything), Incineration now has 5 ranks and Critical Mass 3; Ice Lance deals 300% more to frozen targets and shares an 8 sec cooldown with Fire Blast; Ice Barrier and Winter's Chill get much stronger; Arcane Resilience moves to row 1 with 3 ranks and Missile Barrage to row 2; and Arcane Blast gives less power but costs less. The most planned level 60 builds from the beta (0/29/22 Fire, 0/0/51 Frost and 47/4/0 Arcane) no longer fit as they were: the Frost tree only holds 48 points. What follows are priorities, not final builds."
+      "es": "Las bandas abren el 9 de diciembre: hasta entonces no hay registros de daño de banda, y Blizzard no quiere una lista única de mejor equipo. Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida, y Blizzard no prevé grandes ajustes hasta que abran las bandas. Su nota de ese día confirmó los cambios del árbol del 28 y el 30 de octubre: desaparecen Piercing Ice, Arcane Focus y el hechizo Frost Blast; Precision vuelve a 3 puntos (6 % de golpe con todo), Incineration pasa a 5 rangos y Critical Mass a 3; Ice Lance pega un 300 % más a congelados y comparte 8 s con Fire Blast; Ice Barrier y Winter's Chill suben mucho; Arcane Resilience pasa a la fila 1 con 3 rangos y Missile Barrage a la fila 2; y Arcane Blast da menos poder pero cuesta menos. Las rutas de subida de esta guía acaban en repartos de 60 hechos con el árbol actual (0/3/48 Escarcha, 0/44/7 Fuego, 42/9/0 Arcano y 0/20/31 Escarcha de grupo), y las guías ya publican los suyos; recuerda que el árbol de Escarcha solo admite 48 puntos. Desde el lanzamiento, Blizzard ha hecho que Arcane Blast dure 18 s y que Research no se pierda al reconectar (6-11), que Flamestrike no gaste Clearcasting (9-11) y que Frost Nova se rompa con el daño de procs y de Blizzard (13-11); además, el encantamiento Revelation ya solo da crítico a un pulso de Blizzard, no a todo el canalizado (24-11). Lo de abajo son prioridades, no builds cerradas.",
+      "en": "Raids open on 9 December: until then there are no raid damage logs, and Blizzard doesn't want a single best-gear list. Since 2 November every class deals more damage and high-level enemies have more health, and Blizzard doesn't plan big tuning changes until raids open. That day's notes confirmed the tree changes from 28 and 30 October: Piercing Ice, Arcane Focus and the Frost Blast spell are gone; Precision is back to 3 points (6% hit with everything), Incineration now has 5 ranks and Critical Mass 3; Ice Lance deals 300% more to frozen targets and shares an 8 sec cooldown with Fire Blast; Ice Barrier and Winter's Chill get much stronger; Arcane Resilience moves to row 1 with 3 ranks and Missile Barrage to row 2; and Arcane Blast gives less power but costs less. This guide's leveling routes end in level 60 builds made on the current tree (0/3/48 Frost, 0/44/7 Fire, 42/9/0 Arcane and 0/20/31 group Frost), and guides now publish their own; remember the Frost tree only holds 48 points. Since launch Blizzard has made Arcane Blast last 18 sec and stopped Research from being lost on reconnect (6 November), stopped Flamestrike from using Clearcasting (9 November) and made Frost Nova break on proc and Blizzard damage (13 November); also, the Revelation enchant now only crits one Blizzard tick, not the whole channel (24 November). What follows are priorities, not final builds."
     },
     "ramas": [
       {
@@ -743,8 +743,8 @@
         },
         "estadisticas": [
           {
-            "es": "Poder con hechizos > golpe (hit) > crítico > celeridad > espíritu > maná cada 5 s (orientativo, de la beta).",
-            "en": "Spell power > hit > crit > haste > spirit > mana per 5 sec (preliminary, from the beta)."
+            "es": "Poder con hechizos > golpe (hit) > crítico > celeridad > espíritu > maná cada 5 s (orientativo, de las guías: Blizzard no da pesos de estadísticas).",
+            "en": "Spell power > hit > crit > haste > spirit > mana per 5 sec (rough guide from community guides: Blizzard doesn't give stat weights)."
           }
         ],
         "rotacion": [
@@ -784,8 +784,8 @@
         },
         "estadisticas": [
           {
-            "es": "Poder con hechizos > golpe > celeridad > crítico > intelecto > espíritu (orientativo, de la beta).",
-            "en": "Spell power > hit > haste > crit > intellect > spirit (preliminary, from the beta)."
+            "es": "Poder con hechizos > golpe > celeridad > crítico > intelecto > espíritu (orientativo, de las guías: Blizzard no da pesos de estadísticas).",
+            "en": "Spell power > hit > haste > crit > intellect > spirit (rough guide from community guides: Blizzard doesn't give stat weights)."
           }
         ],
         "rotacion": [
@@ -825,8 +825,8 @@
         },
         "estadisticas": [
           {
-            "es": "Poder con hechizos > golpe > celeridad > intelecto > crítico > espíritu (orientativo, de la beta). El intelecto pesa más que en otras ramas por Arcane Blast y Arcane Wrath.",
-            "en": "Spell power > hit > haste > intellect > crit > spirit (preliminary, from the beta). Intellect matters more than in other trees because of Arcane Blast and Arcane Wrath."
+            "es": "Poder con hechizos > golpe > celeridad > intelecto > crítico > espíritu (orientativo, de las guías). El intelecto pesa más que en otras ramas por Arcane Blast y Arcane Wrath.",
+            "en": "Spell power > hit > haste > intellect > crit > spirit (rough guide from community guides). Intellect matters more than in other trees because of Arcane Blast and Arcane Wrath."
           }
         ],
         "rotacion": [
@@ -860,8 +860,8 @@
       }
     ],
     "equipo": {
-      "es": "Todavía no hay lista de equipo de Forever: las mazmorras nuevas traen cientos de objetos y las bandas no abren hasta el 9 de diciembre. Mientras tanto, prioriza el poder con hechizos y luego el golpe (hit) hasta que dejes de fallar a menudo contra jefes. Sastrería da equipo de tela con poder con hechizos desde nivel bajo y es la forma más fácil de equiparte al llegar a 60.",
-      "en": "There is no Forever gear list yet: the new dungeons bring hundreds of items and raids do not open until 9 December. Until then, prioritize spell power and then hit until you stop missing bosses often. Tailoring makes cloth with spell power from low levels and is the easiest way to gear up when you hit 60."
+      "es": "No hay lista única de mejor equipo: las mazmorras nuevas traen cientos de objetos, el botín de banda sigue oculto hasta el 9 de diciembre y Blizzard dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). En ese mismo pódcast reconoció que hay poco equipo con poder con hechizos entre los niveles 15 y 40 y que añadirá más en parches futuros. Mientras tanto, prioriza el poder con hechizos y luego el golpe hasta el tope: Blizzard no ha dado la cifra de Forever, las guías calculan un 17 % contra jefes de banda (sin confirmar) y Precision ya te da un 6 %. Sastrería da equipo de tela con poder con hechizos desde nivel bajo y es la forma más fácil de equiparte al llegar a 60.",
+      "en": "There is no single best-gear list: the new dungeons bring hundreds of items, raid loot stays hidden until 9 December and Blizzard says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). In that same podcast it admitted there is too little spell power gear between levels 15 and 40 and said it will add more in future patches. Until then, prioritize spell power and then hit up to the cap: Blizzard hasn't given Forever's number, guides work it out at 17% against raid bosses (unconfirmed) and Precision already gives you 6%. Tailoring makes cloth with spell power from low levels and is the easiest way to gear up when you hit 60."
     },
     "sin_builds_beta": true
   },
@@ -1106,31 +1106,36 @@
   ],
   "pendiente": [
     {
-      "es": "Builds de 60 con el árbol nuevo del 28 de octubre: ninguna guía las ha actualizado todavía.",
-      "en": "Level 60 builds with the new 28 October tree: no guide has updated them yet."
+      "es": "Qué rama rinde más en las bandas y el tope de golpe de Forever: no habrá registros de banda hasta el 9 de diciembre y Blizzard no ha dado la cifra.",
+      "en": "Which tree performs best in raids and Forever's hit cap: there will be no raid logs until 9 December and Blizzard hasn't given the number."
     },
     {
-      "es": "Blizzard confirmó el 2-11 los cambios a Ice Lance, Ice Barrier, Winter's Chill, Arcane Resilience y Arcane Blast; el de Arctic Reach (más alcance para Ice Lance) solo sale en los datos del juego. Falta ver en el juego cuánto cambian el daño con la subida general del 2-11.",
-      "en": "Blizzard confirmed the changes to Ice Lance, Ice Barrier, Winter's Chill, Arcane Resilience and Arcane Blast on 2 November; the Arctic Reach one (more Ice Lance range) only shows in the game data. We still need to see in game how much damage shifts with the general 2 November boost."
-    },
-    {
-      "es": "Dónde se aprende Teleport: Dalaran y si lo puede usar la Horda.",
-      "en": "Where Teleport: Dalaran is learned and whether Horde can use it."
+      "es": "Teleport: Dalaran: sale en los datos del juego (nivel 50), pero algunas guías dicen que los teletransportes de Forever solo llevan a las capitales de tu facción. Sin confirmar dónde se aprende ni si existe para la Horda.",
+      "en": "Teleport: Dalaran: it shows up in the game data (level 50), but some guides say Forever's teleports only reach your faction's capitals. Unconfirmed where it's learned or whether Horde gets it."
     },
     {
       "es": "Dónde se consiguen los rangos de 60 de Conjure Food y Conjure Water y el libro de Arcane Brilliance (nivel 56).",
       "en": "Where to get the level 60 ranks of Conjure Food and Conjure Water and the Arcane Brilliance book (level 56)."
     },
     {
-      "es": "Cómo funciona del todo la Investigación (Research) del mago y qué pergaminos merecen la pena.",
-      "en": "How the mage's Research system fully works and which scrolls are worth it."
+      "es": "Cómo funciona del todo la Investigación (Research) del mago y qué pergaminos merecen la pena (desde el 6-11 el hechizo ya no se pierde al reconectar y el Study llega al completar su misión).",
+      "en": "How the mage's Research system fully works and which scrolls are worth it (since 6 November the spell is no longer lost on reconnect and the Study arrives when you complete its quest)."
     },
     {
-      "es": "Equipo de banda y consumibles de 60 propios de Forever (bandas el 9 de diciembre).",
-      "en": "Forever's own raid gear and level 60 consumables (raids on 9 December)."
+      "es": "Equipo de banda (oculto hasta el 9 de diciembre; los bonus de los conjuntos de tier son provisionales) y consumibles de 60 propios de Forever.",
+      "en": "Raid gear (hidden until 9 December; tier set bonuses are placeholders) and Forever's own level 60 consumables."
     }
   ],
   "fuentes": [
+    {"nombre": "Wowhead: Blizzard quiere acabar con la idea de un único mejor equipo (pódcast de Forever, 19-11)", "url": "https://www.wowhead.com/news=383931/blizzard-wants-to-get-rid-of-bis-in-wow-forever"},
+    {
+      "nombre": "Wowhead: Blizzard reconoce que falta equipo con poder con hechizos (pódcast de Forever)",
+      "url": "https://www.wowhead.com/news=383928/blizzard-addresses-spell-power-gear-shortage-in-wow-forever"
+    },
+    {
+      "nombre": "Wowhead: recorte del encantamiento Revelation",
+      "url": "https://www.wowhead.com/news=383986/revelation-enchant-nerfed-in-wow-forever"
+    },
     {
       "nombre": "Notas de desarrollo de Blizzard (2 de noviembre)",
       "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9"

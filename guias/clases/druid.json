@@ -1,6 +1,6 @@
 {
   "slug": "druid",
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "El druida es la clase que cambia de forma: lanza hechizos como lechúcico, pega como gato, aguanta golpes como oso y cura con efectos de curación en el tiempo. En Forever recibe mucho: Omen of Clarity y Nature's Grasp pasan a ser de base, las formas aprovechan el arma y los consumibles, y llegan Primal Bite, Lacerate, Shifting Power, Wild Growth y Revive. El 2-11 Blizzard confirmó en su nota los árboles nuevos de Feral y Restoration (desaparece Berserk; llegan Bloom y Predatory Discipline), añadió la pasiva Poised al 32 y subió bastante el daño del gato y de Starfire. Es para quien quiere hacer de todo con un solo personaje y no le importa tener muchos botones.",
     "en": "The druid is the shapeshifting class: it casts as a Moonkin, fights as a cat, tanks as a bear and heals with heal-over-time effects. Forever gives it a lot: Omen of Clarity and Nature's Grasp become baseline, forms now benefit from your weapon and consumables, and you get Primal Bite, Lacerate, Shifting Power, Wild Growth and Revive. On 2 November Blizzard's notes confirmed the new Feral and Restoration trees (Berserk is gone; Bloom and Predatory Discipline are in), added the Poised passive at 32 and gave the cat and Starfire a solid damage boost. It suits players who want to do everything with one character and don't mind lots of buttons."
@@ -45,8 +45,8 @@
       "en": "Balance levels slower than Feral, and Restoration barely kills anything alone."
     },
     {
-      "es": "El equipo de nivel 60 de Forever aún no se conoce, así que las prioridades finales pueden cambiar.",
-      "en": "Forever's level 60 gear is still unknown, so the final stat priorities may change."
+      "es": "El botín de banda de Forever sigue oculto hasta el 9-12, así que las prioridades finales pueden cambiar.",
+      "en": "Forever's raid loot stays hidden until 9 December, so the final stat priorities may change."
     },
     {
       "es": "Tiene cuatro papeles, pero la doble especialización solo guarda dos. Elige cuáles: para el tercero tendrás que pagar el cambio de talentos en el entrenador.",
@@ -727,8 +727,8 @@
   },
   "nivel60": {
     "intro": {
-      "es": "Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida, y Blizzard no prevé grandes ajustes hasta que abran las bandas en diciembre. Su nota de ese día confirmó los árboles nuevos de Feral y Restoration que llegaron el 30-10: desaparecen Berserk, Improved Shifting Power y Gift of the Earthmother, Furor y Heart of the Wild cambian de árbol, Reflection sube a la fila 2 (y Subtlety baja a la 3), y Primal Bite y Shifting Power bajan a la fila 7. Las builds de 60 que más se planificaron en la beta (11/5/35 Restoration, 9/42/0 Feral y 36/0/15 Balance) ya no encajan tal cual, y las rehacemos en cuanto haya datos. Además nadie ha llegado aún a 60 y las bandas llegan el 9-12-2026: lo de abajo son prioridades, no builds cerradas.",
-      "en": "Since 2 November every class deals more damage and high-level enemies have more health, and Blizzard doesn't plan big tuning changes until raids open in December. That day's notes confirmed the new Feral and Restoration trees that arrived on 30 October: Berserk, Improved Shifting Power and Gift of the Earthmother are gone, Furor and Heart of the Wild swap trees, Reflection moves up to row 2 (and Subtlety down to row 3), and Primal Bite and Shifting Power drop to row 7. The most planned level 60 builds from the beta (11/5/35 Restoration, 9/42/0 Feral and 36/0/15 Balance) no longer fit as they were, and we will redo them once there is data. On top of that nobody has reached 60 yet and raids open on 9 December 2026: what follows are priorities, not final builds."
+      "es": "Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida, y Blizzard no prevé grandes ajustes hasta que abran las bandas en diciembre. Su nota de ese día confirmó los árboles nuevos de Feral y Restoration que llegaron el 30-10: desaparecen Berserk, Improved Shifting Power y Gift of the Earthmother, Furor y Heart of the Wild cambian de árbol, Reflection sube a la fila 2 (y Subtlety baja a la 3), y Primal Bite y Shifting Power bajan a la fila 7. El 25-11 cambió también Balance: Starlight Wrath, Moon and Stars, Improved Starfire de 2 puntos, Dreamstate en lugar de Moonfury y Moonkin Form con un 10 % más de daño Arcano y de Naturaleza. Las rutas de subida de esta guía acaban en repartos de 60 hechos con los árboles actuales: 7/34/10 gato, 0/43/8 oso, 33/0/18 Balance y 11/0/40 Restoration. Ya hay muchos druidas a 60 en mazmorras, pero hasta que abran las bandas el 9-12-2026 no hay registros de daño de banda: lo de abajo son prioridades, no builds cerradas.",
+      "en": "Since 2 November every class deals more damage and high-level enemies have more health, and Blizzard doesn't plan big tuning changes until raids open in December. That day's notes confirmed the new Feral and Restoration trees that arrived on 30 October: Berserk, Improved Shifting Power and Gift of the Earthmother are gone, Furor and Heart of the Wild swap trees, Reflection moves up to row 2 (and Subtlety down to row 3), and Primal Bite and Shifting Power drop to row 7. Balance changed too on 25 November: Starlight Wrath, Moon and Stars, a 2-point Improved Starfire, Dreamstate in place of Moonfury and Moonkin Form with 10% more Arcane and Nature damage. This guide's leveling routes end in level 60 builds made on the current trees: 7/34/10 cat, 0/43/8 bear, 33/0/18 Balance and 11/0/40 Restoration. Plenty of druids are already 60 and running dungeons, but there are no raid damage logs until raids open on 9 December 2026: what follows are priorities, not final builds."
     },
     "ramas": [
       {
@@ -742,8 +742,8 @@
         },
         "estadisticas": [
           {
-            "es": "Golpe hasta el 9 % contra jefes de banda.",
-            "en": "Hit up to 9% against raid bosses."
+            "es": "Golpe hasta el tope contra jefes de banda: Blizzard no ha dado la cifra de Forever; las guías calculan un 8-9 % (sin confirmar).",
+            "en": "Hit up to the cap against raid bosses: Blizzard hasn't given Forever's number; guides work it out at 8-9% (unconfirmed)."
           },
           {
             "es": "Después Expertise (nueva en Forever: reduce esquivas y paradas) y crítico.",
@@ -871,8 +871,8 @@
             "en": "Spell power first."
           },
           {
-            "es": "Golpe con hechizos hasta el tope (aún sin cifra confirmada en Forever).",
-            "en": "Spell hit up to the cap (Forever's number not confirmed yet)."
+            "es": "Golpe con hechizos hasta el tope: Blizzard no ha dado la cifra de Forever; las guías calculan un 17 % contra jefes de banda (sin confirmar). Nature's Reach ya da un 4 %.",
+            "en": "Spell hit up to the cap: Blizzard hasn't given Forever's number; guides work it out at 17% against raid bosses (unconfirmed). Nature's Reach already gives 4%."
           },
           {
             "es": "Crítico (Vengeance y Nature's Grace lo premian), luego celeridad e Intellect.",
@@ -881,8 +881,8 @@
         ],
         "rotacion": [
           {
-            "es": "Entra en Moonkin Form y pon Faerie Fire si nadie la lleva.",
-            "en": "Enter Moonkin Form and apply Faerie Fire if nobody else does."
+            "es": "Entra en Moonkin Form (desde el 25-11, un 10 % más de daño Arcano y de Naturaleza) y pon Faerie Fire si nadie la lleva.",
+            "en": "Enter Moonkin Form (since 25 November, 10% more Arcane and Nature damage) and apply Faerie Fire if nobody else does."
           },
           {
             "es": "Moonfire e Insect Swarm siempre puestos, sin renovarlos antes de tiempo.",
@@ -975,8 +975,8 @@
       }
     ],
     "equipo": {
-      "es": "El equipo de nivel 60 de Forever está oculto y aún no hay listas de mejores piezas. Lleva cuero (la tela casi nunca trae lo que necesitas) e ídolos en la ranura de reliquia. Para Feral, busca un buen arma de dos manos: en Forever su daño cuenta en forma. Para subir sirven el Wolfshead Helm (Peletería), el Manual Crowd Pummeler (Gnomeregan) y el conjunto Embrace of the Viper (Cuevas de los Lamentos). Balance y Restoration buscan maza de una mano o daga con objeto de mano izquierda, o un bastón con buenas estadísticas.",
-      "en": "Forever's level 60 gear is hidden and there are no best-in-slot lists yet. Wear leather (cloth rarely has the right stats) and use idols in the relic slot. For Feral, look for a strong two-hander: in Forever its damage counts in form. For leveling, the Wolfshead Helm (Leatherworking), the Manual Crowd Pummeler (Gnomeregan) and the Embrace of the Viper set (Wailing Caverns) are good. Balance and Restoration want a one-hand mace or dagger with an off-hand item, or a staff with good stats."
+      "es": "El botín de banda sigue oculto hasta que abran el 9-12-2026, y Blizzard no quiere una lista única de mejores piezas: dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). Las piezas de tier fabricadas de la primera fase ya enseñan sus estadísticas, pero los bonus de conjunto son provisionales. Lleva cuero (la tela casi nunca trae lo que necesitas) e ídolos en la ranura de reliquia. Para Feral, busca un buen arma de dos manos: en Forever su daño cuenta en forma. Para subir sirven el Wolfshead Helm (Peletería), el Manual Crowd Pummeler (Gnomeregan) y el conjunto Embrace of the Viper (Cuevas de los Lamentos). Balance y Restoration buscan maza de una mano o daga con objeto de mano izquierda, o un bastón con buenas estadísticas.",
+      "en": "Raid loot stays hidden until raids open on 9 December 2026, and Blizzard doesn't want a single best-in-slot list: it says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). The crafted tier pieces of the first phase already show their stats, but the set bonuses are placeholders. Wear leather (cloth rarely has the right stats) and use idols in the relic slot. For Feral, look for a strong two-hander: in Forever its damage counts in form. For leveling, the Wolfshead Helm (Leatherworking), the Manual Crowd Pummeler (Gnomeregan) and the Embrace of the Viper set (Wailing Caverns) are good. Balance and Restoration want a one-hand mace or dagger with an off-hand item, or a staff with good stats."
     },
     "sin_builds_beta": true
   },
@@ -1218,22 +1218,17 @@
     }
   ],
   "pendiente": [
-    {"es": "La build de subida de Balance de esta guía usa los talentos anteriores al 25-11 (Improved Wrath, Improved Moonfire, Moonfury, Improved Starfire a 5 puntos). La revisaremos con el árbol nuevo en cuanto lo confirmemos en el juego.", "en": "This guide's Balance leveling build uses the talents from before 25 November (Improved Wrath, Improved Moonfire, Moonfury, Improved Starfire at 5 points). We will review it for the new tree once we confirm it in game."},
     {
-      "es": "Equipo de banda y listas de mejores piezas de Forever (el equipo de 60 está oculto; bandas el 9-12-2026).",
-      "en": "Forever raid gear and best-in-slot lists (level 60 gear is hidden; raids on 9 Dec 2026)."
+      "es": "Equipo de banda: el botín sigue oculto hasta el 9-12-2026 y los bonus de los conjuntos de tier son provisionales.",
+      "en": "Raid gear: loot stays hidden until 9 December 2026 and the tier set bonuses are placeholders."
     },
     {
-      "es": "El tope de golpe con hechizos de Forever y cuánto valen exactamente Expertise y la celeridad.",
-      "en": "Forever's spell hit cap and the exact value of Expertise and haste."
+      "es": "Los topes de golpe de Forever (Blizzard no los ha dado; las guías usan cálculos propios) y cuánto valen exactamente Expertise y la celeridad.",
+      "en": "Forever's hit caps (Blizzard hasn't given them; guides use their own maths) and the exact value of Expertise and haste."
     },
     {
-      "es": "El árbol nuevo del druida ya está confirmado en la nota de Blizzard del 2-11, pero Predatory Discipline y Bloom aún no están traducidos en el juego. Las builds de nivel 60 con el árbol nuevo las publicaremos cuando haya jugadores a 60 y datos de las bandas.",
-      "en": "The new druid tree is now confirmed in Blizzard's 2 November notes, but Predatory Discipline and Bloom are not translated in game yet. We will publish level 60 builds on the new tree once players reach 60 and there is raid data."
-    },
-    {
-      "es": "Swiftmend: la nota del 2-11 solo dice que necesita una Rejuvenation o un Regrowth tuyos; su texto del 30-10 dice que consume el efecto que usa. Comprobaremos en el juego si de verdad lo gasta.",
-      "en": "Swiftmend: the 2 November notes only say it needs your own Rejuvenation or Regrowth; its 30 October tooltip says it consumes the effect it uses. We will check in game whether it really does."
+      "es": "Swiftmend: la nota del 2-11 solo dice que necesita una Rejuvenation o un Regrowth tuyos, y su texto actual no dice si gasta ese efecto (en Classic sí lo hacía). Sin confirmar.",
+      "en": "Swiftmend: the 2 November notes only say it needs your own Rejuvenation or Regrowth, and its current tooltip doesn't say whether it consumes that effect (in Classic it did). Unconfirmed."
     },
     {
       "es": "El nombre de la misión de Aquatic Form para los Skyborne, y si Moonglade forma parte de la cadena del gato.",
@@ -1249,6 +1244,16 @@
     }
   ],
   "fuentes": [
+    {"nombre": "Wowhead: estadísticas de los conjuntos de tier fabricados", "url": "https://www.wowhead.com/news=383946/itemization-of-crafted-tier-sets-revealed-in-wow-forevers-first-raid-tier"},
+    {"nombre": "Wowhead: Blizzard quiere acabar con la idea de un único mejor equipo (pódcast de Forever, 19-11)", "url": "https://www.wowhead.com/news=383931/blizzard-wants-to-get-rid-of-bis-in-wow-forever"},
+    {
+      "nombre": "Blizzard: ajustes del druida Balance (25 de noviembre)",
+      "url": "https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007/1"
+    },
+    {
+      "nombre": "Blizzard: arreglos del 25 de noviembre",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-25-2026/2403040/16"
+    },
     {
       "nombre": "Notas de desarrollo de Blizzard (2 de noviembre)",
       "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9"
@@ -1454,10 +1459,10 @@
       "talentos": [
         {
           "niveles": "10-14",
-          "puntos": "5/5 Improved Wrath",
+          "puntos": "5/5 Starlight Wrath",
           "nota": {
-            "es": "Wrath se lanza medio segundo más rápido y cuesta la mitad. Es tu hechizo principal hasta tener Starfire.",
-            "en": "Wrath casts half a second faster and costs half the mana. It is your main spell until you have Starfire."
+            "es": "Wrath y Starfire se lanzan medio segundo más rápido y Wrath cuesta la mitad de maná (desde el 25-11, antes Improved Wrath). Es tu hechizo principal hasta tener Starfire.",
+            "en": "Wrath and Starfire cast half a second faster and Wrath costs half the mana (since 25 November; it used to be Improved Wrath). It is your main spell until you have Starfire."
           }
         },
         {
@@ -1470,10 +1475,10 @@
         },
         {
           "niveles": "18-21",
-          "puntos": "2/2 Improved Moonfire, 2/2 Nature's Majesty",
+          "puntos": "2/2 Moon and Stars, 2/2 Nature's Majesty",
           "nota": {
-            "es": "Moonfire hace más daño y más crítico. Es requisito de Vengeance. Un 4 % más de crítico con hechizos.",
-            "en": "Moonfire deals more damage and crits more. It is required for Vengeance. 4% more spell crit."
+            "es": "Moon and Stars (antes Improved Moonfire): Moonfire hace más daño y más crítico, y desde el 25-11 Starfire no pierde tiempo de lanzamiento cuando te golpean. Es requisito de Vengeance. Además, un 4 % más de crítico con hechizos.",
+            "en": "Moon and Stars (formerly Improved Moonfire): Moonfire hits harder and crits more, and since 25 November Starfire no longer loses cast time when you get hit. It is required for Vengeance. Plus 4% more spell crit."
           }
         },
         {
@@ -1504,52 +1509,60 @@
           "niveles": "32-34",
           "puntos": "3/3 Eclipse",
           "nota": {
-            "es": "Cada Wrath acelera los dos Starfire siguientes: alterna los dos hechizos.",
-            "en": "Every Wrath speeds up your next two Starfires: alternate both spells."
+            "es": "Cada Wrath acelera los dos Starfire siguientes, y desde el 25-11 Wrath tiene siempre un 20 % más de crítico: alterna los dos hechizos.",
+            "en": "Every Wrath speeds up your next two Starfires, and since 25 November Wrath always has 20% more crit: alternate both spells."
           }
         },
         {
-          "niveles": "35-39",
-          "puntos": "5/5 Moonfury",
+          "niveles": "35-36",
+          "puntos": "2/2 Improved Starfire",
           "nota": {
-            "es": "Un 10 % más de daño con Arcano y Naturaleza: casi todo lo que haces.",
-            "en": "10% more Arcane and Nature damage: almost everything you do."
+            "es": "Desde el 25-11 son solo 2 puntos: Starfire tiene un 15 % de aturdir 3 s. Muy útil para que el enemigo no llegue a pegarte.",
+            "en": "Since 25 November it is only 2 points: Starfire has a 15% chance to stun for 3 sec. Handy for keeping enemies off you."
+          }
+        },
+        {
+          "niveles": "37-39",
+          "puntos": "3/5 Genesis",
+          "nota": {
+            "es": "Más daño de Moonfire, Insect Swarm y Hurricane en el tiempo (y más curación en el tiempo). Con esto llegas a los 30 puntos que pide Moonkin Form.",
+            "en": "More periodic damage from Moonfire, Insect Swarm and Hurricane (and more healing over time). This gets you to the 30 points Moonkin Form needs."
           }
         },
         {
           "niveles": "40",
           "puntos": "1/1 Moonkin Form",
           "nota": {
-            "es": "Talento final: más armadura y un 3 % de crítico de todo tipo para el grupo (desde el 30-10, no solo de hechizos). Ya es tu forma de combate.",
-            "en": "Final talent: more armor and 3% crit of every type for the party (since 30 October, not just spell crit). It becomes your combat form."
+            "es": "Talento final: desde el 25-11 suma un 10 % de daño Arcano y de Naturaleza, además de más armadura y un 3 % de crítico de todo tipo para el grupo. Ya es tu forma de combate.",
+            "en": "Final talent: since 25 November it adds 10% Arcane and Nature damage, on top of more armor and 3% crit of every type for the party. It becomes your combat form."
           }
         },
         {
-          "niveles": "41-45",
-          "puntos": "5/5 Improved Starfire",
+          "niveles": "41-42",
+          "puntos": "5/5 Genesis",
           "nota": {
-            "es": "Starfire se lanza medio segundo más rápido y a veces aturde. Balance queda en 36.",
-            "en": "Starfire casts half a second faster and can stun. Balance ends at 36."
+            "es": "Cierras Genesis: un 10 % más de daño y curación en el tiempo. Balance queda en 33.",
+            "en": "You finish Genesis: 10% more periodic damage and healing. Balance ends at 33."
           }
         },
         {
-          "niveles": "46-50",
-          "puntos": "5/5 Nature's Focus (Restoration)",
+          "niveles": "43-47",
+          "puntos": "5/5 Heart of the Wild (Restoration)",
           "nota": {
-            "es": "En Restoration: pierdes mucho menos tiempo de lanzamiento cuando te golpean.",
-            "en": "In Restoration: you lose much less cast time when you get hit."
+            "es": "Un 10 % más de Intellect: más maná y más crítico con hechizos. Abre la fila 2 de Restoration.",
+            "en": "10% more Intellect: more mana and more spell crit. It opens row 2 of Restoration."
           }
         },
         {
-          "niveles": "51-55",
+          "niveles": "48-52",
           "puntos": "5/5 Naturalist",
           "nota": {
-            "es": "Un 10 % más a todo tu daño (desde el 30-10; antes 5 %) y Healing Touch más rápido para curarte.",
-            "en": "10% more to all your damage (since 30 October; it was 5%) and a faster Healing Touch for self-heals."
+            "es": "Un 10 % más a todo tu daño y Healing Touch más rápido para curarte.",
+            "en": "10% more to all your damage and a faster Healing Touch for self-heals."
           }
         },
         {
-          "niveles": "56-58",
+          "niveles": "53-55",
           "puntos": "3/3 Reflection",
           "nota": {
             "es": "Sigues recuperando la mitad del maná mientras lanzas.",
@@ -1557,15 +1570,23 @@
           }
         },
         {
-          "niveles": "59-60",
-          "puntos": "2/3 Subtlety",
+          "niveles": "56-58",
+          "puntos": "3/3 Subtlety",
           "nota": {
-            "es": "Menos amenaza con tus hechizos: en grupo, menos enemigos se van a por ti. Total: 36/0/15.",
-            "en": "Less threat from your spells: in groups, fewer mobs turn on you. Total: 36/0/15."
+            "es": "Menos amenaza con tus hechizos: en grupo, menos enemigos se van a por ti.",
+            "en": "Less threat from your spells: in groups, fewer mobs turn on you."
+          }
+        },
+        {
+          "niveles": "59-60",
+          "puntos": "2/3 Natural Shapeshifter",
+          "nota": {
+            "es": "Cambiar de forma cuesta menos maná (entras y sales de Moonkin para curarte). Total: 33/0/18.",
+            "en": "Shapeshifting costs less mana (you leave and re-enter Moonkin to heal). Total: 33/0/18."
           }
         }
       ],
-      "final": "36/0/15"
+      "final": "33/0/18"
     },
     {
       "rol": {

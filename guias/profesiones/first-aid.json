@@ -5,7 +5,7 @@
     "en": "First Aid"
   },
   "tipo": "secundaria",
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "La gran novedad de Forever. Además de vendas, ahora fabrica las pociones de sanación (ya no son de Alquimia), cataplasmas contra enfermedades, torniquetes contra sangrados y antídotos. No ocupa hueco y la puede subir cualquier clase. Imprescindible para guerreros y pícaros.",
     "en": "Forever's big change. Besides bandages, it now makes healing potions (no longer Alchemy), poultices against disease, tourniquets against bleeds and anti-venoms. It takes no slot and any class can level it. A must for warriors and rogues."
@@ -16,16 +16,16 @@
   },
   "forever": [
     {
-      "es": "Pociones de sanación: Minor (Peacebloom), Lesser (Briarthorn), Healing (Bruiseweed), Greater (Liferoot), Superior (Sungrass) y Major (Golden Sansam), con vial y especias del vendedor. Las tres últimas, con manual.",
-      "en": "Healing potions: Minor (Peacebloom), Lesser (Briarthorn), Healing (Bruiseweed), Greater (Liferoot), Superior (Sungrass) and Major (Golden Sansam), plus a vial and vendor spices. The last three need a manual."
+      "es": "Pociones de sanación: Minor (Peacebloom), Lesser (Briarthorn), Healing (Bruiseweed), Greater (Liferoot), Superior (Sungrass) y Major (Golden Sansam), con vial y especias del vendedor. Se ponen amarillas a 55, 85, 135, 175, 230 y 290. Las tres últimas piden manual: Greater (155, nivel 21; cae de Syndicate Mercenary), Superior (215, nivel 35; cae de Gordunni Shaman) y Major (275, nivel 45).",
+      "en": "Healing potions: Minor (Peacebloom), Lesser (Briarthorn), Healing (Bruiseweed), Greater (Liferoot), Superior (Sungrass) and Major (Golden Sansam), plus a vial and vendor spices. They turn yellow at 55, 85, 135, 175, 230 and 290. The last three need a manual: Greater (155, level 21; drops from Syndicate Mercenary), Superior (215, level 35; drops from Gordunni Shaman) and Major (275, level 45)."
     },
     {
-      "es": "Cataplasmas contra enfermedades: Simple, Clever, Superior y Powerful Poultice. No se usan en combate.",
-      "en": "Poultices against disease: Simple, Clever, Superior and Powerful Poultice. Not usable in combat."
+      "es": "Cataplasmas contra enfermedades (3 por fabricación; no se usan en combate): <b>Simple Poultice</b> (90; Spider Ichor, Mild Spices y Bottle of Dalaran Noir), <b>Clever Poultice</b> (160; Murloc Fin, Soothing Spices y Thunder Ale; manual que cae de Defias Enchanter), <b>Superior Poultice</b> (225; Elemental Water, Hot Spices y Skin of Dwarven Stout; manual de Syndicate Sentry) y <b>Powerful Poultice</b> (295; Essence of Water, Hot Spices y Flagon of Dwarven Honeymead). La cifra es la habilidad a la que se ponen amarillas.",
+      "en": "Poultices against disease (3 per craft; not usable in combat): <b>Simple Poultice</b> (90; Spider Ichor, Mild Spices and Bottle of Dalaran Noir), <b>Clever Poultice</b> (160; Murloc Fin, Soothing Spices and Thunder Ale; manual drops from Defias Enchanter), <b>Superior Poultice</b> (225; Elemental Water, Hot Spices and Skin of Dwarven Stout; manual from Syndicate Sentry) and <b>Powerful Poultice</b> (295; Essence of Water, Hot Spices and Flagon of Dwarven Honeymead). The number is the skill at which they turn yellow."
     },
     {
-      "es": "Torniquetes contra sangrados: Woolen, Leather y Surgical Tourniquet. No se usan en combate.",
-      "en": "Tourniquets against bleeds: Woolen, Leather and Surgical Tourniquet. Not usable in combat."
+      "es": "Torniquetes contra sangrados (no se usan en combate): <b>Woolen Tourniquet</b> (120; 2 Wool Cloth y 2 Fine Thread), <b>Leather Tourniquet</b> (220; 2 Thick Leather y 2 Silken Thread; manual de Shadowforge Tunneler) y <b>Surgical Tourniquet</b> (280; 2 Rugged Leather, 2 Runecloth y 2 Heavy Silken Thread; manual de Scarlet Trainee).",
+      "en": "Tourniquets against bleeds (not usable in combat): <b>Woolen Tourniquet</b> (120; 2 Wool Cloth and 2 Fine Thread), <b>Leather Tourniquet</b> (220; 2 Thick Leather and 2 Silken Thread; manual from Shadowforge Tunneler) and <b>Surgical Tourniquet</b> (280; 2 Rugged Leather, 2 Runecloth and 2 Heavy Silken Thread; manual from Scarlet Trainee)."
     },
     {
       "es": "Antídotos con rangos nuevos (Potent Anti-Venom) y el Powerful Anti-Venom cambiado. Estos sí se usan en combate.",
@@ -36,8 +36,8 @@
       "en": "<b>Dense Runecloth Bandage</b> at 300: heals 3,400 over 8 seconds, made from two Heavy Runecloth Bandages."
     },
     {
-      "es": "Campamento: <b>First Aid Kit</b> (20, de 3 a 56 de aguante según tu nivel; no se suma a Power Word: Fortitude), <b>Toxin Study</b> (140, pociones y antídotos) y <b>Plague Doctor's Laboratory</b> (300, pociones y cataplasmas).",
-      "en": "Camp: <b>First Aid Kit</b> (20, 3 to 56 Stamina depending on your level; doesn't stack with Power Word: Fortitude), <b>Toxin Study</b> (140, potions and anti-venoms) and <b>Plague Doctor's Laboratory</b> (300, potions and poultices)."
+      "es": "Campamento: <b>First Aid Kit</b> (20, de 3 a 56 de aguante según tu nivel; no se suma a Power Word: Fortitude), <b>Toxin Study</b> (140, pociones y antídotos) y <b>Plague Doctor's Laboratory</b> (300, pociones y cataplasmas). Sus planos caen de Commander Springvale (Castillo de Colmillo Oscuro) y de Doctor Theolen Krastinov (Scholomance).",
+      "en": "Camp: <b>First Aid Kit</b> (20, 3 to 56 Stamina depending on your level; doesn't stack with Power Word: Fortitude), <b>Toxin Study</b> (140, potions and anti-venoms) and <b>Plague Doctor's Laboratory</b> (300, potions and poultices). Their blueprints drop from Commander Springvale (Shadowfang Keep) and Doctor Theolen Krastinov (Scholomance)."
     },
     {
       "es": "17 recetas nuevas en total. Legacy: Working Overtime, Dedicated Study y Field Medicine.",
@@ -97,8 +97,8 @@
         "en": "2 Wool Cloth. The potion: 1 Leaded Vial, 1 Hot Spices, 1 Bruiseweed."
       },
       "nota": {
-        "es": "Con 120 sale el Woolen Tourniquet. Con 125 compra el libro de Experto (abajo).",
-        "en": "Woolen Tourniquet unlocks at 120. At 125 buy the Expert book (below)."
+        "es": "Con 120 sale el Woolen Tourniquet. Con 125 aprende Experto en el instructor: no pide nivel 20 (se ha aprendido con nivel 17-18).",
+        "en": "Woolen Tourniquet unlocks at 120. At 125 train Expert at the trainer: it doesn't require level 20 (it has been learned at level 17-18)."
       }
     },
     {
@@ -125,8 +125,8 @@
         "en": "2 Silk Cloth"
       },
       "nota": {
-        "es": "Manual: Heavy Silk Bandage, del mismo vendedor que el libro de Experto.",
-        "en": "Manual: Heavy Silk Bandage, from the same vendor as the Expert book."
+        "es": "Manual: Heavy Silk Bandage (pide 180), de Deneb Walker o Balai Lok'Wein (abajo).",
+        "en": "Manual: Heavy Silk Bandage (needs 180), from Deneb Walker or Balai Lok'Wein (below)."
       }
     },
     {
@@ -139,8 +139,8 @@
         "en": "1 Mageweave Cloth"
       },
       "nota": {
-        "es": "Manual: Mageweave Bandage, del mismo vendedor. Al llegar a 225, misión Triage para pasar de ahí.",
-        "en": "Manual: Mageweave Bandage, same vendor. At 225, do the Triage quest to go further."
+        "es": "Manual: Mageweave Bandage (pide 210), del mismo vendedor. Al llegar a 225, misión Triage para pasar de ahí.",
+        "en": "Manual: Mageweave Bandage (needs 210), same vendor. At 225, do the Triage quest to go further."
       }
     },
     {
@@ -153,8 +153,8 @@
         "en": "2 Mageweave Cloth"
       },
       "nota": {
-        "es": "Del instructor tras Triage. Alternativa: Superior Healing Potion (Crystal Vial, Soothing Spices, Sungrass) si tienes el manual.",
-        "en": "From the trainer after Triage. Alternative: Superior Healing Potion (Crystal Vial, Soothing Spices, Sungrass) if you have the manual."
+        "es": "Del instructor tras Triage. Alternativa: Superior Healing Potion (Crystal Vial, Soothing Spices, Sungrass; amarilla de 230 a 250) si tienes el manual.",
+        "en": "From the trainer after Triage. Alternative: Superior Healing Potion (Crystal Vial, Soothing Spices, Sungrass; yellow from 230 to 250) if you have the manual."
       }
     },
     {
@@ -167,8 +167,8 @@
         "en": "1 Runecloth. The potion: 1 Crystal Vial, 3 Soothing Spices, 1 Golden Sansam."
       },
       "nota": {
-        "es": "La runatela cae de humanoides de nivel 51-60. El manual de la Major no lo vende ningún PNJ.",
-        "en": "Runecloth drops from humanoids level 51-60. No vendor sells the Major potion manual."
+        "es": "La runatela cae de humanoides de nivel 51-60. El manual de la Major pide 275 y nivel 45, y no lo vende ningún PNJ: la poción es naranja de 275 a 290 y amarilla hasta 310.",
+        "en": "Runecloth drops from humanoids level 51-60. The Major potion manual needs 275 and level 45, and no vendor sells it: the potion is orange from 275 to 290 and yellow until 310."
       }
     },
     {
@@ -181,15 +181,15 @@
         "en": "2 Runecloth"
       },
       "nota": {
-        "es": "A 300: Dense Runecloth Bandage, Plague Doctor's Laboratory y título de cuenta.",
-        "en": "At 300: Dense Runecloth Bandage, Plague Doctor's Laboratory and the account title."
+        "es": "A 300: Dense Runecloth Bandage (su manual pide 300 y nivel 50), Plague Doctor's Laboratory y título de cuenta. Rangos de toda la ruta comprobados con los datos del juego de Forever.",
+        "en": "At 300: Dense Runecloth Bandage (its manual needs 300 and level 50), Plague Doctor's Laboratory and the account title. Ranges for the whole route checked against Forever's game data."
       }
     }
   ],
   "entrenadores": [
     {
-      "es": "Rangos: Aprendiz 1-75, Oficial 50-150 (nivel 10, en el instructor), Experto 125-225 (libro Expert First Aid - Under Wraps) y Artesano 200-300 (misión Triage, nivel 35 y 225 de habilidad).",
-      "en": "Ranks: Apprentice 1-75, Journeyman 50-150 (level 10, from the trainer), Expert 125-225 (book Expert First Aid - Under Wraps) and Artisan 200-300 (Triage quest, level 35 and 225 skill)."
+      "es": "Rangos: Aprendiz 1-75, Oficial 50-150 (nivel 10, en el instructor), Experto 125-225 (en el instructor y sin nivel 20: comprobado en el juego con nivel 17-18; el libro Expert First Aid - Under Wraps sigue existiendo) y Artesano 200-300 (misión Triage, nivel 35 y 225 de habilidad).",
+      "en": "Ranks: Apprentice 1-75, Journeyman 50-150 (level 10, from the trainer), Expert 125-225 (at the trainer, no level 20 needed: checked in game at level 17-18; the Expert First Aid - Under Wraps book still exists) and Artisan 200-300 (Triage quest, level 35 and 225 skill)."
     },
     {
       "es": "Instructores, Horda: Arnok (Orgrimmar), Mary Edras (Entrañas), Pand Stonebinder (Cima del Trueno), Rawrk (Durotar), Nurse Neela (Tirisfal), Vira Younghoof (Mulgore).",
@@ -200,8 +200,8 @@
       "en": "Trainers, Alliance: Shaina Fuller (Stormwind), Nissa Firestone (Ironforge), Dannelor (Darnassus), Michelle Belle (Elwynn), Thamner Pol (Dun Morogh), Byancie (Teldrassil), Fremal Doohickey (Wetlands). Zephras Isle, for everyone: Melasa Fairmend and Naleeia Tattermend."
     },
     {
-      "es": "Libro de Experto y manuales de seda y tejido mágico: Deneb Walker (Alianza, Tierras Altas de Arathi) y Balai Lok'Wein (Horda, Marjal Revolcafango).",
-      "en": "Expert book and the silk and mageweave manuals: Deneb Walker (Alliance, Arathi Highlands) and Balai Lok'Wein (Horde, Dustwallow Marsh)."
+      "es": "Manuales de seda y tejido mágico (y el libro de Experto, si lo prefieres): Deneb Walker (Alianza, Tierras Altas de Arathi) y Balai Lok'Wein (Horda, Marjal Revolcafango).",
+      "en": "Silk and mageweave manuals (and the Expert book, if you want it): Deneb Walker (Alliance, Arathi Highlands) and Balai Lok'Wein (Horde, Dustwallow Marsh)."
     },
     {
       "es": "Triage: Doctor Gustaf VanHowzen en Theramore (Alianza) y Doctor Gregory Victor en Sentencia (Horda). Hay que salvar a 15 heridos.",
@@ -250,16 +250,16 @@
   ],
   "pendiente": [
     {
-      "es": "Las habilidades exactas de las pociones no coinciden entre fuentes. Usamos las del cliente de la beta (Minor 55, Lesser 85, Healing 135, Greater 155, Superior 215, Major 275), pero otras guías dan cifras distintas.",
-      "en": "The exact potion skill levels differ between sources. We use the beta client data (Minor 55, Lesser 85, Healing 135, Greater 155, Superior 215, Major 275), but other guides list different numbers."
+      "es": "Si el instructor enseña también los manuales de seda y tejido mágico (como pasó con el Experto) o siguen haciendo falta: comprueba primero en tu instructor.",
+      "en": "Whether the trainer also teaches the silk and mageweave manual recipes (as happened with Expert) or you still need the manuals: check your trainer first."
     },
     {
-      "es": "Qué piden las cataplasmas y los torniquetes, y dónde caen los manuales de Superior y Major.",
-      "en": "What poultices and tourniquets need, and where the Superior and Major manuals drop."
+      "es": "Dónde se consigue el manual de la Major Healing Potion y el de la Powerful Poultice: no hay datos de botín todavía.",
+      "en": "Where the Major Healing Potion and Powerful Poultice manuals come from: no drop data yet."
     },
     {
-      "es": "De 225 a 300 es la ruta clásica: la beta se paró en 225 y no se ha probado.",
-      "en": "225 to 300 is the classic route: the beta stopped at 225, so it's untested."
+      "es": "Si el Artesano sigue pidiendo la misión Triage: no lo hemos comprobado en el juego.",
+      "en": "Whether Artisan still requires the Triage quest: we haven't checked it in game."
     }
   ],
   "fuentes": [

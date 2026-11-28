@@ -5,10 +5,10 @@
     "en": "Cooking"
   },
   "tipo": "secundaria",
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "resumen": {
-    "es": "Cocinas carne, pescado y huevos para hacer comida con estadísticas. En Forever pesa más que nunca: casi toda la comida da un 5 % más de experiencia por cada enemigo que matas (visto en la beta) y la Cocina es la base de la acampada, porque monta la hoguera. No ocupa hueco: súbela con cualquier personaje.",
-    "en": "You cook meat, fish and eggs into food with stats. In Forever it matters more than ever: most food gives 5% extra XP per kill (seen in the beta), and Cooking is the core of camping, since it builds the campfire. It takes no slot: level it on every character."
+    "es": "Cocinas carne, pescado y huevos para hacer comida con estadísticas. En Forever pesa más que nunca: casi toda la comida da un 5 % más de experiencia por cada enemigo que matas (cifra vista antes del lanzamiento, sin dato oficial) y la Cocina es la base de la acampada, porque monta la hoguera. No ocupa hueco: súbela con cualquier personaje.",
+    "en": "You cook meat, fish and eggs into food with stats. In Forever it matters more than ever: most food gives 5% extra XP per kill (a figure seen before launch, not official), and Cooking is the core of camping, since it builds the campfire. It takes no slot: level it on every character."
   },
   "pareja": {
     "es": "Con Fishing: casi la mejor comida sale del pescado. Y con Skinning, porque las mismas bestias dan carne.",
@@ -16,16 +16,16 @@
   },
   "forever": [
     {
-      "es": "Casi toda la comida cocinada da, además de sus estadísticas, un 5 % más de experiencia por cada enemigo que matas mientras dura (visto en la beta).",
-      "en": "On top of its stats, most cooked food gives 5% extra XP per kill while it lasts (seen in the beta)."
+      "es": "Casi toda la comida cocinada da, además de sus estadísticas, un 5 % más de experiencia por cada enemigo que matas mientras dura (cifra vista antes del lanzamiento, sin dato oficial).",
+      "en": "On top of its stats, most cooked food gives 5% extra XP per kill while it lasts (a figure seen before launch, not official)."
     },
     {
-      "es": "Hogueras: <b>Basic Campfire</b> (se aprende con 1 de habilidad, caben 3 objetos de campamento), <b>Journeyman Campfire</b> (90, caben 5) y <b>Expert Campfire</b> (200, caben 10). Se hacen con Simple Wood y Flint and Tinder.",
-      "en": "Campfires: <b>Basic Campfire</b> (learned at skill 1, holds 3 camp objects), <b>Journeyman Campfire</b> (90, holds 5) and <b>Expert Campfire</b> (200, holds 10). Made from Simple Wood and Flint and Tinder."
+      "es": "Hogueras: <b>Basic Campfire</b> (se aprende con 1 de habilidad, caben 3 objetos de campamento), <b>Journeyman Campfire</b> (90, caben 5) y <b>Expert Campfire</b> (200, caben 10). Según los datos del juego, la básica se hace con Simple Wood, la de oficial con Star Wood y la de experto con Thick Logs; para encenderlas, Flint and Tinder.",
+      "en": "Campfires: <b>Basic Campfire</b> (learned at skill 1, holds 3 camp objects), <b>Journeyman Campfire</b> (90, holds 5) and <b>Expert Campfire</b> (200, holds 10). Per the game data, the basic one uses Simple Wood, the Journeyman one Star Wood and the Expert one Thick Logs; Flint and Tinder lights them."
     },
     {
-      "es": "44 recetas nuevas: platos, tés y batidos. Por ejemplo Peace Tea (25), Breakfast Omelette (75), Savory Whimsyfin Delight (85, te convierte en múrloc u ogro), Plain Ol' Paletusk (185), Plated Armorfish (225) y una tanda de platos a 275.",
-      "en": "44 new recipes: dishes, teas and smoothies. For example Peace Tea (25), Breakfast Omelette (75), Savory Whimsyfin Delight (85, turns you into a murloc or an ogre), Plain Ol' Paletusk (185), Plated Armorfish (225) and a batch of dishes at 275."
+      "es": "44 recetas nuevas: platos, tés y batidos. Por ejemplo Peace Tea (25), Breakfast Omelette (75), Savory Whimsyfin Delight (85, te convierte en múrloc u ogro), Plain Ol' Paletusk (185), Plated Armorfish (225) y una tanda de platos a 275. En los datos del juego se ponen amarillas a 30, 80, 125, 200, 245 y 260-280, respectivamente.",
+      "en": "44 new recipes: dishes, teas and smoothies. For example Peace Tea (25), Breakfast Omelette (75), Savory Whimsyfin Delight (85, turns you into a murloc or an ogre), Plain Ol' Paletusk (185), Plated Armorfish (225) and a batch of dishes at 275. In the game data they turn yellow at 30, 80, 125, 200, 245 and 260-280, respectively."
     },
     {
       "es": "<b>Cookie's Feast</b> (140): festín para el grupo. <b>Iron Oven</b> (300): horno para comida de aguante.",
@@ -34,6 +34,10 @@
     {
       "es": "Comidas cambiadas: Bristle Whisker Catfish ahora sube la pesca; Longjaw Mud Snapper y Smoked Sagefish dan poder de ataque o de hechizos.",
       "en": "Changed foods: Bristle Whisker Catfish now boosts Fishing; Longjaw Mud Snapper and Smoked Sagefish give attack or spell power."
+    },
+    {
+      "es": "Arreglo del 23-11: Boiled Clams, Clam Chowder, Goblin Deviled Clams, Giant Clam Scorcho, Undermine Clam Chowder y Clam Linguine ya dan su bonificación de bien alimentado y pasan a la categoría de comida de aguante. La Murloc Fin Soup sube un escalón de recuperación y de bonificación.",
+      "en": "23-11 hotfix: Boiled Clams, Clam Chowder, Goblin Deviled Clams, Giant Clam Scorcho, Undermine Clam Chowder and Clam Linguine now give their Well Fed bonus and move to the Stamina Food category. Murloc Fin Soup goes up a tier in recovery and Well Fed bonus."
     },
     {
       "es": "Legacy: <b>Master Chef</b> (probabilidad de una ración extra) y <b>Gourmand</b> (la comida dura más).",
@@ -93,8 +97,8 @@
         "en": "1 Raptor Egg + 1 Hot Spices, 1 Lion Meat + 1 Hot Spices or 1 Raw Bristle Whisker Catfish."
       },
       "nota": {
-        "es": "Expert a partir de 125 y nivel 20 (ver «pendiente»: libro o instructor).",
-        "en": "Expert from 125 and level 20 (see Pending: book or trainer)."
+        "es": "Expert a partir de 125. En los datos del juego existe el libro <b>Expert Cookbook</b> (125, sin nivel mínimo). En Primeros auxilios y Sastrería el Experto ya se aprende en el instructor con nivel 17-18: prueba primero con el tuyo.",
+        "en": "Expert from 125. The game data still has the <b>Expert Cookbook</b> book (125, no level requirement). In First Aid and Tailoring, Expert is now learned at the trainer at level 17-18: try yours first."
       }
     },
     {
@@ -149,15 +153,15 @@
         "en": "1 Raw Sunscale Salmon, or 1 Raw Nightfin Snapper + 1 Refreshing Spring Water."
       },
       "nota": {
-        "es": "Las dos, de Gikkix. Pasan a amarillo en 290. A 300, Iron Oven y título de cuenta.",
-        "en": "Both from Gikkix. They turn yellow at 290. At 300, the Iron Oven and the account title."
+        "es": "Las dos, de Gikkix. Pasan a amarillo en 290 y a verde en 310. A 300, Iron Oven y título de cuenta. Rangos de toda la ruta comprobados con los datos del juego de Forever.",
+        "en": "Both from Gikkix. They turn yellow at 290 and green at 310. At 300, the Iron Oven and the account title. Ranges for the whole route checked against Forever's game data."
       }
     }
   ],
   "entrenadores": [
     {
-      "es": "Rangos: Aprendiz 1-75 (sin nivel mínimo), Oficial 50-150 (nivel 10), Experto 125-225 (nivel 20), Artesano 200-300 (nivel 35). Hay instructor en todas las capitales y zonas de inicio, y suele tener un fuego al lado.",
-      "en": "Ranks: Apprentice 1-75 (no level needed), Journeyman 50-150 (level 10), Expert 125-225 (level 20), Artisan 200-300 (level 35). Every capital and starting zone has a trainer, usually with a fire nearby."
+      "es": "Rangos: Aprendiz 1-75 (sin nivel mínimo), Oficial 50-150 (nivel 10), Experto 125-225 (el libro Expert Cookbook no pide nivel), Artesano 200-300 (nivel 35). Hay instructor en todas las capitales y zonas de inicio, y suele tener un fuego al lado.",
+      "en": "Ranks: Apprentice 1-75 (no level needed), Journeyman 50-150 (level 10), Expert 125-225 (the Expert Cookbook has no level requirement), Artisan 200-300 (level 35). Every capital and starting zone has a trainer, usually with a fire nearby."
     },
     {
       "es": "En Classic el Experto era un libro (Wulan en la Aldea Cazasombras, Desolace, para la Horda; Shandrina en el lago Mystral, Vallefresno, para la Alianza) y el Artesano, la misión de Dirge Quikcleave en Gadgetzan (nivel 35 y 225).",
@@ -206,12 +210,8 @@
   ],
   "pendiente": [
     {
-      "es": "Si en Forever los rangos Experto y Artesano los enseña el instructor o siguen siendo libro y misión como en Classic: las guías no coinciden. Prueba primero con tu instructor.",
-      "en": "Whether Expert and Artisan are taught by the trainer in Forever or are still a book and a quest as in Classic: guides disagree. Try your trainer first."
-    },
-    {
-      "es": "De 225 a 300 es la ruta clásica: la beta se paró en 225 y no se ha probado.",
-      "en": "225 to 300 is the classic route: the beta stopped at 225, so it's untested."
+      "es": "Si en Cocina el Experto y el Artesano los enseña el instructor (como ya pasa en Primeros auxilios y Sastrería) o siguen siendo libro y misión: no lo hemos comprobado en el juego. Prueba primero con tu instructor.",
+      "en": "Whether Cooking's Expert and Artisan ranks are taught by the trainer (as already happens in First Aid and Tailoring) or are still a book and a quest: not checked in game yet. Try your trainer first."
     },
     {
       "es": "Cuánta experiencia extra da la comida y dónde se aprenden la mayoría de las 44 recetas nuevas.",

@@ -5,7 +5,7 @@
     "en": "Mining"
   },
   "tipo": "recoleccion",
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "Sacas mineral y piedra de las vetas y lo fundes en lingotes. La fundición también da puntos, así que se sube a la vez minando y fundiendo. En Forever hay minerales y lingotes nuevos, y las vetas reaparecen antes cuando hay gente cerca. Para herreros, ingenieros y para quien quiera dinero.",
     "en": "You mine ore and stone from veins and smelt it into bars. Smelting gives skill too, so you level by mining and smelting. Forever adds new ores and bars, and veins respawn faster when players are around. For blacksmiths, engineers and anyone after gold."
@@ -36,8 +36,8 @@
       "en": "New bars: <b>Azerothium Bar</b> (275; 2 Pitchblende and 1 Coal at a forge) and <b>Heavy Thorium Bar</b> (300; at a Molten Foundry). Both come from the trainer."
     },
     {
-      "es": "Campamento: <b>Lodestone</b> (20, poder de ataque, no se suma a Blessing of Might), <b>Rock Garden</b> (140, hace salir una veta común de vez en cuando; el plano lo sueltan los Relic Guardian de la Excavación de los Humedales) y <b>Molten Foundry</b> (300).",
-      "en": "Camp: <b>Lodestone</b> (20, attack power, doesn't stack with Blessing of Might), <b>Rock Garden</b> (140, spawns a common vein now and then; Relic Guardians at the Wetlands Excavation Site drop the blueprint) and <b>Molten Foundry</b> (300)."
+      "es": "Campamento: <b>Lodestone</b> (20, poder de ataque, no se suma a Blessing of Might), <b>Rock Garden</b> (140, hace salir una veta común de vez en cuando; el plano lo sueltan los Relic Guardian de la Excavación de los Humedales) y <b>Molten Foundry</b> (300; el plano lo suelta Ambassador Flamelash en Profundidades de Roca Negra).",
+      "en": "Camp: <b>Lodestone</b> (20, attack power, doesn't stack with Blessing of Might), <b>Rock Garden</b> (140, spawns a common vein now and then; Relic Guardians at the Wetlands Excavation Site drop the blueprint) and <b>Molten Foundry</b> (300; Ambassador Flamelash in Blackrock Depths drops the blueprint)."
     },
     {
       "es": "Fundir es más cómodo: botones Create y Create All, filtro y buscador.",
@@ -147,8 +147,8 @@
         "en": "Un'Goro Crater, Eastern Plaguelands, Winterspring, Burning Steppes and Silithus."
       },
       "nota": {
-        "es": "Fundir Azerothium Bar desde 275 también da puntos. A 300: Heavy Thorium del Monte Hyjal, la Molten Foundry y el título de cuenta.",
-        "en": "Smelting Azerothium Bars from 275 also gives points. At 300: Heavy Thorium on Mount Hyjal, the Molten Foundry and the account title."
+        "es": "Ojo: en los datos del juego, Smelt Azerothium se pone gris en cuanto se aprende (275), igual que Smelt Mithril (175), Smelt Truesilver (230) y Smelt Thorium (250): sirven para tener lingotes, no cuentes con ellos para subir. A 300: Heavy Thorium del Monte Hyjal, la Molten Foundry y el título de cuenta.",
+        "en": "Heads-up: in the game data, Smelt Azerothium is grey as soon as you learn it (275), like Smelt Mithril (175), Smelt Truesilver (230) and Smelt Thorium (250): they give you bars, don't count on them for skill-ups. At 300: Heavy Thorium on Mount Hyjal, the Molten Foundry and the account title."
       }
     }
   ],
@@ -212,12 +212,12 @@
       "en": "Which veins are in Riverglades (35-45)."
     },
     {
-      "es": "Los tramos de 125 en adelante son la ruta clásica: la beta se paró en el nivel 30 y Arathi o Desolace no se probaron del todo.",
-      "en": "Everything from 125 up is the classic route: the beta stopped at level 30, so Arathi and Desolace weren't fully tested."
+      "es": "Las vetas de 125 en adelante siguen la ruta clásica. Los datos del juego que tenemos no incluyen la habilidad que pide cada veta (sí la de fundir: está comprobada), así que no lo hemos podido comprobar; desde el lanzamiento no hemos visto cambios.",
+      "en": "Veins from 125 up follow the classic route. The game data we have doesn't include the skill each vein needs (smelting is in there, and it's checked), so we couldn't verify it; we haven't seen any changes since launch."
     },
     {
-      "es": "Qué habilidad piden Pyrite, Bauxite y Pitchblende, y de dónde sale el plano de la Molten Foundry.",
-      "en": "What skill Pyrite, Bauxite and Pitchblende need, and where the Molten Foundry blueprint comes from."
+      "es": "Qué habilidad piden Pyrite, Bauxite y Pitchblende.",
+      "en": "What skill Pyrite, Bauxite and Pitchblende need."
     },
     {
       "es": "Se habla de poder minar algunas criaturas muertas, pero no hay datos claros.",

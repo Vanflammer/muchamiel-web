@@ -43,7 +43,7 @@ FECHAS = [
 PACKS = [
     ('Suscripción', 'Con la suscripción de WoW o tiempo de juego ya puedes jugar a Forever. No hace falta comprar nada más.'),
     ('Pack Heroico', 'La raza nueva (cielonatos) con su zona, la Isla de Zephras, la reserva de nombres y una montura. Unos 29,99 €.'),
-    ('Pack Épico', 'Lo del Heroico más el acceso a la beta y 30 días de tiempo de juego desde el 4 de noviembre. Unos 59,99 €.'),
+    ('Pack Épico', 'Lo del Heroico más el acceso a la beta (ya terminada) y 30 días de tiempo de juego desde el 4 de noviembre. Unos 59,99 €.'),
     ('Colección Warcraft Forever', 'Lo del Épico más Warcraft III: Reforged y la campaña Forsaken Kingdom. Por tiempo limitado. Unos 79,99 €.'),
 ]
 NOVEDADES = [
@@ -53,7 +53,7 @@ NOVEDADES = [
     ('inv_misc_book_09', 'Legacy', 'Progreso de cuenta: ventajas que comparten todos tus personajes. Te lo contamos en su página.'),
     ('inv_misc_gear_08', 'Sin reinos', 'Eliges conjunto de reglas (Normal, JcJ o Rol; Hardcore más adelante) y el juego reparte en capas. Facciones separadas como siempre.'),
     ('inv_misc_coin_01', 'Mano dura con el oro', 'Comprar oro también se castiga (en la beta ya han cerrado unas 3.700 cuentas, y a los sospechosos se les bloquea un tiempo el comercio, el correo y la subasta), el juego avisa al comerciar oro con desconocidos y las bandas por subasta de oro (GDKP) están prohibidas. Sin ficha de WoW ni subidas de nivel.'),
-    ('inv_misc_note_01', 'Nombre y apellido', 'Tu personaje lleva nombre y apellido obligatorio, únicos en toda Europa. Por eso compensa la reserva de nombres. En las reglas JcJ, una sola facción por cuenta.'),
+    ('inv_misc_note_01', 'Nombre y apellido', 'Tu personaje lleva nombre y apellido obligatorio, únicos en toda Europa. En las reglas JcJ, una sola facción por cuenta.'),
     ('inv_misc_bag_10', 'Banco y buscador de grupo', 'El banco pasa a 48 casillas y hay banco de hermandad. El buscador de grupo filtra por idioma y por estilo (aprendiendo, relajado o competitivo), pero no teletransporta.'),
     ('achievement_bg_winwsg', 'JcJ nuevo', 'Honor y rangos del 1 al 14, temporadas en vez de JcJ clasificado y un campo de batalla nuevo de 15 contra 15: las Islas Lanzanegra (niveles 30-60).'),
     ('ability_dualwield', 'Doble especialización', 'Desde el nivel 40 (Blizzard estudia bajarla al 30). Reiniciar talentos sube de precio cada vez y el precio baja cada semana.'),
@@ -65,13 +65,13 @@ def lanzamiento():
     packs = ''.join(f'<div class="tile"><strong>{E(n)}</strong><span>{E(t)}</span></div>' for n, t in PACKS)
     nov = ''.join(f'<article class="addon"><img src="{ZAML}{i}.jpg" alt=""><div><h3>{E(n)}</h3><p>{E(t)}</p></div></article>' for i, n, t in NOVEDADES)
     return ('<p class="eyebrow">WOW FOREVER · EL JUEGO COMPLETO</p><h1>WoW Forever: el lanzamiento</h1>'
-            '<p class="lead">El <strong>4 de noviembre</strong> sale WoW Forever con el nivel máximo en <strong>60 desde el primer día</strong>. '
+            '<p class="lead">WoW Forever salió el <strong>4 de noviembre</strong> con el nivel máximo en <strong>60 desde el primer día</strong>. '
             'Aquí tienes todo lo que necesitas saber para empezar con buen pie: fechas, qué hace falta para jugar y qué trae de nuevo.</p>'
             + nav_forever('lanzamiento') +
-            '<div class="tfo-stats"><div><b data-countdown="2026-11-05">5 nov</b><span>para el lanzamiento</span></div><div><b>Nivel 60</b><span>desde el primer día</span></div>'
+            '<div class="tfo-stats"><div><b>5 nov</b><span>salió en España</span></div><div><b>Nivel 60</b><span>desde el primer día</span></div>'
             '<div><b>9</b><span>mazmorras nuevas</span></div><div><b>9 dic</b><span>primeras bandas</span></div></div>'
             '<div class="divider"><h2>Fechas clave</h2></div><table class="keys">' + fechas + '</table>'
-            f'<p class="fine">Hora peninsular. Blizzard la da como 15:00 PST del 4 de noviembre; en su {link(FORO_HORA, "foro en castellano")} confirman las 00:00 del 5. En México es el 4 a las 17:00, y en Chile y Argentina, el 4 a las 20:00.</p>'
+            f'<p class="fine">Hora peninsular. Blizzard lo abrió a las 15:00 PST del 4 de noviembre; en su {link(FORO_HORA, "foro en castellano")} lo dieron como las 00:00 del 5. En México fue el 4 a las 17:00, y en Chile y Argentina, el 4 a las 20:00.</p>'
             '<div class="divider"><h2>Qué necesitas para jugar</h2></div><div class="tiles">' + packs + '</div>'
             '<p class="fine">Precios oficiales de la tienda de Battle.net. <a href="../pagar-menos/">Todas las formas de pagar y cuál te sale más barata</a>.</p>'
             '<div class="divider"><h2>Lo nuevo de Forever</h2></div><div class="addons">' + nov + '</div>'
@@ -246,8 +246,8 @@ def builds_60():
             '<p class="lead">Las builds de nivel 60 más planificadas de cada clase, con los 51 puntos repartidos. Pulsa «Ver build» para abrirla en el árbol de talentos. '
             'El porcentaje es cuánta gente juega cada rama.</p>' + nav_forever('builds-60') +
             '<div class="addons">' + cards + '</div>'
-            '<div class="prepare" style="margin-top:22px"><h3>Antes de copiarlas</h3><p>Son las builds que más planifica la comunidad con los datos de la beta, no una recomendación probada a 60: '
-            'nadie ha llegado aún a nivel 60 en Forever. Los talentos pueden cambiar hasta el lanzamiento y el orden se recalcula cada día. '
+            '<div class="prepare" style="margin-top:22px"><h3>Antes de copiarlas</h3><p>Son las builds que más planifica la comunidad en Talents Forever, no una recomendación nuestra. '
+            'Varios árboles han cambiado desde la beta y con los arreglos del lanzamiento: las builds al día, comprobadas con el árbol actual, están en la guía de cada clase. '
             'Con el Legado «Con talento» tu primer punto llega a nivel 5 en vez de 10, pero el máximo sigue en 51. La doble especialización llega a nivel 40, y reiniciar talentos sube de precio cada vez (el precio baja cada semana).</p>'
             '<div class="actions"><a class="btn gold" href="../calculadora/">Planifica la tuya en la calculadora</a></div></div>'
             + fuentes(('Talents Forever, datos del cliente de la beta (CC BY 4.0)', TF)))
@@ -265,8 +265,8 @@ def builds60_clase(slug):
         return ('<section class="b60-guia" id="builds-60"><div class="divider"><h2>Builds recomendadas para nivel 60</h2></div>'
                 f'<article class="addon build60"><img src="../assets/{slug}.jpg" alt=""><div><p class="eyebrow">{E(reparto)}</p><h3>{E(nombre)} · nivel 60</h3>'
                 f'<ol class="b60">{filas}</ol><p><strong>Nuevo en Forever:</strong> {E(nuevas)}</p></div></article>'
-                '<p class="fine">Son las builds de nivel 60 que más planifica la comunidad con los datos de la beta (el porcentaje es cuánta gente juega cada rama); '
-                'nadie ha llegado aún a 60 en Forever y los talentos pueden cambiar hasta el lanzamiento.</p>'
+                '<p class="fine">Son las builds de nivel 60 que más planifica la comunidad en Talents Forever (el porcentaje es cuánta gente juega cada rama); '
+                'las nuestras, comprobadas con el árbol actual, están más arriba en esta guía.</p>'
                 '<div class="actions" style="justify-content:center"><a class="btn gold" href="../calculadora/">Planifica la tuya en la calculadora</a></div></section>')
     return ''
 
@@ -526,7 +526,7 @@ PAGINAS = [
     ('cambios', lambda: cambios_beta.cambios(nav_forever), 'Cambios de la beta de WoW Forever: nerfs y mejoras por clase | Muchamiel',
      'Todos los cambios de cada parche de la beta de WoW Forever por clase y en castellano: mejoras, nerfs y arreglos, según las notas oficiales de Blizzard.'),
     ('lanzamiento', lanzamiento, 'WoW Forever: fecha y hora de lanzamiento, ediciones y novedades | Muchamiel',
-     'WoW Forever sale el 4 de noviembre (00:00 del 5 en España) con nivel 60 desde el primer día. Fechas clave, reserva de nombres, ediciones y todo lo nuevo.'),
+     'WoW Forever salió el 4 de noviembre (00:00 del 5 en España) con nivel 60 desde el primer día. Fechas clave, ediciones, las primeras bandas y todo lo nuevo.'),
     ('pagar-menos', pagar_menos, 'Cuánto cuesta jugar a WoW Forever y cómo pagar menos | Muchamiel',
      'Precios de WoW Forever: suscripción de 1, 3, 6 y 12 meses, tarjeta de 60 días y packs Heroico, Épico y Colección. Cuál te sale más barata según cómo juegues.'),
     ('subir-nivel', subir_nivel, 'Guía para subir de nivel en WoW Forever del 1 al 60 | Muchamiel',

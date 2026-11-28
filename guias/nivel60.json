@@ -1,15 +1,15 @@
 {
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "intro": {
-    "es": "En WoW Forever el tope es 60 y no va a subir, así que todo lo que hagas al llegar cuenta para siempre. Las bandas abren el 9 de diciembre: <b>Cavernas del Túmulo</b> (10 jugadores), <b>Cima Hyjal</b> (20) y <b>Guarida de Onyxia</b> (40). Tienes unas semanas para montar a caballo rápido, sacar las llaves, hacer las mazmorras de 60 y empezar la cadena de Onyxia. Cada punto lleva su estado: <b>forever</b> = anunciado por Blizzard o visto en los datos de Forever; <b>beta</b> = probado en la beta y puede cambiar; <b>classic</b> = así era en WoW Classic y Forever no ha dicho nada en contra.",
-    "en": "In WoW Forever the level cap is 60 and it is staying there, so everything you do once you ding counts for good. Raids open on December 9: <b>Barrow Deeps</b> (10 players), <b>Hyjal Summit</b> (20) and <b>Onyxia's Lair</b> (40). That gives you a few weeks to get your fast mount, collect your keys, run the level 60 dungeons and start the Onyxia chain. Every point is tagged: <b>forever</b> = announced by Blizzard or found in Forever's data; <b>beta</b> = tested in the beta and may change; <b>classic</b> = how it worked in WoW Classic, with nothing from Forever saying otherwise."
+    "es": "En WoW Forever el tope es 60 y no va a subir, así que todo lo que hagas al llegar cuenta para siempre. Las bandas abren el 9 de diciembre: <b>Cavernas del Túmulo</b> (10 jugadores), <b>Cima Hyjal</b> (20) y <b>Guarida de Onyxia</b> (40). Tienes unas semanas para montar a caballo rápido, sacar las llaves, hacer las mazmorras de 60 y empezar la cadena de Onyxia. Cada punto lleva su estado: <b>forever</b> = anunciado por Blizzard o comprobado en el juego; <b>beta</b> = visto en la beta y sin cambios conocidos; <b>classic</b> = así era en WoW Classic y en Forever nadie ha publicado lo contrario.",
+    "en": "In WoW Forever the level cap is 60 and it is staying there, so everything you do once you ding counts for good. Raids open on December 9: <b>Barrow Deeps</b> (10 players), <b>Hyjal Summit</b> (20) and <b>Onyxia's Lair</b> (40). That gives you a few weeks to get your fast mount, collect your keys, run the level 60 dungeons and start the Onyxia chain. Each point has a status: <b>forever</b> = announced by Blizzard or checked in the game; <b>beta</b> = seen in the beta, no known changes; <b>classic</b> = how it worked in WoW Classic, and nobody has published otherwise for Forever."
   },
   "pasos": [
     {
       "titulo": {"es": "1. Montura rápida (Journeyman Riding)", "en": "1. Fast mount (Journeyman Riding)"},
       "texto": {
-        "es": "A nivel 60 se aprende la equitación del 100 %: unas 1000 monedas de oro el entrenamiento y 200 la montura. Con reputación Honorable con tu ciudad la factura baja un 10 %. Paladines y brujos sacan su montura de clase con misiones. No hay monturas voladoras. Si no llegas al oro, junta primero lo de las mazmorras y la recolección: la montura rápida te ahorra horas en cada viaje a las llaves y a las cadenas.",
-        "en": "At level 60 you can learn 100% riding: about 1000 gold for the training and 200 for the mount. Being Honored with your home city cuts the bill by 10%. Paladins and warlocks earn their class mount through quests. There are no flying mounts. If you're short on gold, farm dungeons and gathering first: the fast mount saves you hours on every trip for keys and quest chains."
+        "es": "A nivel 60 se aprende la equitación del 100 % por 1.000 de oro, y el vendedor de tu raza te regala la primera montura rápida. Con reputación Honorable con tu ciudad, un 10 % menos. Paladines y brujos aprenden a montar con sus misiones de clase (desde el 25 de noviembre la de 60 da bien la habilidad). No hay monturas voladoras. Si no llegas al oro, junta primero lo de las mazmorras y la recolección: la montura rápida te ahorra horas en cada viaje a las llaves y a las cadenas.",
+        "en": "At level 60 you learn 100% riding for 1,000 gold, and your race's vendor gives you the first fast mount for free. With Honored reputation with your city, 10% less. Paladins and warlocks learn to ride through their class quests (since November 25 the level 60 one grants the skill properly). There are no flying mounts. If you're short on gold, collect from dungeons and gathering first: the fast mount saves you hours on every trip for keys and quest chains."
       },
       "estado": "forever"
     },
@@ -32,8 +32,8 @@
     {
       "titulo": {"es": "4. Mazmorras de 60, en orden", "en": "4. Level 60 dungeons, in order"},
       "texto": {
-        "es": "Un orden que aprovecha cada visita: Profundidades de Roca Negra (llave, media cadena de Onyxia de la Alianza y la Thorium Brotherhood), Cumbre Inferior (sello y media cadena de la Horda), La Masacre Este (Crescent Key), Stratholme y Scholomance (Argent Dawn y equipo) y, al final, la Cumbre Superior a por Drakkisath. Ojo: en Forever casi toda la experiencia de mazmorra está en las misiones y el botín de las clásicas está renovado y oculto hasta que alguien lo consigue.",
-        "en": "An order that makes every visit count: Blackrock Depths (key, half the Alliance Onyxia chain and the Thorium Brotherhood), Lower Blackrock Spire (seal and half the Horde chain), Dire Maul East (Crescent Key), Stratholme and Scholomance (Argent Dawn and gear) and finally Upper Blackrock Spire for Drakkisath. Note: in Forever most dungeon XP comes from quests, and the loot of the classic dungeons has been reworked and stays hidden until someone loots it."
+        "es": "Un orden que aprovecha cada visita: Profundidades de Roca Negra (llave, media cadena de Onyxia de la Alianza y la Thorium Brotherhood), Cumbre Inferior (sello y media cadena de la Horda), La Masacre Este (Crescent Key), Stratholme y Scholomance (Argent Dawn y equipo) y, al final, la Cumbre Superior a por Drakkisath. En Forever el botín de las clásicas está renovado; ya se conoce casi todo y Wowhead lo tiene por jefe. Recuerda que desde el 20 de noviembre solo puedes entrar en 5 mazmorras por hora.",
+        "en": "An order that makes every visit count: Blackrock Depths (key, half the Alliance Onyxia chain and the Thorium Brotherhood), Lower Blackrock Spire (seal and half the Horde chain), Dire Maul East (Crescent Key), Stratholme and Scholomance (Argent Dawn and gear) and finally Upper Blackrock Spire for Drakkisath. In Forever the loot of the classic dungeons has been reworked; almost all of it is known now and Wowhead lists it by boss. Remember that since November 20 you can only enter 5 dungeons per hour."
       },
       "estado": "classic"
     },
@@ -64,8 +64,8 @@
     {
       "titulo": {"es": "8. Consumibles: sin bufos de mundo dentro", "en": "8. Consumables: no world buffs inside"},
       "texto": {
-        "es": "En Forever los bufos de mundo se quitan al entrar en mazmorras y bandas, así que no se juega con ellos como en Classic: lo que cuenta es lo que llevas en la bolsa. Ten pociones de vida y maná, comida con bufo y los elixires de tu rol. Los bufos de acampada (de las profesiones) no se suman al bufo de clase equivalente. En la beta varios bufos de clase pasaron a afectar a toda la banda (Battle Shout, auras de druida, tótems de chamán).",
-        "en": "In Forever world buffs are removed when you enter dungeons and raids, so the Classic world-buff game is gone: what matters is what's in your bags. Carry health and mana potions, buff food and the elixirs for your role. Camping buffs (from professions) don't stack with the matching class buff. In the beta several class buffs became raid-wide (Battle Shout, druid auras, shaman totems)."
+        "es": "Los bufos de mundo se quitan al entrar en una banda, así que en las bandas cuenta lo que llevas en la bolsa. Desde el 23 de noviembre ya no se pierden al cambiar de zona ni al entrar en una mazmorra. La Alianza tiene <b>Might of Stormwind</b> (misión «End of the Dark Horde», con la cabeza de Rend), como la Horda su bendición del jefe de guerra, y los dos se quitan al morir. Lleva pociones de vida y maná, comida con bufo y los elixires de tu rol. Los bufos de acampada (de las profesiones) no se suman al bufo de clase equivalente, y varios bufos de clase afectan a toda la banda (Battle Shout, auras de druida, tótems de chamán).",
+        "en": "World buffs are removed when you enter a raid, so in raids what counts is what's in your bags. Since November 23 they're no longer lost when you change zones or enter a dungeon. The Alliance has <b>Might of Stormwind</b> (quest \"End of the Dark Horde\", with Rend's head), like the Horde's Warchief's blessing, and both are removed on death. Bring health and mana potions, buff food and the elixirs for your role. Camping buffs (from professions) don't stack with the matching class buff, and several class buffs affect the whole raid (Battle Shout, druid auras, shaman totems)."
       },
       "estado": "forever"
     },
@@ -80,8 +80,8 @@
     {
       "titulo": {"es": "10. Prepara el grupo para el 9 de diciembre", "en": "10. Get your group ready for December 9"},
       "texto": {
-        "es": "Para entrar en las bandas hay que ser nivel 60. Los tamaños son fijos (10, 20 y 40), sin modo flexible ni dificultades heroica o mítica, y las tres reinician cada semana. Monta el grupo de 10 para las Cavernas antes que nada: es la banda más fácil de llenar con amigos.",
-        "en": "You need to be level 60 to enter the raids. Sizes are fixed (10, 20 and 40), with no flexible mode and no heroic or mythic difficulty, and all three reset weekly. Put your 10-player group for Barrow Deeps together first: it's the easiest raid to fill with friends."
+        "es": "Para entrar en las bandas hay que ser nivel 60. Blizzard dice que tendrán una sola dificultad, parecida a Naxxramas, y que una hermandad media tardará dos o tres semanas en completar cada una. Los tamaños son fijos (10, 20 y 40), sin modo flexible ni dificultades heroica o mítica, y las tres reinician cada semana. Monta el grupo de 10 para las Cavernas antes que nada: es la banda más fácil de llenar con amigos.",
+        "en": "You need to be level 60 to enter the raids. Blizzard says they'll have a single difficulty, close to Naxxramas, and that an average guild will need two or three weeks to clear each one. Sizes are fixed (10, 20 and 40), with no flexible mode and no heroic or mythic difficulty, and all three reset weekly. Put your 10-player group for Barrow Deeps together first: it's the easiest raid to fill with friends."
       },
       "estado": "forever"
     }
@@ -90,7 +90,7 @@
     {
       "nombre": {"es": "Argent Dawn (Alba Argenta)", "en": "Argent Dawn"},
       "donde": {"es": "Capilla de la Esperanza de la Luz (Tierras de la Peste del Este) y los campamentos de las Tierras de la Peste.", "en": "Light's Hope Chapel (Eastern Plaguelands) and the Plaguelands camps."},
-      "por_que": {"es": "En Classic daba recetas y objetos con resistencias, y era la llave de Naxxramas. En Forever sus fichas siguen en el juego y hay al menos una misión nueva de nivel 60 que da reputación con ellos. Lo que dará en Forever, por confirmar.", "en": "In Classic it gave recipes and resistance gear, and it was the key to Naxxramas. In Forever its tokens are still in the game and there's at least one new level 60 quest that grants their reputation. What it will offer in Forever is still unconfirmed."},
+      "por_que": {"es": "En Classic daba recetas y objetos con resistencias, y era la llave de Naxxramas. En Forever sus fichas siguen en el juego y hay al menos una misión nueva de nivel 60 que da reputación con ellos; la lista completa de lo que vende en Forever no se ha publicado.", "en": "In Classic it gave recipes and resistance gear, and was the key to Naxxramas. In Forever its tokens are still in the game and at least one new level 60 quest gives reputation with them; the full list of what it sells in Forever hasn't been published."},
       "como": {"es": "Equípate el Argent Dawn Commission y mata no-muertos en las Tierras de la Peste, Stratholme y Scholomance: caen Scourgestones que se entregan en la Capilla. Las misiones de Stratholme y Scholomance también suman.", "en": "Equip the Argent Dawn Commission and kill undead in the Plaguelands, Stratholme and Scholomance: they drop Scourgestones you turn in at the Chapel. Stratholme and Scholomance quests add more."},
       "estado": "classic"
     },
@@ -105,13 +105,13 @@
       "nombre": {"es": "Thorium Brotherhood (Hermandad del Torio)", "en": "Thorium Brotherhood"},
       "donde": {"es": "Thorium Point, en la Garganta de Fuego; el intendente Lokhtos Darkbargainer está en la taberna de las Profundidades de Roca Negra.", "en": "Thorium Point in Searing Gorge; the quartermaster, Lokhtos Darkbargainer, is in the Blackrock Depths tavern."},
       "por_que": {"es": "Planos y patrones de Dark Iron y de resistencia al fuego para herreros, peleteros y sastres: justo lo que pide Onyxia. Sus recetas siguen en los datos de Forever (alguna con requisitos nuevos de especialización).", "en": "Dark Iron and fire resistance plans and patterns for blacksmiths, leatherworkers and tailors: exactly what Onyxia asks for. Its recipes are still in Forever's data (some with new specialization requirements)."},
-      "como": {"es": "Al principio, entregas de Dark Iron Residue en Thorium Point. Desde Amistoso, entregas a Lokhtos de materiales de las Profundidades y, en Classic, de Núcleo de Magma (Fiery Core, Lava Core, Core Leather), que no estará al salir porque Molten Core no es una banda de lanzamiento.", "en": "Early on, Dark Iron Residue turn-ins at Thorium Point. From Friendly, turn-ins to Lokhtos of Blackrock Depths materials and, in Classic, Molten Core materials (Fiery Core, Lava Core, Core Leather), which won't be available at launch since Molten Core isn't a launch raid."},
+      "como": {"es": "Al principio, entregas de Dark Iron Residue en Thorium Point. Desde Amistoso, entregas a Lokhtos de materiales de las Profundidades y, en Classic, de Núcleo de Magma (Fiery Core, Lava Core, Core Leather), que hoy no se consiguen porque Molten Core no está en Forever.", "en": "Early on, Dark Iron Residue turn-ins at Thorium Point. From Friendly, turn-ins to Lokhtos of Blackrock Depths materials and, in Classic, Molten Core materials (Fiery Core, Lava Core, Core Leather), which you can't get today because Molten Core isn't in Forever."},
       "estado": "classic"
     },
     {
       "nombre": {"es": "Hydraxian Waterlords (Señores del Agua de Hydraxis)", "en": "Hydraxian Waterlords"},
       "donde": {"es": "Duke Hydraxis, en una isla al este de Azshara.", "en": "Duke Hydraxis, on an island off eastern Azshara."},
-      "por_que": {"es": "En Classic solo servía para Molten Core (la Aqual Quintessence apaga sus runas). Molten Core no está entre las bandas de Forever al salir, así que <b>por ahora no hace falta</b>. Sus objetos siguen en los datos: si Molten Core vuelve renovado, puede servir.", "en": "In Classic it only mattered for Molten Core (Aqual Quintessence douses its runes). Molten Core isn't one of Forever's launch raids, so <b>you don't need it for now</b>. Its items are still in the data: if Molten Core returns reworked, it may matter again."},
+      "por_que": {"es": "En Classic solo servía para Molten Core (la Aqual Quintessence apaga sus runas). Molten Core no está entre las bandas de Forever, así que <b>por ahora no hace falta</b>. Sus objetos siguen en los datos: si Molten Core es la «banda clásica renovada» del verano de 2027, puede servir.", "en": "In Classic it was only needed for Molten Core (Aqual Quintessence douses its runes). Molten Core isn't among Forever's raids, so <b>you don't need it for now</b>. Its items are still in the data: if Molten Core is the \"revamped classic raid\" of summer 2027, it may matter."},
       "como": {"es": "En Classic, con sus misiones y matando elementales de fuego y agua en Silithus, Azshara y Molten Core.", "en": "In Classic, through his quests and by killing fire and water elementals in Silithus, Azshara and Molten Core."},
       "estado": "classic"
     },
@@ -132,9 +132,16 @@
     {
       "nombre": {"es": "Kirin Tor", "en": "Kirin Tor"},
       "donde": {"es": "Ciudad de Dalaran, que en Forever vuelve a Alterac con mazmorra propia.", "en": "Dalaran City, which returns to Alterac in Forever with its own dungeon."},
-      "por_que": {"es": "Facción nueva de Forever para la Alianza (en la beta se corrigió que la Horda pudiera subirla). Qué da a nivel 60 aún no se ha publicado.", "en": "A new Forever faction for the Alliance (the beta fixed a bug that let the Horde earn it). What it offers at level 60 hasn't been published yet."},
-      "como": {"es": "Con las misiones de Dalaran y de su mazmorra (28-33). Detalles de nivel 60, sin publicar.", "en": "Through Dalaran and its dungeon's quests (28-33). Level 60 details not published yet."},
-      "estado": "beta"
+      "por_que": {"es": "Facción nueva de Forever para la Alianza. Desde el 25 de noviembre gnomos, humanos, elfos de la noche y enanos ya no pueden ponerse en guerra con ella por error. Qué da a nivel 60 no se ha publicado.", "en": "New Forever faction for the Alliance. Since November 25 gnomes, humans, night elves and dwarves can no longer set it to war by mistake. What it gives at level 60 hasn't been published."},
+      "como": {"es": "Con las misiones de Dalaran y de su mazmorra (28-34). Sin datos publicados del nivel 60.", "en": "Through the quests in Dalaran and its dungeon (28-34). No level 60 details published."},
+      "estado": "forever"
+    },
+    {
+      "nombre": {"es": "Guardians of Hyjal (Guardianes de Hyjal)", "en": "Guardians of Hyjal"},
+      "donde": {"es": "Monte Hyjal. Abierta a Alianza y Horda.", "en": "Mount Hyjal. Open to Alliance and Horde."},
+      "por_que": {"es": "La reputación de la zona nueva de 60, una rama del Círculo Cenarion. Su vendedor, Rhylin Stonethorn, tiene en Venerado el <b>Rousing Seed Pod</b> y en Exaltado el <b>Guardians of Hyjal Tabard</b> (según la ficha de Wowhead para Forever). Si da más cosas, como recetas, nadie lo ha confirmado.", "en": "The reputation of the new level 60 zone, an offshoot of the Cenarion Circle. Its vendor, Rhylin Stonethorn, has the <b>Rousing Seed Pod</b> at Revered and the <b>Guardians of Hyjal Tabard</b> at Exalted (according to Wowhead's Forever page). Whether it offers more, such as recipes, nobody has confirmed."},
+      "como": {"es": "Con las misiones de Monte Hyjal. Cómo se sube a partir de Venerado, sin publicar.", "en": "Through the Mount Hyjal quests. How to raise it past Revered hasn't been published."},
+      "estado": "forever"
     }
   ],
   "accesos": [
@@ -150,7 +157,7 @@
     },
     {
       "banda": {"es": "Cumbre de Roca Negra Superior (para la cadena de Onyxia)", "en": "Upper Blackrock Spire (for the Onyxia chain)"},
-      "requisito": {"es": "Seal of Ascension: la misión empieza dentro de la Cumbre Inferior y pide gemas de sus jefes. No se sabe si en Forever sigue siendo de 10 jugadores.", "en": "Seal of Ascension: the quest starts inside Lower Blackrock Spire and needs gems from its bosses. Whether it's still a 10-player instance in Forever is unknown."},
+      "requisito": {"es": "Seal of Ascension: la misión empieza dentro de la Cumbre Inferior y pide gemas de sus jefes. El tamaño del grupo en Forever no lo ha detallado Blizzard; tras el arreglo del 17 de noviembre, que le devolvió su vida y daño normales, hace falta un grupo completo y atento.", "en": "Seal of Ascension: the quest starts inside Lower Blackrock Spire and needs gems from its bosses. Blizzard hasn't detailed the group size in Forever; after the November 17 fix restored its normal health and damage, you need a full, focused group."},
       "estado": "classic"
     },
     {
@@ -170,16 +177,14 @@
     {"es": "<b>La Masacre Este</b>: corta y sin llave. Saca la Crescent Key de Pusillin para abrir Oeste y Norte sin depender de un pícaro.", "en": "<b>Dire Maul East</b>: short and keyless. Get the Crescent Key from Pusillin so West and North don't depend on a rogue."},
     {"es": "<b>Stratholme y Scholomance</b>: equipo de 60 y reputación con la Argent Dawn. Consigue la Key to the City y la Skeleton Key para repetirlas rápido. En Forever Stratholme cuenta como dos mazmorras.", "en": "<b>Stratholme and Scholomance</b>: level 60 gear and Argent Dawn reputation. Get the Key to the City and the Skeleton Key for fast repeats. In Forever, Stratholme counts as two dungeons."},
     {"es": "<b>Cumbre de Roca Negra Superior</b> al final: Drakkisath cierra la cadena de Onyxia de las dos facciones. Ve con el grupo bien equipado.", "en": "<b>Upper Blackrock Spire</b> last: Drakkisath finishes the Onyxia chain for both factions. Go with a well-geared group."},
-    {"es": "Nuevas de Forever: <b>Bastión Faucenegra</b> (Azshara, 55-60) es más grande que las Profundidades y sus túneles llevan a las Cavernas del Túmulo; <b>Bancal del Creador</b> (Un'Goro, 58-60) es de nivel máximo. De ninguna se han publicado jefes ni botín: en cuanto salgan, conviene probarlas pronto.", "en": "New in Forever: <b>Blackmaw Hold</b> (Azshara, 55-60) is bigger than Blackrock Depths and its tunnels lead to Barrow Deeps; <b>Shaper's Terrace</b> (Un'Goro, 58-60) is endgame level. Neither has published bosses or loot: try them early once they're out."},
+    {"es": "Nuevas de Forever: <b>Bastión Faucenegra</b> (Blackmaw Hold, 55-60), tras las Furbolg Gates del norte de Azshara, con jefes como Withermaw, Impaan the Imprisoner y, al final, Varrox Bleakhoof; sus túneles llevan a las Cavernas del Túmulo. <b>Bancal del Creador</b> (Shaper's Terrace, Un'Goro, 58-60), grande y no lineal, con Titanosaur, Vitrix, Snowtalon, Cinder y Nanaya entre otros; casi todo su botín es de nivel de objeto 63 y pide nivel 58. Wowhead tiene ya el botín por jefe.", "en": "New in Forever: <b>Blackmaw Hold</b> (55-60), behind the Furbolg Gates in northern Azshara, with bosses like Withermaw, Impaan the Imprisoner and, at the end, Varrox Bleakhoof; its tunnels lead to the Barrow Deeps. <b>Shaper's Terrace</b> (Un'Goro, 58-60), large and non-linear, with Titanosaur, Vitrix, Snowtalon, Cinder and Nanaya among others; most of its loot is item level 63 and requires level 58. Wowhead already lists the loot by boss."},
     {"es": "Para el Legado, el reto de completar todas las mazmorras cuenta cada ala por separado (La Masacre Este, Oeste y Norte; las dos de Stratholme; Cumbre Inferior y Superior).", "en": "For Legacy, the challenge to clear every dungeon counts each wing separately (Dire Maul East, West and North; both Stratholme sides; Lower and Upper Spire)."}
   ],
   "pendiente": [
-    {"es": "Si Monte Hyjal trae una reputación propia de nivel 60 y qué da: Blizzard la ha mencionado poco y las webs que dan nombres no son fiables todavía.", "en": "Whether Mount Hyjal brings its own level 60 reputation and what it gives: Blizzard has said little, and the sites naming it aren't reliable yet."},
-    {"es": "Cuáles son los «pasos extra» de las Cavernas del Túmulo y Cima Hyjal.", "en": "What the “extra steps” for Barrow Deeps and Hyjal Summit are."},
-    {"es": "Jefes, botín y entrada del Bastión Faucenegra y del Bancal del Creador.", "en": "Bosses, loot and entrances for Blackmaw Hold and Shaper's Terrace."},
-    {"es": "Si la Cumbre de Roca Negra Superior sigue siendo de 10 jugadores y si los sets de mazmorra (Tier 0) siguen cayendo igual.", "en": "Whether Upper Blackrock Spire is still a 10-player instance and whether the dungeon sets (Tier 0) still drop the same way."},
-    {"es": "Qué dan en Forever las recompensas de Argent Dawn, Thorium Brotherhood y Kirin Tor a nivel 60.", "en": "What Argent Dawn, Thorium Brotherhood and Kirin Tor rewards look like in Forever at level 60."},
-    {"es": "Qué banda clásica vuelve renovada en verano de 2027 (de eso depende que sirvan los Hydraxian Waterlords).", "en": "Which classic raid comes back reworked in summer 2027 (that decides whether the Hydraxian Waterlords matter)."}
+    {"es": "Cuáles son los «pasos extra» de las Cavernas del Túmulo y Cima Hyjal.", "en": "What the \"extra steps\" for the Barrow Deeps and Hyjal Summit are."},
+    {"es": "El tamaño de grupo de la Cumbre de Roca Negra Superior y si el Tier 0 cae igual que en Classic. El Dungeon Set 2 (Tier 0.5) sí existe: se consigue con su cadena de misiones y sale en las listas de antes de las bandas.", "en": "Upper Blackrock Spire's group size and whether Tier 0 drops as in Classic. Dungeon Set 2 (Tier 0.5) does exist: it comes from its quest chain and shows up on pre-raid lists."},
+    {"es": "Qué venden en Forever la Argent Dawn, la Thorium Brotherhood y el Kirin Tor a nivel 60, y todo lo que da Guardians of Hyjal.", "en": "What the Argent Dawn, Thorium Brotherhood and Kirin Tor sell at level 60 in Forever, and everything Guardians of Hyjal offers."},
+    {"es": "Qué banda clásica vuelve renovada en verano de 2027 (de eso depende que sirvan los Hydraxian Waterlords).", "en": "Which classic raid returns revamped in summer 2027 (that decides whether the Hydraxian Waterlords matter)."}
   ],
   "fuentes": [
     {"nombre": "Blizzard: las bandas de WoW Forever (tamaños, ubicación y acceso)", "url": "https://news.blizzard.com/en-us/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement"},
@@ -197,6 +202,22 @@
     {"nombre": "Wowhead Forever: facción Everlook", "url": "https://www.wowhead.com/forever/faction=577/everlook"},
     {"nombre": "Wowhead Forever: Drakefire Amulet", "url": "https://www.wowhead.com/forever/item=16309/drakefire-amulet"},
     {"nombre": "Wowhead Forever: Defender of the Timbermaw", "url": "https://www.wowhead.com/forever/item=21326/defender-of-the-timbermaw"},
-    {"nombre": "Talents Forever: sistema de Legado", "url": "https://talentsforever.com/legacy"}
+    {"nombre": "Talents Forever: sistema de Legado", "url": "https://talentsforever.com/legacy"},
+    {
+      "nombre": "Wowhead — Bastión Faucenegra (Blackmaw Hold)",
+      "url": "https://www.wowhead.com/forever/guide/blackmaw-hold-dungeon-overview-location-rewards"
+    },
+    {
+      "nombre": "Wowhead — Bancal del Creador (Shaper's Terrace)",
+      "url": "https://www.wowhead.com/forever/guide/the-shapers-terrace-dungeon-overview-location-rewards"
+    },
+    {
+      "nombre": "Wowhead — Guardians of Hyjal en Forever",
+      "url": "https://www.wowhead.com/forever/faction=2765/guardians-of-hyjal"
+    },
+    {
+      "nombre": "Blizzard — arreglos del 23 de noviembre (bufos de mundo)",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-23-2026/2403040/15"
+    }
   ]
 }

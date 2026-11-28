@@ -2,7 +2,7 @@
   "slug": "blacksmithing",
   "nombre": {"es": "Herrería", "en": "Blacksmithing"},
   "tipo": "fabricacion",
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "Armas, armadura de malla y placas, piedras de afilar y contrapesos, varillas para encantadores y llaves. En Forever tiene cerca de 200 recetas nuevas, muchas pensadas para híbridos y útiles desde nivel bajo. Ideal para guerreros y paladines, sobre todo si van a tanquear.",
     "en": "Weapons, mail and plate armor, sharpening stones and weightstones, enchanting rods and keys. Forever adds close to 200 new plans, many aimed at hybrids and useful from low level. Best for warriors and paladins, especially tanks."
@@ -17,7 +17,7 @@
     {"es": "Planos con <b>Favor del Mercader</b> en cuatro escalones (30, 60, 90 y 120 de Favor): conjuntos de malla para subir de nivel, guanteletes y hombreras de 175-210, brazales/botas/cinturones de 225-250 y, a 300, el conjunto <b>Enriched Thorium</b>. Los venden Stondry Darkhammer (Alianza, Redridge) y Gor'mak (Horda, junto al Cruce).", "en": "<b>Merchant's Favor</b> plans in four tiers (30, 60, 90 and 120 Favor): mail sets for leveling, gauntlets and shoulders at 175-210, bracers/boots/belts at 225-250 and, at 300, the <b>Enriched Thorium</b> set. Sold by Stondry Darkhammer (Alliance, Redridge) and Gor'mak (Horde, near the Crossroads)."},
     {"es": "Blizzard añadió planos de herrería que caen al azar en mazmorras (parche de la beta del 1 de octubre).", "en": "Blizzard added blacksmithing plans as random dungeon drops (1 October beta build)."},
     {"es": "Las piedras de afilar y los contrapesos se suman a venenos y a Windfury.", "en": "Sharpening stones and weightstones stack with poisons and Windfury."},
-    {"es": "Acampada: <b>Sharpening Wheel</b> (20; de 6 a 34 de fuerza según tu nivel, no se suma a Strength of Earth Totem), <b>Anvil</b> (140; yunque en el campamento) y <b>Master Forge</b> (300; recetas avanzadas). Los dos últimos salen de planos.", "en": "Camping: <b>Sharpening Wheel</b> (20; 6 to 34 Strength depending on your level, does not stack with Strength of Earth Totem), <b>Anvil</b> (140; an anvil at camp) and <b>Master Forge</b> (300; advanced recipes). The last two come from blueprints."},
+    {"es": "Acampada: <b>Sharpening Wheel</b> (20; de 6 a 34 de fuerza según tu nivel, no se suma a Strength of Earth Totem), <b>Anvil</b> (140; yunque en el campamento) y <b>Master Forge</b> (300; recetas avanzadas). Los dos últimos salen de planos: el del Anvil cae en Las Minas de la Muerte (Gilnid) y el de la Master Forge, de Golem Lord Argelmach en Profundidades de Roca Negra.", "en": "Camping: <b>Sharpening Wheel</b> (20; 6 to 34 Strength depending on your level, does not stack with Strength of Earth Totem), <b>Anvil</b> (140; an anvil at camp) and <b>Master Forge</b> (300; advanced recipes). The last two come from blueprints: the Anvil one drops in the Deadmines (Gilnid) and the Master Forge one from Golem Lord Argelmach in Blackrock Depths."},
     {"es": "Puntos de Legacy a 150, 225 y 300. Con 300 y el certificado (1.000 de Favor), título «the Blacksmith» para toda la cuenta.", "en": "Legacy points at 150, 225 and 300. At 300, the certification (1,000 Favor) gives the account-wide title \"the Blacksmith\"."}
   ],
   "tramos": [
@@ -66,18 +66,18 @@
     {"desde": 215, "hasta": 225, "receta": "Heavy Mithril Breastplate", "cuantas": "~10",
      "materiales": {"es": "Total: 160 Mithril Bar", "en": "Total: 160 Mithril Bar"},
      "nota": {"es": "Si consigues los planos de <b>Mithril Spurs</b> (caen en el mundo, mira la subasta), salen más baratas: 40 Mithril Bar y 30 Solid Grinding Stone para 10.", "en": "If you find <b>Mithril Spurs</b> plans (world drop, check the auction house), they are cheaper: 40 Mithril Bar and 30 Solid Grinding Stone for 10."}},
-    {"desde": 225, "hasta": 235, "receta": "Mithril Coif", "cuantas": "—",
+    {"desde": 225, "hasta": 235, "receta": "Mithril Coif", "cuantas": "~12",
      "materiales": {"es": "Por pieza: 10 Mithril Bar, 6 Mageweave Cloth", "en": "Per craft: 10 Mithril Bar, 6 Mageweave Cloth"},
-     "nota": {"es": "La enseña el instructor Artisan. Alternativa: <b>Dense Sharpening Stone</b>.", "en": "Taught by the Artisan trainer. Alternative: <b>Dense Sharpening Stone</b>."}},
-    {"desde": 235, "hasta": 250, "receta": "Heavy Mithril Boots", "cuantas": "—",
+     "nota": {"es": "La enseña el instructor Artisan. Amarilla de 225 a 235, verde hasta 245. Para un punto suelto vale <b>Dense Sharpening Stone</b> (1 Dense Stone), pero se pone gris a 235.", "en": "Taught by the Artisan trainer. Yellow from 225 to 235, green until 245. <b>Dense Sharpening Stone</b> (1 Dense Stone) works for a stray point, but it turns grey at 235."}},
+    {"desde": 235, "hasta": 250, "receta": "Heavy Mithril Boots", "cuantas": "~25",
      "materiales": {"es": "Por pieza: 14 Mithril Bar, 4 Thick Leather", "en": "Per craft: 14 Mithril Bar, 4 Thick Leather"},
-     "nota": {"es": "Del instructor.", "en": "From the trainer."}},
-    {"desde": 250, "hasta": 265, "receta": "Blight", "cuantas": "—",
+     "nota": {"es": "Del instructor. Amarillas hasta 240 y verdes de 240 a 250, donde se ponen grises: en la parte verde no todas dan punto, así que lleva material de sobra.", "en": "From the trainer. Yellow until 240, then green from 240 to 250, where they turn grey: not every green craft gives a point, so bring spare materials."}},
+    {"desde": 250, "hasta": 265, "receta": "Blight", "cuantas": "~18",
      "materiales": {"es": "Por pieza: 28 Mithril Bar, 10 Truesilver Bar, 10 Ichor of Undeath, 6 Solid Grinding Stone, 6 Thick Leather", "en": "Per craft: 28 Mithril Bar, 10 Truesilver Bar, 10 Ichor of Undeath, 6 Solid Grinding Stone, 6 Thick Leather"},
-     "nota": {"es": "Del instructor. Es caro: compara antes con otras recetas naranjas de tu reino.", "en": "From the trainer. It is pricey: compare it with other orange recipes on your realm first."}},
-    {"desde": 265, "hasta": 300, "receta": "Huge Thorium Battleaxe", "cuantas": "—",
+     "nota": {"es": "Del instructor. Amarilla de 250 a 262 y verde hasta 275. Es cara: compara antes con otras recetas amarillas de tu reino.", "en": "From the trainer. Yellow from 250 to 262, green until 275. It is pricey: compare it with other yellow recipes on your realm first."}},
+    {"desde": 265, "hasta": 300, "receta": "Huge Thorium Battleaxe", "cuantas": "~45",
      "materiales": {"es": "Por pieza: 40 Thorium Bar, 6 Dense Grinding Stone, 6 Rugged Leather", "en": "Per craft: 40 Thorium Bar, 6 Dense Grinding Stone, 6 Rugged Leather"},
-     "nota": {"es": "Planos de Magnus Frostwake (Western Plaguelands). Para 265-280 vale también <b>Thorium Greatmace</b>, que se compra con 90 de Favor del Mercader.", "en": "Plans from Magnus Frostwake (Western Plaguelands). For 265-280 you can also use <b>Thorium Greatmace</b>, bought for 90 Merchant's Favor."}}
+     "nota": {"es": "Planos de Magnus Frostwake (Western Plaguelands); piden 255. Naranja hasta 280, amarilla hasta 292 y verde hasta 305: los últimos puntos cuestan más hachas. Para 270-280 vale también <b>Thorium Greatmace</b> (90 de Favor del Mercader), pero pide Heavy Thorium Bar, Azerothium Bar y Essence of Earth.", "en": "Plans from Magnus Frostwake (Western Plaguelands); they need 255. Orange until 280, yellow until 292 and green until 305: the last points take more axes. For 270-280 you can also use <b>Thorium Greatmace</b> (90 Merchant's Favor), but it needs Heavy Thorium Bar, Azerothium Bar and Essence of Earth."}}
   ],
   "entrenadores": [
     {"es": "Apprentice (1-75): sin nivel mínimo. Ug'thok (Orgrimmar), Basil Frye (Undercity), Thrag Stonehoof (Thunder Bluff), Dane Lindgren (Stormwind), Groum Stonebeard (Ironforge). En las zonas de inicio: Dwukk (Razor Hill), Angus Hammerhand (Tirisfal), Smith Argus (Goldshire), Tognus Flintfire (Kharanos), Delfrum Flintbeard (Auberdine) y, en Zephras Isle, Daeann Steelwind o Aedi Thriceforged. Darnassus no tiene.", "en": "Apprentice (1-75): no level requirement. Ug'thok (Orgrimmar), Basil Frye (Undercity), Thrag Stonehoof (Thunder Bluff), Dane Lindgren (Stormwind), Groum Stonebeard (Ironforge). Starting zones: Dwukk (Razor Hill), Angus Hammerhand (Tirisfal), Smith Argus (Goldshire), Tognus Flintfire (Kharanos), Delfrum Flintbeard (Auberdine) and, on Zephras Isle, Daeann Steelwind or Aedi Thriceforged. Darnassus has none."},
@@ -97,13 +97,12 @@
     {"es": "Necesitas un yunque para casi todo menos piedras y componentes: fabrica en ciudad o en el campamento con el Anvil.", "en": "You need an anvil for almost everything except stones and reagents: craft in town or at camp with the Anvil."},
     {"es": "Aprende Artisan a 200 con Brikk Keencraft (Booty Bay) para no atascarte en 225.", "en": "Train Artisan at 200 with Brikk Keencraft (Booty Bay) so you don't stall at 225."},
     {"es": "Rellena los Waylaid Supplies que pidan lingotes: el Favor compra planos que no se consiguen de otra forma.", "en": "Fill Waylaid Supplies that ask for bars: Favor buys plans you can't get any other way."},
-    {"es": "No sigas una guía de Classic más allá de 225: las recetas se ponen grises antes y gastarás materiales de más.", "en": "Don't follow a Classic guide past 225: recipes go grey sooner and you'll waste materials."}
+    {"es": "No sigas una guía de Classic más allá de 225: las recetas se ponen grises antes y gastarás materiales de más.", "en": "Don't follow a Classic guide past 225: recipes go grey sooner and you'll waste materials."},
+    {"es": "Los rangos de la ruta, de 1 a 300, están comprobados con los datos del juego de Forever. Las cantidades de 225 a 300 son aproximadas: en amarillo casi siempre subes y en verde no siempre.", "en": "The route's ranges, 1 to 300, are checked against Forever's game data. Craft counts from 225 to 300 are estimates: yellow nearly always gives a point, green doesn't always."},
+    {"es": "Los planos Blessed Plate (Pauldrons, Boots, Gauntlet, Bracers…) existen, pero caen poco (1-2 %) de enemigos de nivel alto: úsalos si te salen, no cuentes con ellos para subir.", "en": "Blessed Plate plans (Pauldrons, Boots, Gauntlet, Bracers…) exist, but they drop rarely (1-2%) from high-level mobs: use them if you get one, don't count on them for leveling."}
   ],
   "pendiente": [
-    {"es": "De 225 a 300 no se ha podido probar (la beta tenía tope de nivel 30). Las guías no coinciden: unas usan Heavy Mithril Boots y Blight, otras planos que caen al azar (Blessed Plate Bracers, Thorium Bracers). Lo ajustaremos en la semana del lanzamiento.", "en": "225-300 could not be tested (the beta was capped at level 30). Guides disagree: some use Heavy Mithril Boots and Blight, others random-drop plans (Blessed Plate Bracers, Thorium Bracers). We'll fix it in launch week."},
-    {"es": "Cuántas piezas hacen falta en cada tramo de 225 a 300.", "en": "How many crafts each step from 225 to 300 needs."},
-    {"es": "Requisitos de Armorsmith y Weaponsmith (Master Axesmith, Swordsmith, Hammersmith): están en el cliente, pero no se sabe si siguen siendo los de Classic.", "en": "Armorsmith and Weaponsmith requirements (Master Axesmith, Swordsmith, Hammersmith): they're in the client, but it's unknown whether they match Classic."},
-    {"es": "Dónde caen los planos del Anvil y de la Master Forge.", "en": "Where the Anvil and Master Forge blueprints drop."}
+    {"es": "Requisitos de Armorsmith y Weaponsmith (Master Axesmith, Swordsmith, Hammersmith): están en el juego, pero no hay confirmación de que sean los mismos que en Classic.", "en": "Armorsmith and Weaponsmith requirements (Master Axesmith, Swordsmith, Hammersmith): they're in the game, but there's no confirmation that they match Classic."}
   ],
   "fuentes": [
     {"nombre": "Blizzard: repaso a fondo de Forever (profesiones y acampada)", "url": "https://news.blizzard.com/es-es/article/24303313/world-of-warcraft-forever-resumen-de-la-mesa-redonda-repaso-a-fondo"},

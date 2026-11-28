@@ -28,7 +28,7 @@ def fuentes(*items):
 
 PUERTA = ('<div class="r-puerta"><p class="eyebrow">¿SIN NADA QUE HACER HASTA EL PRÓXIMO PARCHE?</p>'
           '<h2>WoW Forever va incluido en tu suscripción</h2>'
-          '<p>Con la misma suscripción de Retail juegas a WoW Forever, el nuevo World of Warcraft de nivel 60 que sale el 5 de noviembre: '
+          '<p>Con la misma suscripción de Retail juegas a WoW Forever, el nuevo World of Warcraft de nivel 60, disponible desde el 5 de noviembre: '
           'zonas nuevas, nueve mazmorras nuevas y una raza nueva. Perfecto para las semanas flojas entre parches.</p>'
           '<div class="actions" style="justify-content:center"><a class="btn gold" href="{base}lanzamiento/">Qué es WoW Forever</a>'
           '<a class="btn ghost" href="{base}#empieza">Empieza en Forever</a></div></div>')

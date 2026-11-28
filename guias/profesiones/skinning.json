@@ -5,7 +5,7 @@
     "en": "Skinning"
   },
   "tipo": "recoleccion",
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "Despellejas a las bestias que matas y sacas cuero y pieles. Casi no te desvía de tu camino, porque ya las estás matando para las misiones. Es de las mejores para ganar dinero subiendo, y la base de la Peletería.",
     "en": "You skin the beasts you kill for leather and hides. It barely slows you down, since you're already killing them for quests. One of the best ways to earn gold while leveling, and the base for Leatherworking."
@@ -32,8 +32,8 @@
       "en": "New materials: Fel Hide, Fel Leather, Pristine Scale, Pristine Leather and Pristine Hide, plus Scarce materials that drop as a bonus."
     },
     {
-      "es": "Campamento: <b>Camp Chair</b> (20, +2 % de golpe crítico), <b>Field Guide</b> (140, además rastrea bestias) y <b>Trapper's Workbench</b> (300, además te da una trampa).",
-      "en": "Camp: <b>Camp Chair</b> (20, +2% critical strike), <b>Field Guide</b> (140, also tracks beasts) and <b>Trapper's Workbench</b> (300, also gives you a trap)."
+      "es": "Campamento: <b>Camp Chair</b> (20, +2 % de golpe crítico), <b>Field Guide</b> (140, además rastrea bestias) y <b>Trapper's Workbench</b> (300, además te da una trampa). Se fabrican con 3 Light Leather y 2 Simple Wood (silla); 3 Medium Leather, 2 Slimy Murloc Scale y 1 Fine Thread (guía); y 2 Simple Wood, 4 Heavy Leather y 1 Iron Bar (banco). El plano de la guía lo suelta Lady Anacondra en las Cuevas de los Lamentos y el del banco, The Beast en la Cumbre de Roca Negra.",
+      "en": "Camp: <b>Camp Chair</b> (20, +2% critical strike), <b>Field Guide</b> (140, also tracks beasts) and <b>Trapper's Workbench</b> (300, also gives you a trap). They're made with 3 Light Leather and 2 Simple Wood (chair); 3 Medium Leather, 2 Slimy Murloc Scale and 1 Fine Thread (guide); and 2 Simple Wood, 4 Heavy Leather and 1 Iron Bar (workbench). Lady Anacondra in Wailing Caverns drops the guide blueprint, and The Beast in Blackrock Spire the workbench one."
     },
     {
       "es": "Legacy: <b>Working Overtime</b> (más probabilidad de subir) y <b>Bountiful Harvest</b> (hasta un 100 % más de materiales escasos de Mining, Herbalism y Skinning).",
@@ -208,8 +208,8 @@
       "en": "Beast levels in Riverglades and on Zephras Isle."
     },
     {
-      "es": "Los tramos de 150 en adelante son la ruta clásica: la beta se paró en el nivel 30.",
-      "en": "Everything from 150 up is the classic route: the beta stopped at level 30."
+      "es": "Los tramos de 150 en adelante siguen la regla clásica (la habilidad depende del nivel de la bestia). Los datos del juego que tenemos no traen esa tabla, así que no la hemos podido comprobar con ellos; desde el lanzamiento no hemos visto cambios.",
+      "en": "Everything from 150 up follows the classic rule (the skill depends on the beast's level). The game data we have doesn't include that table, so we couldn't check it there; we haven't seen any changes since launch."
     }
   ],
   "fuentes": [

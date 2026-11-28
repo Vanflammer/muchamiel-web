@@ -1,6 +1,6 @@
 {
   "slug": "warlock",
-  "actualizado": "2026-11-03",
+  "actualizado": "2026-11-28",
   "resumen": {
     "es": "El brujo es el lanzador de hechizos que pelea con un demonio al lado y gasta su propia vida como recurso. En Forever llega muy cambiado: Curse of Agony y Curse of Doom pasan a ser «Banes» (puedes tener a la vez una Bane y una maldición en el mismo objetivo), los demonios escalan con tu equipo y cada rama tiene un talento final nuevo (Wrack, Demonic Pact e Incinerate). Es ideal si te gusta subir solo, aguantar mucho sin descansar y aportar invocaciones y piedras al grupo.",
     "en": "The Warlock is a caster who fights with a demon at their side and spends their own health as a resource. Forever reworks it a lot: Curse of Agony and Curse of Doom are now «Banes» (you can keep one Bane and one Curse on the same target), demons scale with your gear, and every tree has a new capstone (Wrack, Demonic Pact and Incinerate). Pick it if you like leveling solo, rarely stopping to rest, and bringing summons and stones to your group."
@@ -65,8 +65,8 @@
         "en": "Solo leveling and raids"
       },
       "texto": {
-        "es": "Pones Corruption, Bane of Agony y Siphon Life y dejas que hagan el trabajo mientras drenas. En Forever los efectos de daño pueden ser críticos (Malevolence y Pandemic lo aprovechan) y el talento final, Wrack, es un canalizado que aumenta el daño de tus otros efectos de sombra. Es la rama más recomendada para subir.",
-        "en": "You stack Corruption, Bane of Agony and Siphon Life and let them work while you drain. In Forever damage over time can crit (Malevolence and Pandemic build on that), and the capstone, Wrack, is a channel that boosts your other Shadow damage over time. It is the most recommended leveling tree."
+        "es": "Pones Corruption, Bane of Agony y Siphon Life y dejas que hagan el trabajo mientras drenas. En Forever los efectos de daño pueden ser críticos (Malevolence y Pandemic lo aprovechan) y el talento final, Wrack, es un canalizado de 6 s que, desde el 10-11, hace que Corruption, Siphon Life y Bane of Agony golpeen el doble de rápido mientras dura. Es la rama más recomendada para subir.",
+        "en": "You stack Corruption, Bane of Agony and Siphon Life and let them work while you drain. In Forever damage over time can crit (Malevolence and Pandemic build on that), and the capstone, Wrack, is a 6-second channel that, since November 10, makes Corruption, Siphon Life and Bane of Agony tick twice as fast while it lasts. It is the most recommended leveling tree."
       }
     },
     {
@@ -232,8 +232,8 @@
         "niveles": "31-33",
         "puntos": "3/3 Soul Siphon",
         "nota": {
-          "es": "Tus drenajes y Wrack pegan hasta un 36 % más según cuántos efectos tuyos de Affliction tenga el objetivo.",
-          "en": "Your drains and Wrack hit up to 36% harder depending on how many of your Affliction effects the target has."
+          "es": "Tus drenajes y Wrack pegan un 12 % más por cada uno de tus Corruption, Siphon Life y Bane of Agony en el objetivo, hasta un 36 % (desde el 10-11 solo cuentan esos tres).",
+          "en": "Your drains and Wrack hit 12% harder for each of your Corruption, Siphon Life and Bane of Agony on the target, up to 36% (since November 10 only those three count)."
         }
       },
       {
@@ -256,8 +256,8 @@
         "niveles": "40",
         "puntos": "1/1 Wrack",
         "nota": {
-          "es": "Talento final nuevo. Canalizado de 6 segundos que hace daño y sube un 10 % el daño de tus otros efectos de sombra. Desde el 2-11 pega mucho más: a nivel 60 su daño base pasa de 36 a 86 por segundo y aprovecha el doble tu poder con hechizos.",
-          "en": "New capstone. A 6-second channel that deals damage and raises your other Shadow damage over time by 10%. Since November 2 it hits much harder: at level 60 its base damage goes from 36 to 86 per second, and it gets twice as much from your spell power."
+          "es": "Talento final nuevo. Desde el 10-11 es un canalizado de 6 segundos que hace algo de daño (un 30 % menos que antes) y, mientras dura, hace que tus Corruption, Siphon Life y Bane of Agony golpeen el doble de rápido, sin acortar su duración. Blizzard lo cambió para que no compensara usar solo Wrack.",
+          "en": "New capstone. Since November 10 it's a 6-second channel that deals some damage (30% less than before) and, while it lasts, makes your Corruption, Siphon Life and Bane of Agony tick twice as fast without shortening them. Blizzard changed it so spamming only Wrack would no longer pay off."
         }
       },
       {
@@ -270,7 +270,7 @@
       },
       {
         "niveles": "50-60",
-        "puntos": "1/5 Suppression (5/5), 2/2 Grim Reach, 5/5 Demonic Embrace, 2/2 Demonic Aegis, 1/3 Fel Vitality",
+        "puntos": "5/5 Suppression, 2/2 Grim Reach, 5/5 Demonic Embrace, 2/2 Demonic Aegis, 1/3 Fel Vitality",
         "nota": {
           "es": "Más acierto, más alcance para Fear y tus efectos, y aguante desde Demonology (un 15 % más de Stamina y mejores armaduras demoníacas). Total: 43/8/0.",
           "en": "More hit, more range for Fear and your effects, and survivability from Demonology (15% more Stamina and stronger demon armors). Total: 43/8/0."
@@ -355,8 +355,8 @@
         "nombre": "Summon Voidwalker",
         "nuevo": false,
         "texto": {
-          "es": "Por misión de clase. El tanque: tu mejor compañero para subir. Desde el 2-11 saca solo 2 de vida por cada punto de tu Stamina (antes 7,5): a niveles altos aguanta menos que en la beta.",
-          "en": "From a class quest. The tank, and your best leveling partner. Since November 2 it only gets 2 health per point of your Stamina (it was 7.5), so at higher levels it holds up less than in the beta."
+          "es": "Por misión de clase. El tanque: tu mejor compañero para subir. Desde el 2-11 saca solo 2 de vida por cada punto de tu Stamina (antes 7,5), pero Blizzard lo compensó en parte: unos 40 de vida más el 6-11 y un 15 % más de vida para todos los demonios el 10-11.",
+          "en": "From a class quest. The tank, and your best leveling partner. Since November 2 it only gets 2 health per point of your Stamina (it was 7.5), but Blizzard partly made up for it: about 40 more health on November 6 and 15% more health for every demon on November 10."
         }
       },
       {
@@ -445,8 +445,8 @@
         "nombre": "Ritual of Summoning",
         "nuevo": false,
         "texto": {
-          "es": "Trae a un compañero de grupo con la ayuda de otros dos. Dato de prelanzamiento (cambio de mediados de octubre, por confirmar el 4-11): cuesta 5 fragmentos y todo tu maná base, y tiene 1 hora de recarga. En la beta gastaba 1 fragmento y poco maná.",
-          "en": "Brings a party member to you with help from two others. Pre-launch data (mid-October change, to be confirmed on 4 Nov): it costs 5 shards and all of your base mana, with a 1-hour cooldown. In the beta it took 1 shard and little mana."
+          "es": "Trae a un compañero de grupo con la ayuda de otros dos, todos fuera de combate. Los datos del juego le dan 1 fragmento y 300 de maná; a mediados de octubre se habló de 5 fragmentos y 1 hora de recarga, pero Blizzard no lo ha aclarado (sin confirmar).",
+          "en": "Brings a party member to you with help from two others, all out of combat. The game data gives it 1 shard and 300 mana; in mid-October there was talk of 5 shards and a 1-hour cooldown, but Blizzard hasn't settled it (unconfirmed)."
         }
       },
       {
@@ -499,8 +499,8 @@
         "nombre": "Wrack",
         "nuevo": true,
         "texto": {
-          "es": "Talento final de Affliction. Canalizado que hace daño y aumenta un 10 % el daño de tus otros efectos de sombra. Desde el 2-11 su daño propio es mucho mayor (a nivel 60, de 36 a 86 por segundo de base).",
-          "en": "Affliction capstone. A channel that deals damage and raises your other Shadow damage over time by 10%. Since November 2 its own damage is much higher (at level 60, from 36 to 86 base per second)."
+          "es": "Talento final de Affliction. Desde el 10-11, canalizado de 6 s: hace algo de daño y acelera al doble tus Corruption, Siphon Life y Bane of Agony mientras dura.",
+          "en": "Affliction capstone. Since November 10, a 6-second channel: it deals some damage and makes your Corruption, Siphon Life and Bane of Agony tick twice as fast while it lasts."
         }
       },
       {
@@ -571,8 +571,8 @@
         "en": "If Nightfall makes Shadow Bolt instant, cast it right away."
       },
       {
-        "es": "Desde el 40: Wrack cuando el objetivo vaya a durar, para subir el daño de todos tus efectos.",
-        "en": "From 40: Wrack when the target will last, to boost all your damage over time."
+        "es": "Desde el 40: con Corruption, Siphon Life y Bane of Agony puestos, Wrack para que hagan su daño el doble de rápido. Sin esos tres efectos, Wrack rinde poco.",
+        "en": "From 40: with Corruption, Siphon Life and Bane of Agony up, Wrack so they deal their damage twice as fast. Without those three, Wrack does little."
       },
       {
         "es": "Life Tap cuando tengas más vida que maná. Remata con Drain Soul cuando necesites fragmentos.",
@@ -594,8 +594,8 @@
           "en": "<b>Imp</b> (level 1, learned at the start): ranged fire damage, Blood Pact (more Stamina for the group), Fire Shield and Phase Shift. Weak for leveling after 10, but useful in groups for Blood Pact. Costs no shard."
         },
         {
-          "es": "<b>Voidwalker</b> (nivel 10, misión de clase): el tanque. Torment y Suffering atraen a los enemigos, Consume Shadows lo cura fuera de combate y Sacrifice te da un escudo de emergencia. Desde el 2-11 tu Stamina le da mucha menos vida, así que según subes aguanta menos golpes que en la beta. Misiones de inicio: Gakin's Summons (humano, Villadorada), The Slaughtered Lamb (gnomo, Forjaz), Gan'rul's Summons (orco y trol, Cerrotajo), Halgar's Summons (no-muerto, Rémol).",
-          "en": "<b>Voidwalker</b> (level 10, class quest): the tank. Torment and Suffering pull enemies onto it, Consume Shadows heals it out of combat and Sacrifice gives you an emergency shield. Since November 2 your Stamina gives it far less health, so as you level it takes fewer hits than in the beta. Starting quests: Gakin's Summons (Human, Goldshire), The Slaughtered Lamb (Gnome, Ironforge), Gan'rul's Summons (Orc and Troll, Razor Hill), Halgar's Summons (Undead, Brill)."
+          "es": "<b>Voidwalker</b> (nivel 10, misión de clase): el tanque. Torment y Suffering atraen a los enemigos, Consume Shadows lo cura fuera de combate y Sacrifice te da un escudo de emergencia. Desde el 2-11 tu Stamina le da mucha menos vida; Blizzard lo compensó en parte el 6 y el 10-11, pero según subes aguanta menos golpes que en Classic. Misiones de inicio: Gakin's Summons (humano, Villadorada), The Slaughtered Lamb (gnomo, Forjaz), Gan'rul's Summons (orco y trol, Cerrotajo), Halgar's Summons (no-muerto, Rémol).",
+          "en": "<b>Voidwalker</b> (level 10, class quest): the tank. Torment and Suffering pull enemies onto it, Consume Shadows heals it out of combat and Sacrifice gives you an emergency shield. Since November 2 your Stamina gives it far less health; Blizzard partly made up for it on November 6 and 10, but as you level it takes fewer hits than in Classic. Starting quests: Gakin's Summons (Human, Goldshire), The Slaughtered Lamb (Gnome, Ironforge), Gan'rul's Summons (Orc and Troll, Razor Hill), Halgar's Summons (Undead, Brill)."
         },
         {
           "es": "<b>Succubus / Incubus</b> (nivel 20, misión de clase cada uno): el demonio con más daño. Lash of Pain, Soothing Kiss, Lesser Invisibility y Seduction (controla un humanoide hasta 15 s; el daño la rompe). El íncubo es nuevo en Forever y comparte hechizos con la súcubo. La cadena de la súcubo de la Horda es larga: ten los vuelos de Los Baldíos y Sierra Espolón.",
@@ -630,8 +630,8 @@
           "en": "<b>Stones</b>: Healthstone (level 10) heals instantly; Soulstone (level 18) lets whoever holds it resurrect; Firestone (28) and Spellstone (36) are now temporary weapon enchants: Firestone gives 1-2% spell crit and more Fire damage; Spellstone, 1-2% spell haste and more Shadow damage (Shadow only since November 2). Conjured items vanish if you stay logged out for more than 15 minutes."
         },
         {
-          "es": "<b>Invocación</b>: Ritual of Summoning (nivel 20) trae a un miembro del grupo. Necesitas a otros dos que hagan clic en el portal sin moverse y fuera de combate. En la beta costaba 1 fragmento; con el cambio de prelanzamiento pasa a 5 fragmentos, todo tu maná base y 1 hora de recarga (por confirmar en el lanzamiento). Como el buscador de Forever no teletransporta, guarda fragmentos de sobra y no la gastes en lo que se pueda hacer andando.",
-          "en": "<b>Summoning</b>: Ritual of Summoning (level 20) brings a party member to you. You need two others to click the portal, stay still and be out of combat. In the beta it cost 1 shard; the pre-launch change makes it 5 shards, all of your base mana and a 1-hour cooldown (to be confirmed at launch). Since the Forever group finder does not teleport you, keep spare shards and don't waste it on trips people can walk."
+          "es": "<b>Invocación</b>: Ritual of Summoning (nivel 20) trae a un miembro del grupo. Necesitas a otros dos que hagan clic en el portal sin moverse y fuera de combate. Los datos del juego le dan 1 fragmento; a mediados de octubre se habló de 5 fragmentos y 1 hora de recarga, sin confirmar por Blizzard. Como el buscador de Forever no teletransporta, guarda fragmentos de sobra y no la gastes en lo que se pueda hacer andando.",
+          "en": "<b>Summoning</b>: Ritual of Summoning (level 20) brings a party member to you. You need two others to click the portal, stay still and be out of combat. The game data gives it 1 shard; in mid-October there was talk of 5 shards and a 1-hour cooldown, unconfirmed by Blizzard. Since the Forever group finder does not teleport you, keep spare shards and don't waste it on trips people can walk."
         }
       ]
     },
@@ -745,16 +745,16 @@
       {
         "nivel": "60",
         "texto": {
-          "es": "Bane of Doom y Ritual of Doom, últimos rangos de Shadow Bolt, Immolate y Corruption.",
-          "en": "Bane of Doom and Ritual of Doom, plus the last ranks of Shadow Bolt, Immolate and Corruption."
+          "es": "Bane of Doom y Ritual of Doom, últimos rangos de Shadow Bolt, Immolate y Corruption. Misión de la montura épica: «Dreadsteed of Xoroth». Desde el 25-11 también te enseña la equitación de montura épica; si ya la habías hecho, pídela gratis a Zevrost (Cleft of Shadow, Orgrimmar) o a Ursula Deline (Slaughtered Lamb, Ventormenta).",
+          "en": "Bane of Doom and Ritual of Doom, plus the last ranks of Shadow Bolt, Immolate and Corruption. Epic mount quest: Dreadsteed of Xoroth. Since November 25 it also teaches you epic riding; if you had already done it, ask Zevrost (Cleft of Shadow, Orgrimmar) or Ursula Deline (Slaughtered Lamb, Stormwind) to teach it for free."
         }
       }
     ]
   },
   "nivel60": {
     "intro": {
-      "es": "La beta solo llegó al nivel 30, así que todo lo del 60 es teoría basada en los talentos del cliente; nadie lo ha probado en bandas. La build de 60 más planificada en la calculadora de la comunidad es Affliction con algo de Demonology para aguantar. Las bandas abren el 9 de diciembre; hasta entonces, mazmorras de 60. Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida para compensar; Blizzard no prevé grandes ajustes hasta las bandas de diciembre. Al brujo le subieron Wrack y Shadow and Flame, y sus demonios ganan menos vida de tu Stamina. Actualizaremos esta parte en cuanto haya datos reales.",
-      "en": "The beta only went up to level 30, so everything at 60 is theory built on the client's talents; nobody has tested it in raids. The most-planned level 60 build on the community calculator is Affliction with some Demonology for survivability. Raids open on 9 December; until then it is level 60 dungeons. Since November 2 every class deals more damage and high-level enemies have more health to make up for it; Blizzard doesn't plan big tuning changes until the December raids. The Warlock got stronger Wrack and Shadow and Flame, and its demons get less health from your Stamina. We will update this part as soon as there is real data."
+      "es": "Ya hay brujos a 60 en mazmorras y las guías publican builds de 60, pero hasta que abran las bandas el 9 de diciembre no hay registros de daño de banda. Las rutas de esta guía terminan en repartos de 60 comprobados con los datos actuales: Affliction con algo de Demonology para aguantar, Demonology 5/36/10 y Destruction 5/11/35. Tras el lanzamiento Affliction cambió a fondo (10-11): Wrack ya no se usa solo, sino para acelerar tus tres efectos, y Soul Siphon solo cuenta Corruption, Siphon Life y Bane of Agony. Además, Intensity ya funciona con Incinerate (23-11), los demonios hacen críticos cuerpo a cuerpo (25-11; súcubo e íncubo tenían un 5 % de más) y el encantamiento Revelation ya solo da crítico al primer pulso de Hellfire (24-11). Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida para compensar; Blizzard no prevé grandes ajustes hasta las bandas de diciembre. Al brujo le subieron Wrack y Shadow and Flame, y sus demonios ganan menos vida de tu Stamina. Actualizaremos esta parte cuando haya registros de banda.",
+      "en": "There are level 60 warlocks running dungeons and guides publish level 60 builds, but until raids open on 9 December there are no raid damage logs. This guide's routes end in level 60 setups checked against the current data: Affliction with some Demonology for survivability, Demonology 5/36/10 and Destruction 5/11/35. After launch Affliction changed deeply (November 10): Wrack is no longer spammed but used to speed up your three effects, and Soul Siphon only counts Corruption, Siphon Life and Bane of Agony. Also, Intensity now works with Incinerate (November 23), demons land melee crits (November 25; Succubus and Incubus had 5% too much) and the Revelation enchant now only crits the first Hellfire tick (November 24). Since November 2 every class deals more damage and high-level enemies have more health to make up for it; Blizzard doesn't plan big tuning changes until the December raids. The Warlock got stronger Wrack and Shadow and Flame, and its demons get less health from your Stamina. We will update this part once there are raid logs."
     },
     "ramas": [
       {
@@ -769,8 +769,8 @@
             "en": "Spell power (Shadow damage) first."
           },
           {
-            "es": "Acierto con hechizos hasta el tope (el tope de Forever aún no está confirmado).",
-            "en": "Spell hit up to the cap (Forever's cap is not confirmed yet)."
+            "es": "Acierto con hechizos hasta el tope: Blizzard no ha dado la cifra de Forever; las guías calculan un 17 % contra jefes de banda (sin confirmar). Suppression ya da un 5 %.",
+            "en": "Spell hit up to the cap: Blizzard hasn't given Forever's number; guides work it out at 17% against raid bosses (unconfirmed). Suppression already gives 5%."
           },
           {
             "es": "Crítico: en Forever los efectos de daño pueden ser críticos y Malevolence y Pandemic lo multiplican.",
@@ -791,8 +791,8 @@
             "en": "Keep Corruption and Siphon Life up at all times."
           },
           {
-            "es": "Wrack para mantener su aumento del 10 % a tus efectos de sombra; desde el 2-11 su propio daño también cuenta mucho.",
-            "en": "Wrack to keep its 10% boost on your Shadow damage over time; since November 2 its own damage matters a lot too."
+            "es": "Wrack con los tres efectos puestos: durante 6 s hacen su daño el doble de rápido (desde el 10-11). No lo uses como relleno sin ellos.",
+            "en": "Wrack with all three effects up: for 6 sec they deal their damage twice as fast (since November 10). Don't use it as a filler without them."
           },
           {
             "es": "Shadow Bolt instantáneo cuando salga Nightfall; entre medias, relleno (Shadow Bolt o Drain Life).",
@@ -922,8 +922,8 @@
       }
     ],
     "equipo": {
-      "es": "Todavía no hay listas de equipo de Forever para el 60: el botín de mazmorras está renovado y las bandas abren el 9-12. Mientras tanto, busca tela con potencia con hechizos (o daño de sombra para Affliction y fuego para Destruction), luego acierto y crítico, e Intellect y Stamina. Sastrería hace piezas ligadas de sombra y fuego que sirven mucho mientras subes.",
-      "en": "There are no Forever gear lists for 60 yet: dungeon loot has been redone and raids open on 9 December. Meanwhile, look for cloth with spell power (or Shadow damage for Affliction and Fire for Destruction), then hit and crit, then Intellect and Stamina. Tailoring makes soulbound Shadow and Fire pieces that help a lot while leveling."
+      "es": "No hay lista única de mejor equipo: el botín de mazmorras está renovado, el de banda sigue oculto hasta el 9-12 y Blizzard dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). También reconoció que falta equipo con potencia con hechizos entre los niveles 15 y 40 y que añadirá más. Mientras tanto, busca tela con potencia con hechizos (o daño de sombra para Affliction y fuego para Destruction), luego acierto y crítico, e Intellect y Stamina. Sastrería hace piezas ligadas de sombra y fuego que sirven mucho mientras subes.",
+      "en": "There is no single best-gear list: dungeon loot has been redone, raid loot stays hidden until 9 December and Blizzard says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). It also admitted there is too little spell power gear between levels 15 and 40 and said it will add more. Meanwhile, look for cloth with spell power (or Shadow damage for Affliction and Fire for Destruction), then hit and crit, then Intellect and Stamina. Tailoring makes soulbound Shadow and Fire pieces that help a lot while leveling."
     }
   },
   "pvp": [
@@ -1156,37 +1156,46 @@
   ],
   "pendiente": [
     {
-      "es": "Builds y rotaciones de nivel 60 sin probar: la beta terminó en el nivel 30.",
-      "en": "Level 60 builds and rotations are untested: the beta stopped at level 30."
+      "es": "Qué rinde más en banda: Bane of Agony o Bane of Doom, y si el mejor relleno de Affliction es Shadow Bolt o Drain Life (no habrá registros de banda hasta el 9-12).",
+      "en": "What does more in raids: Bane of Agony or Bane of Doom, and whether Affliction's best filler is Shadow Bolt or Drain Life (no raid logs until 9 December)."
     },
     {
-      "es": "Qué rinde más a 60: Bane of Agony o Bane of Doom, y si el mejor relleno de Affliction es Shadow Bolt, Drain Life o Wrack.",
-      "en": "What does more at 60: Bane of Agony or Bane of Doom, and whether Affliction's best filler is Shadow Bolt, Drain Life or Wrack."
+      "es": "El tope de acierto con hechizos de Forever (Blizzard no lo ha dado) y el orden exacto de estadísticas.",
+      "en": "Forever's spell hit cap (Blizzard hasn't given it) and the exact stat order."
     },
     {
-      "es": "El tope de acierto con hechizos de Forever y el orden exacto de estadísticas.",
-      "en": "Forever's spell hit cap and the exact stat order."
+      "es": "Los detalles de las misiones del íncubo y el Felhunter en Forever.",
+      "en": "The details of the Incubus and Felhunter quests in Forever."
     },
     {
-      "es": "La misión de la montura épica (Dreadsteed) en Forever y los detalles de las misiones del íncubo y el Felhunter.",
-      "en": "The epic mount quest (Dreadsteed) in Forever and the details of the Incubus and Felhunter quests."
+      "es": "Equipo de banda (oculto hasta el 9-12-2026; los bonus de los conjuntos de tier fabricados son provisionales) y qué consumibles de Classic siguen igual.",
+      "en": "Raid gear (hidden until 9 Dec 2026; the crafted tier set bonuses are placeholders) and which Classic consumables stay the same."
     },
     {
-      "es": "Equipo de bandas para brujo y qué consumibles de Classic siguen igual (las bandas abren el 9-12-2026).",
-      "en": "Warlock raid gear and which Classic consumables stay the same (raids open on 9 Dec 2026)."
+      "es": "El coste real de Ritual of Summoning: los datos del juego dicen 1 fragmento y 300 de maná, pero en octubre se habló de 5 fragmentos y 1 hora de recarga, y Blizzard no lo ha aclarado.",
+      "en": "The real cost of Ritual of Summoning: the game data says 1 shard and 300 mana, but in October there was talk of 5 shards and a 1-hour cooldown, and Blizzard hasn't settled it."
     },
     {
-      "es": "El coste final de Ritual of Summoning en el lanzamiento (5 fragmentos y 1 hora de recarga según los datos de prelanzamiento).",
-      "en": "The final cost of Ritual of Summoning at launch (5 shards and a 1-hour cooldown per the pre-launch data)."
-    },
-    {
-      "es": "Cuánto aguanta de verdad el Voidwalker a niveles altos tras el cambio del 2-11 (2 de vida por punto de Stamina) y cuántos fragmentos da ahora Drain Soul sin matar: las notas solo dicen que es «bastante menos».",
-      "en": "How well the Voidwalker really holds up at higher levels after the November 2 change (2 health per point of Stamina), and how many shards Drain Soul now gives without a kill: the notes only say it is «significantly» lower."
+      "es": "Cuántos fragmentos da ahora Drain Soul sin matar: las notas solo dicen que es «bastante menos».",
+      "en": "How many shards Drain Soul now gives without a kill: the notes only say it is «significantly» lower."
     }
   ],
   "fuentes": [
+    {"nombre": "Wowhead: Blizzard quiere acabar con la idea de un único mejor equipo (pódcast de Forever, 19-11)", "url": "https://www.wowhead.com/news=383931/blizzard-wants-to-get-rid-of-bis-in-wow-forever"},
     {
-      "nombre": "Talentos y libro de hechizos del cliente de la beta (talentsforever.com, CC BY 4.0)",
+      "nombre": "Blizzard: arreglos del 10 de noviembre (Wrack, Soul Siphon, demonios)",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-10-2026/2403040/6"
+    },
+    {
+      "nombre": "Blizzard: arreglos del 25 de noviembre (Dreadsteed, demonios)",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-25-2026/2403040/16"
+    },
+    {
+      "nombre": "Blizzard: arreglos del 23 de noviembre (Intensity)",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-23-2026/2403040/15"
+    },
+    {
+      "nombre": "Talentos y libro de hechizos del juego con los arreglos (talentsforever.com, CC BY 4.0)",
       "url": "https://talentsforever.com/warlock"
     },
     {
