@@ -771,6 +771,15 @@ def fin_beta_page():
 # Van 22-10: «una sección de cosas nuevas a medias, así no liamos a la gente». Todo lo que no está confirmado del todo, con su etiqueta.
 # Fuentes: pódcast oficial 5 (22-10), anuncios de Blizzard y guías que sacan datos de la beta. Al confirmarse algo, sale de aquí y va a su página.
 A_MEDIAS = [  # (nivel, icono, título, texto, fuente)
+    ('confirmado', 'inv_misc_note_01', 'Ion Hazzikostas, nuevo productor ejecutivo de WoW',
+     'Holly Longdale pasa a un nuevo puesto dentro de Blizzard, al frente de un grupo que se ocupará de las franquicias clásicas y de nuevas alianzas, y Ion Hazzikostas ocupa su lugar como productor ejecutivo de World of Warcraft. Anunciado el 30 de noviembre; no se ha dicho qué cambia para Forever.',
+     'Wowhead'),
+    ('juego', 'inv_misc_gear_01', 'El PTR de Forever aparece en el lanzador de Battle.net',
+     'Desde el 30 de noviembre el lanzador de Battle.net muestra el PTR de WoW Forever y ha desaparecido la opción de la beta. Los servidores de pruebas aún no tienen contenido nuevo, así que es una señal de que la próxima actualización podría poder probarse pronto. Blizzard no ha dado fechas; las bandas llegan el 9 de diciembre.',
+     'Visto en el juego (Wowhead)'),
+    ('juego', 'inv_misc_herb_07', 'Fallo: el talento Reagent Economy se desactiva al morir',
+     'El talento heredado Reagent Economy deja de funcionar al morir, y eso impide lanzar hechizos como Renacer hasta que sales del juego y vuelves a entrar. En bandas puede obligar a reconectar tras cada wipe. Es un fallo conocido de la comunidad; Blizzard no ha publicado nota sobre esta nueva versión del problema.',
+     'Visto en el juego (Wowhead)'),
     ('juego', 'inv_misc_coin_02', 'Tributo de Dire Maul: el cofre da menos objetos azules si reinicias jefes',
      'Quienes han probado la carrera de Tributo de Dire Maul norte (matar solo al rey Gordok y dejar vivos a los cinco jefes anteriores) han visto que el cofre de Tributo ya no siempre suelta lo mismo. Parece que empieza con 3 objetos azules y pierde uno cada vez que se reinicia a un guardia, al capitán o al rey, o si no se aparta al capitán Kromcrush de su puesto (da igual hacerlo antes o después de matar al rey). '
      'En las pruebas, usar el traje de ogro con el capitán dio 3 objetos; sigilo sin apartarlo, 2; y reiniciar al capitán sin trampa, solo 1. La trampa del segundo jefe no cambió el resultado. Son pruebas de la comunidad: Blizzard no lo ha confirmado.',
