@@ -772,6 +772,9 @@ def fin_beta_page():
 # Van 22-10: «una sección de cosas nuevas a medias, así no liamos a la gente». Todo lo que no está confirmado del todo, con su etiqueta.
 # Fuentes: pódcast oficial 5 (22-10), anuncios de Blizzard y guías que sacan datos de la beta. Al confirmarse algo, sale de aquí y va a su página.
 A_MEDIAS = [  # (nivel, icono, título, texto, fuente)
+    ('confirmado', 'inv_misc_note_01', 'Reputación de profesiones más rápida con el Forged Delivery Receipt',
+     'Blizzard explicó en su pódcast que mucha gente confunde la reputación con la Azeroth Commerce Authority o Durotar Supply and Logistics y el Favor del Mercader: la reputación se saca con los Craftsman\'s Writs y el Favor, con los Waylaid Crates. El truco: al llegar a Amistoso con tu facción, puedes entregar un Waylaid Crate completo junto con un Forged Delivery Receipt y también te da reputación. Lo vende el Uncertified Scribe de cada campamento (Dianne Softstep en Montañas Crestagrana para la Alianza, Kurvelk Shadowhoof en Los Baldíos para la Horda), así que ya no hace falta recorrer Azeroth para gastar los Writs. Aún no hay nota oficial con las cifras exactas.',
+     'Wowhead (resumen del pódcast de Blizzard)'),
     ('pista', 'inv_misc_key_04', 'Barrow Deeps: puerta final y llave con reputación',
      'Según el resumen que hace Wowhead del vídeo de Blizzard, en Barrow Deeps hay una gran puerta cerrada cerca de la entrada que lleva a la parte final de la prisión. Para abrirla habría que derrotar a los cinco primeros jefes: cada uno suelta un fragmento con el que se forjaría el Broach of the Wardens, objeto que solo se puede hacer con suficiente reputación con The Watchers. Blizzard no ha publicado esto por escrito, así que conviene tomarlo con cautela.',
      'Wowhead (resumen del vídeo de Blizzard)'),
