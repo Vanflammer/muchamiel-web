@@ -2,7 +2,7 @@
   "slug": "engineering",
   "nombre": {"es": "Ingeniería", "en": "Engineering"},
   "tipo": "fabricacion",
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-12-04",
   "resumen": {
     "es": "Bombas, granadas, dinamita, gafas, artilugios y trastos de todo tipo. No es la que más dinero da, pero en PvP no tiene rival: una granada que aturde o una red ganan duelos que con la build sola se pierden. Mantiene las especializaciones gnómica y goblin.",
     "en": "Bombs, grenades, dynamite, goggles, gadgets and all kinds of gizmos. It's not the best money maker, but in PvP nothing beats it: a stunning grenade or a net wins duels your build alone would lose. It keeps the Gnomish and Goblin specializations."
@@ -105,7 +105,8 @@
     {"es": "Elige especialización con calma a 200: Goblin para bombas y daño, Gnomish para artilugios y utilidad. Las recetas compartidas no cambian la ruta.", "en": "Pick your specialization calmly at 200: Goblin for bombs and damage, Gnomish for gadgets and utility. Shared recipes don't change the route."},
     {"es": "Rellena los Waylaid Supplies de mineral y lingotes: el Favor compra esquemas que no se consiguen de otra forma.", "en": "Fill Waylaid Supplies with ore and bars: Favor buys schematics you can't get otherwise."},
     {"es": "Los rangos de toda la ruta, de 1 a 300, están comprobados con los datos del juego de Forever. Coinciden con cada tramo; solo cambia el detalle de 135-150 (la pólvora se agota a 145).", "en": "The ranges of the whole 1-300 route are checked against Forever's game data. They match every step; the only tweak is 135-150 (the powder runs out at 145)."},
-    {"es": "Arreglo del 23-11: al aprender <b>Goblin Mortar</b> ya se aprende también <b>The Mortar: Reloaded</b>, y los Renewal Gift de ingeniero gnómico y goblin ya no salen como objetos rotos.", "en": "23-11 hotfix: learning <b>Goblin Mortar</b> now also teaches <b>The Mortar: Reloaded</b>, and the Gnomish and Goblin Engineer's Renewal Gifts no longer show up as broken items."}
+    {"es": "Arreglo del 23-11: al aprender <b>Goblin Mortar</b> ya se aprende también <b>The Mortar: Reloaded</b>, y los Renewal Gift de ingeniero gnómico y goblin ya no salen como objetos rotos.", "en": "23-11 hotfix: learning <b>Goblin Mortar</b> now also teaches <b>The Mortar: Reloaded</b>, and the Gnomish and Goblin Engineer's Renewal Gifts no longer show up as broken items."},
+    {"es": "Arreglo del 1-12: los esquemas de <b>SAF-T Tabs</b> y <b>SAF-T Copper Bomb</b> piden Linen Cloth.", "en": "1-12 hotfix: the <b>SAF-T Tabs</b> and <b>SAF-T Copper Bomb</b> schematics require Linen Cloth."}
   ],
   "pendiente": [
     {"es": "Las misiones y recetas exactas de Gnomish y Goblin en Forever: se espera que sean como en Classic.", "en": "The exact Gnomish and Goblin quests and recipes in Forever: expected to match Classic."},

@@ -1,6 +1,6 @@
 {
   "slug": "mage",
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-12-04",
   "resumen": {
     "es": "El mago es el lanzador de hechizos a distancia por excelencia: mucho daño, control (ovejas, congelaciones, ralentizaciones) y utilidad que nadie más tiene, como comida y agua gratis, teletransportes y portales. En Forever estrena Ice Lance, Frostfire Bolt, un Arcano rehecho alrededor de Arcane Blast y Arcane Wrath, y un sistema propio para descifrar pergaminos. Es para quien disfruta jugando a distancia, controlando la pelea y no le importa morir rápido si se equivoca.",
     "en": "The mage is the classic ranged caster: big damage, crowd control (sheep, freezes, slows) and utility no one else brings, like free food and water, teleports and portals. Forever adds Ice Lance, Frostfire Bolt, an Arcane tree rebuilt around Arcane Blast and Arcane Wrath, and a mage-only system for deciphering scrolls. It suits players who like fighting from range and controlling the fight, and who accept dying fast when they slip up."
@@ -41,8 +41,8 @@
       "en": "In Forever the old mass-kiting AoE is toned down (Blizzard slows less and Cone of Cold only fully controls 4 enemies)."
     },
     {
-      "es": "Blizzard (el hechizo) de un rango aprendido más de 12 niveles por debajo del tuyo apenas activa Arcane Concentration, Frostbite y Fingers of Frost. Desde el 2-11 el resto de hechizos ya no tiene esa penalización.",
-      "en": "A Blizzard rank learned more than 12 levels below yours rarely triggers Arcane Concentration, Frostbite and Fingers of Frost. Since 2 November other spells no longer have that penalty."
+      "es": "Blizzard (el hechizo) de un rango aprendido más de 12 niveles por debajo del tuyo apenas activa Arcane Concentration, Frostbite y Fingers of Frost. Desde el 2-11 el resto de hechizos ya no tiene esa penalización. Arreglos del 1-12 (Blizzard): Fingers of Frost solo puede salir una vez por cada oleada de Blizzard; Frostfire Bolt ya no da el doble de cargas de Arcane Blast; Clearcasting ya no se tira con los rangos bajos ni dos veces con el rango máximo, y Pyroblast seguidos funcionan bien.",
+      "en": "A Blizzard rank learned more than 12 levels below yours rarely triggers Arcane Concentration, Frostbite and Fingers of Frost. Since 2 November other spells no longer have that penalty. Fixes from December 1 (Blizzard): Fingers of Frost can only trigger once per Blizzard wave; Frostfire Bolt no longer grants twice the Arcane Blast stacks; Clearcasting no longer rolls on low ranks or twice on the max rank, and back-to-back Pyroblasts work properly."
     }
   ],
   "ramas": [

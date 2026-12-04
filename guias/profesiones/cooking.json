@@ -5,7 +5,7 @@
     "en": "Cooking"
   },
   "tipo": "secundaria",
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-12-04",
   "resumen": {
     "es": "Cocinas carne, pescado y huevos para hacer comida con estadísticas. En Forever pesa más que nunca: casi toda la comida da un 5 % más de experiencia por cada enemigo que matas (cifra vista antes del lanzamiento, sin dato oficial) y la Cocina es la base de la acampada, porque monta la hoguera. No ocupa hueco: súbela con cualquier personaje.",
     "en": "You cook meat, fish and eggs into food with stats. In Forever it matters more than ever: most food gives 5% extra XP per kill (a figure seen before launch, not official), and Cooking is the core of camping, since it builds the campfire. It takes no slot: level it on every character."
@@ -38,6 +38,10 @@
     {
       "es": "Arreglo del 23-11: Boiled Clams, Clam Chowder, Goblin Deviled Clams, Giant Clam Scorcho, Undermine Clam Chowder y Clam Linguine ya dan su bonificación de bien alimentado y pasan a la categoría de comida de aguante. La Murloc Fin Soup sube un escalón de recuperación y de bonificación.",
       "en": "23-11 hotfix: Boiled Clams, Clam Chowder, Goblin Deviled Clams, Giant Clam Scorcho, Undermine Clam Chowder and Clam Linguine now give their Well Fed bonus and move to the Stamina Food category. Murloc Fin Soup goes up a tier in recovery and Well Fed bonus."
+    },
+    {
+      "es": "Arreglo del 1-12: Pincer Bites y Skywall Souffle piden Mild Spices en vez de Simple Flour, y Skywall Souffle solo un Small Egg. Además, toda la comida cura un 25 % más y la bebida da un 25 % más de maná.",
+      "en": "1-12 hotfix: Pincer Bites and Skywall Souffle need Mild Spices instead of Simple Flour, and Skywall Souffle only one Small Egg. Also, all food heals 25% more and drinks restore 25% more mana."
     },
     {
       "es": "Legacy: <b>Master Chef</b> (probabilidad de una ración extra) y <b>Gourmand</b> (la comida dura más).",
