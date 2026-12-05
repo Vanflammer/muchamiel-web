@@ -2,6 +2,24 @@
  "fuente": "https://us.forums.blizzard.com/en/wow/groups/blizzard-tracker/posts",
  "avisos": [
   {
+   "id": 2439601,
+   "titulo": "Subscription Purchase Issue - December 4",
+   "url": "https://us.forums.blizzard.com/en/wow/t/subscription-purchase-issue-december-4/2439601",
+   "autor": "Kaivax",
+   "fecha": "2026-12-05T02:01:39.472Z",
+   "resumen": "A few hours ago, some players encountered an issue while attempting to purchase game time in World of Warcraft: Forever. The issue resulted in a very long delay between the completion of the purchase and the game time…",
+   "foro": "Forever"
+  },
+  {
+   "id": 2438971,
+   "titulo": "Class Tuning Incoming – December 4, 7",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971",
+   "autor": "Kaivax",
+   "fecha": "2026-12-04T19:36:21.017Z",
+   "resumen": "Over the last couple of weeks, we’ve seen an increasing number of WoW: Forever players completing their leveling journey to 60. We’ve gotten a great deal of data about how the classes are faring, in addition to feedback…",
+   "foro": "Forever"
+  },
+  {
    "id": 2438880,
    "titulo": "Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW…",
    "url": "https://us.forums.blizzard.com/en/wow/t/discover-midnight-echoes-of-the-worldcore-talebound-the-wow-forever-podcast-and-more-in-wow%E2%80%A6/2438880",
@@ -18,15 +36,6 @@
    "fecha": "2026-12-03T20:00:25.286Z",
    "resumen": "[World of Warcraft: Forever Raids Go Live December 9] Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on December 9 at 3:00 pm PST globally. Learn where to find each level 60 raid, how…",
    "foro": "Noticias"
-  },
-  {
-   "id": 2437758,
-   "titulo": "The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. ‪@Joardee",
-   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-9-get-ready-for-raiding-ft-%E2%80%AAjoardee/2437758",
-   "autor": "Kaivax",
-   "fecha": "2026-12-03T18:02:05.737Z",
-   "resumen": "[Get Ready for Raiding ft. @Joardee | Episode 9 - The WoW: Forever Podcast]",
-   "foro": "Forever"
   }
  ]
 }
