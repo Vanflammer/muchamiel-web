@@ -2,7 +2,7 @@
  "_readme": "talentsforever.com data export. Fan-made WoW Forever talent calculator; talents, racials, Legacy perks and the class spellbooks come from the WoW Forever client's own data files (the site began as frame-by-frame reads of the BlizzCon 2026 demo), so numbers can lag live tuning. A class can carry the server's hotfixes over the build it was read from, where the client's files do not have them: that class's talents.source line says so and names the days, and a spell rank a hotfix changed names it in its src. talents: per class, trees with talents (row/col are 1-based grid positions, max is the rank cap, desc lists the tooltip text of each rank, rank 1 first, as the client's files give it at level 60, or in the game's own words where a rank was read in game; confirmed lists the ranks whose text is real and not an estimate, which is every rank for trees from the beta client; classic compares the talent with Classic Era: status same, moved, changed or new, Classic's tree, row, col, rank count and rank 1 text, and renamed, note or replaces where they apply). spellbooks: per class, every trainer spell to level 60 with every rank (levels = the level each rank is learned at; checked = that class's city trainer was read in game, the rest are from the files only; the General tab is kept by hand from the demo and in-game reads). spell_desc: tooltip text keyed class|spell|rank, s=beta means the beta client's text at level 60 with no gear, s=demo means read off the BlizzCon demo footage, or read in game where src begins Read in game, s=classic means Wowhead Classic fallback, nt=1, 2, 3 or 4 means the class trainer does not sell that rank (1 portal trainer, 2 tome, quest or drop, 3 comes with the talent: taking the talent puts it in the book, 4 not sold by the class trainer, checked in game, and where it is learned is not known yet), ns=quest means a class quest teaches it (Wowhead Forever and Blizzard's notes), not a trainer read. racials and legacy: racial abilities and the Legacy perk trees. changelog: what changed on the site, newest first. License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). You may copy, adapt and republish this data, including commercially, as long as you credit talentsforever.com with a link. Game names, icons and tooltip text belong to Blizzard Entertainment.",
  "license": "CC-BY-4.0",
  "attribution": "Data from talentsforever.com (https://talentsforever.com)",
- "generated": "2026-11-27",
+ "generated": "2026-12-05",
  "talents": {
   "Warrior": {
    "icon": "class_warrior",
@@ -1867,14 +1867,14 @@
        "passive": false,
        "icon": "spell_holy_greaterblessingoflight",
        "desc": [
-        "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 230. Only one Oath of Light may be sworn by the Paladin at any one time."
+        "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 175, and your Holy Shock by up to 345. Only one Oath of Light may be sworn by the Paladin at any one time."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
-       "hotfix": "2026-11-25",
+       "hotfix": "2026-12-04",
        "cost": "8% of base mana | 40 yd range | Instant",
        "classic": {
         "status": "new"
@@ -1909,13 +1909,14 @@
        "passive": false,
        "icon": "spell_holy_searinglight",
        "desc": [
-        "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 110 to 118 healing to an ally."
+        "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
+       "hotfix": "2026-12-04",
        "cost": "160 Mana | Enemy: 20 yd range | Friendly: 40 yd range | Instant | 10 sec cooldown",
        "classic": {
         "status": "changed",
@@ -2314,9 +2315,9 @@
        "passive": true,
        "icon": "spell_holy_sealoffury",
        "desc": [
-        "While Righteous Fury is active, all damage taken is reduced by 3%.",
-        "While Righteous Fury is active, all damage taken is reduced by 6%.",
-        "While Righteous Fury is active, all damage taken is reduced by 9%."
+        "While Righteous Fury is active, all damage taken is reduced by 4%.",
+        "While Righteous Fury is active, all damage taken is reduced by 8%.",
+        "While Righteous Fury is active, all damage taken is reduced by 12%."
        ],
        "complete": true,
        "confirmed": [
@@ -2325,6 +2326,7 @@
         3
        ],
        "src": "beta",
+       "hotfix": "2026-12-04",
        "classic": {
         "status": "changed",
         "tree": "Protection",
@@ -2397,13 +2399,14 @@
        "passive": false,
        "icon": "spell_holy_blessingofprotection",
        "desc": [
-        "Increases chance to block by 30% for 10 sec, and deals 75 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges."
+        "Increases chance to block by 30% for 10 sec, and deals 62 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
+       "hotfix": "2026-12-04",
        "cost": "100 Mana | Instant | 10 sec cooldown | Requires Shields",
        "classic": {
         "status": "changed",
@@ -3009,7 +3012,7 @@
      ]
     }
    ],
-   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Paladin numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Paladin trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Paladin trees carry the server's hotfixes of 25 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
+   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Paladin numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Paladin trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Paladin trees carry the server's hotfixes of 25 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Paladin trees carry the server's hotfixes of 4 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
    "classic_total": 44
   },
   "Hunter": {
@@ -3314,14 +3317,14 @@
        "passive": false,
        "icon": "ability_hunter_animalhandler",
        "desc": [
-        "Command a hawk to dive-bomb your targeted enemy, dealing 32 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot."
+        "Command a hawk to dive-bomb your targeted enemy, dealing 24 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
-       "hotfix": "2026-11-10",
+       "hotfix": "2026-12-04",
        "cost": "11% of base mana | 35 yd range | Instant | 6 sec cooldown",
        "classic": {
         "status": "new"
@@ -3733,13 +3736,14 @@
        "passive": true,
        "icon": "ability_mount_whitedirewolf",
        "desc": [
-        "You deal 20% increased damage with all attacks while you do not have an active pet."
+        "You deal 15% increased damage with all attacks while you do not have an active pet."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
+       "hotfix": "2026-12-04",
        "classic": {
         "status": "new"
        }
@@ -3752,14 +3756,14 @@
        "passive": false,
        "icon": "ability_trueshot",
        "desc": [
-        "Increases the Ranged Attack Power of party or raid members within 45 yds by 20."
+        "Increases the Ranged Attack Power of party or raid members within 45 yds by 15."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
-       "hotfix": "2026-11-03",
+       "hotfix": "2026-12-04",
        "cost": "180 Mana | Instant",
        "classic": {
         "status": "changed",
@@ -4378,13 +4382,14 @@
        "passive": false,
        "icon": "ability_hunter_pet_tallstrider",
        "desc": [
-        "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec."
+        "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
+       "hotfix": "2026-12-04",
        "cost": "5.81% of base mana | Melee Range | Instant | 8 sec cooldown",
        "classic": {
         "status": "new"
@@ -4484,7 +4489,7 @@
      ]
     }
    ],
-   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Hunter numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Hunter trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Hunter trees carry the server's hotfixes of 10 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
+   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Hunter numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Hunter trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Hunter trees carry the server's hotfixes of 10 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Hunter trees carry the server's hotfixes of 4 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
    "classic_total": 46
   },
   "Rogue": {
@@ -4952,14 +4957,14 @@
        "passive": false,
        "icon": "ability_rogue_deadlybrew",
        "desc": [
-        "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points."
+        "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
-       "hotfix": "2026-11-03",
+       "hotfix": "2026-12-04",
        "req": "Venom",
        "cost": "60 Energy | Melee Range | Instant | Requires Daggers",
        "classic": {
@@ -5337,9 +5342,9 @@
        "passive": true,
        "icon": "ability_racial_avatar",
        "desc": [
-        "Increases the damage of your Sinister Strike and Eviscerate abilities by 5%.",
         "Increases the damage of your Sinister Strike and Eviscerate abilities by 10%.",
-        "Increases the damage of your Sinister Strike and Eviscerate abilities by 15%."
+        "Increases the damage of your Sinister Strike and Eviscerate abilities by 20%.",
+        "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%."
        ],
        "complete": true,
        "confirmed": [
@@ -5348,7 +5353,7 @@
         3
        ],
        "src": "beta",
-       "hotfix": "2026-11-03",
+       "hotfix": "2026-12-04",
        "classic": {
         "status": "changed",
         "tree": "Combat",
@@ -5367,8 +5372,8 @@
        "passive": true,
        "icon": "ability_dualwield",
        "desc": [
-        "Increases the damage done by your off-hand weapon by 25%.",
-        "Increases the damage done by your off-hand weapon by 50%."
+        "Increases the damage done by your off-hand weapon by 50%.",
+        "Increases the damage done by your off-hand weapon by 100%."
        ],
        "complete": true,
        "confirmed": [
@@ -5376,7 +5381,7 @@
         2
        ],
        "src": "beta",
-       "hotfix": "2026-11-03",
+       "hotfix": "2026-12-04",
        "classic": {
         "status": "changed",
         "tree": "Combat",
@@ -5965,14 +5970,14 @@
        "passive": false,
        "icon": "spell_shadow_lifedrain",
        "desc": [
-        "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
+        "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
-       "hotfix": "2026-11-03",
+       "hotfix": "2026-12-04",
        "req": "Serrated Blades",
        "cost": "35 Energy | Melee Range | Instant",
        "classic": {
@@ -5993,11 +5998,11 @@
        "passive": true,
        "icon": "inv_sword_32",
        "desc": [
-        "Grants your Shank ability a 20% chance to add 2 Combo Points to the target.",
-        "Grants your Shank ability a 40% chance to add 2 Combo Points to the target.",
-        "Grants your Shank ability a 60% chance to add 2 Combo Points to the target.",
-        "Grants your Shank ability a 80% chance to add 2 Combo Points to the target.",
-        "Grants your Shank ability a 100% chance to add 2 Combo Points to the target."
+        "Grants your Shank ability a 20% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+        "Grants your Shank ability a 40% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+        "Grants your Shank ability a 60% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+        "Grants your Shank ability a 80% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+        "Grants your Shank ability a 100% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy."
        ],
        "complete": true,
        "confirmed": [
@@ -6008,7 +6013,7 @@
         5
        ],
        "src": "beta",
-       "hotfix": "2026-11-03",
+       "hotfix": "2026-12-04",
        "classic": {
         "status": "new"
        }
@@ -6058,7 +6063,7 @@
      ]
     }
    ],
-   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Rogue numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Rogue trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
+   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Rogue numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Rogue trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Rogue trees carry the server's hotfixes of 4 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
    "classic_total": 51
   },
   "Priest": {
@@ -7311,8 +7316,8 @@
        "passive": true,
        "icon": "spell_shadow_soulleech_2",
        "desc": [
-        "Each instance of damage of Mind Flay deals 10% more damage than its previous instance of damage.",
-        "Each instance of damage of Mind Flay deals 20% more damage than its previous instance of damage."
+        "Each instance of damage of Mind Flay deals 18% more damage than its previous instance of damage.",
+        "Each instance of damage of Mind Flay deals 35% more damage than its previous instance of damage."
        ],
        "complete": true,
        "confirmed": [
@@ -7320,6 +7325,7 @@
         2
        ],
        "src": "beta",
+       "hotfix": "2026-12-04",
        "req": "Mind Flay",
        "classic": {
         "status": "new"
@@ -7387,9 +7393,9 @@
        "passive": true,
        "icon": "spell_shadow_blackplague",
        "desc": [
-        "Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.",
-        "Your Shadow damage spells have a 67% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.",
-        "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times."
+        "Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
+        "Your Shadow damage spells have a 67% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
+        "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times."
        ],
        "complete": true,
        "confirmed": [
@@ -7398,6 +7404,7 @@
         3
        ],
        "src": "beta",
+       "hotfix": "2026-12-04",
        "classic": {
         "status": "changed",
         "tree": "Shadow",
@@ -7560,7 +7567,7 @@
      ]
     }
    ],
-   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. The Priest trees carry the server's hotfixes of 17 to 18 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
+   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. The Priest trees carry the server's hotfixes of 17 to 18 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Priest trees carry the server's hotfixes of 4 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
    "classic_total": 47
   },
   "Shaman": {
@@ -7924,14 +7931,14 @@
        "passive": true,
        "icon": "spell_nature_callstorm",
        "desc": [
-        "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%."
+        "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5% and reduces their Mana cost by 50%."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
-       "hotfix": "2026-11-03",
+       "hotfix": "2026-12-04",
        "classic": {
         "status": "changed",
         "tree": "Elemental",
@@ -8017,9 +8024,9 @@
         1
        ],
        "src": "beta",
-       "hotfix": "2026-11-03",
+       "hotfix": "2026-12-04",
        "req": "Call of Thunder",
-       "cost": "Instant | 3 min cooldown",
+       "cost": "Instant | 2 min cooldown",
        "classic": {
         "status": "changed",
         "tree": "Elemental",
@@ -8490,11 +8497,11 @@
        "passive": true,
        "icon": "spell_shaman_maelstromweapon",
        "desc": [
-        "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 6 times per minute.",
-        "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 7 times per minute.",
-        "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 8 times per minute.",
-        "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 9 times per minute.",
-        "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 10 times per minute."
+        "Increases your chance to hit with spells by 1% and when you deal damage with a melee attack, you have a chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 3%. Stacks up to 5 times. Lasts 30 sec. Activates about 6 times per minute.",
+        "Increases your chance to hit with spells by 3% and when you deal damage with a melee attack, you have a chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 6%. Stacks up to 5 times. Lasts 30 sec. Activates about 7 times per minute.",
+        "Increases your chance to hit with spells by 5% and when you deal damage with a melee attack, you have a chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 9%. Stacks up to 5 times. Lasts 30 sec. Activates about 8 times per minute.",
+        "Increases your chance to hit with spells by 7% and when you deal damage with a melee attack, you have a chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 12%. Stacks up to 5 times. Lasts 30 sec. Activates about 9 times per minute.",
+        "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec. Activates about 10 times per minute."
        ],
        "complete": true,
        "confirmed": [
@@ -8505,7 +8512,7 @@
         5
        ],
        "src": "beta",
-       "hotfix": "2026-11-10",
+       "hotfix": "2026-12-04",
        "classic": {
         "status": "new"
        }
@@ -9041,7 +9048,7 @@
      ]
     }
    ],
-   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Shaman numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Shaman trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Shaman trees carry the server's hotfixes of 10 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
+   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Shaman numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Shaman trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Shaman trees carry the server's hotfixes of 10 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Shaman trees carry the server's hotfixes of 4 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
    "classic_total": 46
   },
   "Mage": {
@@ -12721,9 +12728,9 @@
        "passive": true,
        "icon": "inv_misc_pelt_bear_03",
        "desc": [
-        "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 1 additional base Armor per level and another 0.67 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
-        "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 2 additional base Armor per level and another 1.33 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
-        "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 3 additional base Armor per level and another 2.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms."
+        "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 1 additional base Armor per level and another 1.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
+        "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 2 additional base Armor per level and another 2.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
+        "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 3 additional base Armor per level and another 3.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms."
        ],
        "complete": true,
        "confirmed": [
@@ -12732,6 +12739,7 @@
         3
        ],
        "src": "beta",
+       "hotfix": "2026-12-04",
        "classic": {
         "status": "changed",
         "tree": "Feral Combat",
@@ -12889,13 +12897,14 @@
        "passive": false,
        "icon": "ability_druid_lacerate",
        "desc": [
-        "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
+        "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
+       "hotfix": "2026-12-04",
        "req": "Savage Fury",
        "cost": "15 Rage | Melee Range | Instant | Requires Bear Form, Dire Bear Form",
        "classic": {
@@ -13033,11 +13042,11 @@
        "passive": true,
        "icon": "ability_bullrush",
        "desc": [
-        "Increases your dodge chance by 1%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
-        "Increases your dodge chance by 2%, and gives you a 40% chance to gain 5 Rage each time you dodge.",
-        "Increases your dodge chance by 3%, and gives you a 60% chance to gain 5 Rage each time you dodge.",
-        "Increases your dodge chance by 4%, and gives you a 80% chance to gain 5 Rage each time you dodge.",
-        "Increases your dodge chance by 5%, and gives you a 100% chance to gain 5 Rage each time you dodge."
+        "Increases your dodge chance by 2%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
+        "Increases your dodge chance by 4%, and gives you a 40% chance to gain 5 Rage each time you dodge.",
+        "Increases your dodge chance by 6%, and gives you a 60% chance to gain 5 Rage each time you dodge.",
+        "Increases your dodge chance by 8%, and gives you a 80% chance to gain 5 Rage each time you dodge.",
+        "Increases your dodge chance by 10%, and gives you a 100% chance to gain 5 Rage each time you dodge."
        ],
        "complete": true,
        "confirmed": [
@@ -13048,6 +13057,7 @@
         5
        ],
        "src": "beta",
+       "hotfix": "2026-12-04",
        "classic": {
         "status": "new"
        }
@@ -13591,7 +13601,7 @@
      ]
     }
    ],
-   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Druid numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Druid trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Druid trees carry the server's hotfixes of 6 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Druid trees carry the server's hotfixes of 25 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
+   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Druid numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Druid trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Druid trees carry the server's hotfixes of 6 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Druid trees carry the server's hotfixes of 25 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Druid trees carry the server's hotfixes of 4 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
    "classic_total": 47
   }
  },
@@ -28110,9 +28120,9 @@
      "10 sec cooldown"
     ]
    ],
-   "d": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 110 to 118 healing to an ally.",
+   "d": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 30",
    "id": 1311606,
@@ -28137,9 +28147,9 @@
      "10 sec cooldown"
     ]
    ],
-   "d": "Blasts the target with Holy energy, causing 175 to 189 Holy damage to an enemy, or 150 to 162 healing to an ally.",
+   "d": "Blasts the target with Holy energy, causing 175 to 189 Holy damage to an enemy, or 180 to 194 healing to an ally.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 40",
    "id": 20473,
@@ -28174,9 +28184,9 @@
      "10 sec cooldown"
     ]
    ],
-   "d": "Blasts the target with Holy energy, causing 248 to 268 Holy damage to an enemy, or 221 to 239 healing to an ally.",
+   "d": "Blasts the target with Holy energy, causing 248 to 268 Holy damage to an enemy, or 266 to 286 healing to an ally.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 48",
    "id": 20929,
@@ -28211,9 +28221,9 @@
      "10 sec cooldown"
     ]
    ],
-   "d": "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 307 to 333 healing to an ally.",
+   "d": "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 56",
    "id": 20930,
@@ -28450,9 +28460,9 @@
      ""
     ]
    ],
-   "d": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 230. Only one Oath of Light may be sworn by the Paladin at any one time.",
+   "d": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 380, your Flash of Light by up to 110, and your Holy Shock by up to 218. Only one Oath of Light may be sworn by the Paladin at any one time.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-25",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 25",
    "id": 1328548,
@@ -29658,9 +29668,9 @@
      ""
     ]
    ],
-   "d": "Increases chance to block by 30% for 10 sec, and deals 75 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
+   "d": "Increases chance to block by 30% for 10 sec, and deals 62 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 30",
    "id": 20925,
@@ -29695,9 +29705,9 @@
      ""
     ]
    ],
-   "d": "Increases chance to block by 30% for 10 sec, and deals 110 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat.",
+   "d": "Increases chance to block by 30% for 10 sec, and deals 90 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 40",
    "id": 20927,
@@ -29731,9 +29741,9 @@
      ""
     ]
    ],
-   "d": "Increases chance to block by 30% for 10 sec, and deals 153 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat.",
+   "d": "Increases chance to block by 30% for 10 sec, and deals 125 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 50",
    "id": 20928,
@@ -29767,9 +29777,9 @@
      ""
     ]
    ],
-   "d": "Increases chance to block by 30% for 10 sec, and deals 221 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
+   "d": "Increases chance to block by 30% for 10 sec, and deals 181 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 60",
    "id": 1239570,
@@ -29788,9 +29798,9 @@
      ""
     ]
    ],
-   "d": "Increases all threat generated by 33%, and all threat generated by your Holy attacks by an additional 90%. Lasts 30 min.",
+   "d": "Increases all threat generated by 80%, and all threat generated by your Holy attacks by an additional 90%. Lasts 30 min.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 10",
    "id": 25780,
@@ -29810,13 +29820,13 @@
      ""
     ]
    ],
-   "d": "Fills you with divine fury for 30 sec, causing melee attacks to deal an additional 6 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 50% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 32 to 34 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "d": "Fills you with divine fury for 30 sec, causing melee attacks to deal an additional 5 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 26 to 28 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 10",
    "id": 1311649,
-   "co": "42.9% and 10% of spell power (direct)",
+   "co": "35.2% and 8.2% of spell power (direct)",
    "sc": "Holy",
    "cs": "new"
   },
@@ -29831,13 +29841,13 @@
      ""
     ]
    ],
-   "d": "Fills you with divine fury for 30 sec, causing melee attacks to inflict an additional 9 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 50% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 47 to 51 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "d": "Fills you with divine fury for 30 sec, causing melee attacks to inflict an additional 7 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 39 to 41 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 18",
    "id": 1311656,
-   "co": "42.9% and 10% of spell power (direct)",
+   "co": "35.2% and 8.2% of spell power (direct)",
    "sc": "Holy",
    "cs": "new"
   },
@@ -29852,13 +29862,13 @@
      ""
     ]
    ],
-   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 14 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 50% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 66 to 72 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 11 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 54 to 58 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 26",
    "id": 20163,
-   "co": "42.9% and 10% of spell power (direct)",
+   "co": "35.2% and 8.2% of spell power (direct)",
    "sc": "Holy",
    "cs": "new"
   },
@@ -29873,13 +29883,13 @@
      ""
     ]
    ],
-   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 19 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 50% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 86 to 94 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 16 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 67 to 73 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 34",
    "id": 20419,
-   "co": "42.9% and 10% of spell power (direct)",
+   "co": "35.2% and 8.2% of spell power (direct)",
    "sc": "Holy",
    "cs": "new"
   },
@@ -29894,13 +29904,13 @@
      ""
     ]
    ],
-   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 25 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 50% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 111 to 121 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 21 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 75 to 83 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 42",
    "id": 20421,
-   "co": "42.9% and 10% of spell power (direct)",
+   "co": "35.2% and 8.2% of spell power (direct)",
    "sc": "Holy",
    "cs": "new"
   },
@@ -29915,13 +29925,13 @@
      ""
     ]
    ],
-   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 32 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 50% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 140 to 150 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 26 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 97 to 105 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 50",
    "id": 20422,
-   "co": "42.9% and 10% of spell power (direct)",
+   "co": "35.2% and 8.2% of spell power (direct)",
    "sc": "Holy",
    "cs": "new"
   },
@@ -29936,13 +29946,13 @@
      ""
     ]
    ],
-   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 35 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 50% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 153 to 167 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+   "d": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 29 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 120 to 130 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 58",
    "id": 20423,
-   "co": "42.9% and 10% of spell power (direct)",
+   "co": "35.2% and 8.2% of spell power (direct)",
    "sc": "Holy",
    "cs": "new"
   },
@@ -31642,9 +31652,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "Command a hawk to dive-bomb your targeted enemy, dealing 32 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+   "d": "Command a hawk to dive-bomb your targeted enemy, dealing 24 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-10",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 25",
    "id": 1293241,
@@ -31663,9 +31673,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "Command a hawk to dive-bomb your targeted enemy, dealing 47 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+   "d": "Command a hawk to dive-bomb your targeted enemy, dealing 35 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-10",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 36",
    "id": 1293525,
@@ -31683,9 +31693,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "Command a hawk to dive-bomb your targeted enemy, dealing 85 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+   "d": "Command a hawk to dive-bomb your targeted enemy, dealing 64 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-10",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 48",
    "id": 1293526,
@@ -31703,9 +31713,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "Command a hawk to dive-bomb your targeted enemy, dealing 108 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+   "d": "Command a hawk to dive-bomb your targeted enemy, dealing 81 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-10",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 60",
    "id": 1293527,
@@ -31955,9 +31965,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "An instant shot that causes 25 Arcane damage.",
+   "d": "An instant shot that causes 18 Arcane damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-10",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 6",
    "id": 3044,
@@ -31988,9 +31998,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "An instant shot that causes 35 Arcane damage.",
+   "d": "An instant shot that causes 25 Arcane damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-10",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 12",
    "id": 14281,
@@ -32021,9 +32031,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "An instant shot that causes 50 Arcane damage.",
+   "d": "An instant shot that causes 35 Arcane damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-10",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 20",
    "id": 14282,
@@ -32054,9 +32064,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "An instant shot that causes 85 Arcane damage.",
+   "d": "An instant shot that causes 60 Arcane damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-10",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 28",
    "id": 14283,
@@ -32087,9 +32097,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "An instant shot that causes 120 Arcane damage.",
+   "d": "An instant shot that causes 84 Arcane damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-10",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 36",
    "id": 14284,
@@ -32120,9 +32130,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "An instant shot that causes 175 Arcane damage.",
+   "d": "An instant shot that causes 122 Arcane damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-10",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 44",
    "id": 14285,
@@ -32153,9 +32163,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "An instant shot that causes 220 Arcane damage.",
+   "d": "An instant shot that causes 154 Arcane damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-10",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 52",
    "id": 14286,
@@ -32186,9 +32196,9 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "An instant shot that causes 280 Arcane damage.",
+   "d": "An instant shot that causes 196 Arcane damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-10",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 60",
    "id": 14287,
@@ -32400,9 +32410,9 @@
      ""
     ]
    ],
-   "d": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 26. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
+   "d": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 15. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 6",
    "id": 1130,
@@ -32422,9 +32432,9 @@
      ""
     ]
    ],
-   "d": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 59. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
+   "d": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 35. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 22",
    "id": 14323,
@@ -32444,9 +32454,9 @@
      ""
     ]
    ],
-   "d": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 98. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
+   "d": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 60. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 40",
    "id": 14324,
@@ -32466,9 +32476,9 @@
      ""
     ]
    ],
-   "d": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 143. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
+   "d": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 90. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 58",
    "id": 14325,
@@ -32861,9 +32871,9 @@
      ""
     ]
    ],
-   "d": "Increases the Ranged Attack Power of party or raid members within 45 yds by 20.",
+   "d": "Increases the Ranged Attack Power of party or raid members within 45 yds by 15.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 25",
    "id": 1299346,
@@ -32883,9 +32893,9 @@
      ""
     ]
    ],
-   "d": "Increases the Ranged Attack Power of party or raid members within 45 yds by 35.",
+   "d": "Increases the Ranged Attack Power of party or raid members within 45 yds by 30.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 32",
    "id": 1299348,
@@ -32904,9 +32914,9 @@
      ""
     ]
    ],
-   "d": "Increases the Ranged Attack Power of party or raid members within 45 yards by 50. Lasts 30 min.",
+   "d": "Increases the Ranged Attack Power of party or raid members within 45 yards by 45. Lasts 30 min.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 40",
    "id": 19506,
@@ -32926,9 +32936,9 @@
      ""
     ]
    ],
-   "d": "Increases the Ranged Attack Power of party or raid members within 45 yards by 75. Lasts 30 min.",
+   "d": "Increases the Ranged Attack Power of party or raid members within 45 yards by 65. Lasts 30 min.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 50",
    "id": 20905,
@@ -32948,9 +32958,9 @@
      ""
     ]
    ],
-   "d": "Increases the Ranged Attack Power of party or raid members within 45 yards by 100. Lasts 30 min.",
+   "d": "Increases the Ranged Attack Power of party or raid members within 45 yards by 90. Lasts 30 min.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 60",
    "id": 20906,
@@ -33060,12 +33070,12 @@
     ],
     [
      "Channeled",
-     ""
+     "30 sec cooldown"
     ]
    ],
    "d": "Continuously fires a volley of ammo at the target area, causing 70 Arcane damage to enemy targets within 8 yards every 1 sec for 6 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 40",
    "id": 1510,
@@ -33092,12 +33102,12 @@
     ],
     [
      "Channeled",
-     ""
+     "30 sec cooldown"
     ]
    ],
    "d": "Continuously fires a volley of ammo at the target area, causing 91 Arcane damage to enemy targets within 8 yards every 1 sec for 6 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 50",
    "id": 14294,
@@ -33124,12 +33134,12 @@
     ],
     [
      "Channeled",
-     ""
+     "30 sec cooldown"
     ]
    ],
    "d": "Continuously fires a volley of ammo at the target area, causing 112 Arcane damage to enemy targets within 8 yards every 1 sec for 6 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 58",
    "id": 14295,
@@ -34033,9 +34043,9 @@
      "8 sec cooldown"
     ]
    ],
-   "d": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec.",
+   "d": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 30",
    "id": 1317257,
@@ -38004,14 +38014,16 @@
      ""
     ]
    ],
-   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 6-10 damage\n 2 points: 11-15 damage\n 3 points: 16-20 damage\n 4 points: 21-25 damage\n 5 points: 26-30 damage",
+   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 7-11 damage\n 2 points: 13-17 damage\n 3 points: 19-23 damage\n 4 points: 25-29 damage\n 5 points: 31-35 damage",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 1",
    "id": 2098,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 6-10 damage 2 points: 11-15 damage 3 points: 16-20 damage 4 points: 21-25 damage 5 points: 26-30 damage"
   },
   "Rogue|Eviscerate|Rank 2": {
    "l": [
@@ -38028,14 +38040,16 @@
      ""
     ]
    ],
-   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 14-22 damage\n 2 points: 25-33 damage\n 3 points: 36-44 damage\n 4 points: 47-55 damage\n 5 points: 58-66 damage",
+   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 15-25 damage\n 2 points: 27-37 damage\n 3 points: 39-49 damage\n 4 points: 51-61 damage\n 5 points: 63-73 damage",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 8",
    "id": 6760,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 14-22 damage 2 points: 25-33 damage 3 points: 36-44 damage 4 points: 47-55 damage 5 points: 58-66 damage"
   },
   "Rogue|Eviscerate|Rank 3": {
    "l": [
@@ -38052,14 +38066,16 @@
      ""
     ]
    ],
-   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 25-39 damage\n 2 points: 44-58 damage\n 3 points: 63-77 damage\n 4 points: 82-96 damage\n 5 points: 101-115 damage",
+   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 27-43 damage\n 2 points: 48-64 damage\n 3 points: 69-85 damage\n 4 points: 90-106 damage\n 5 points: 111-127 damage",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 16",
    "id": 6761,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 25-39 damage 2 points: 44-58 damage 3 points: 63-77 damage 4 points: 82-96 damage 5 points: 101-115 damage"
   },
   "Rogue|Eviscerate|Rank 4": {
    "l": [
@@ -38076,14 +38092,16 @@
      ""
     ]
    ],
-   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 41-61 damage\n 2 points: 72-92 damage\n 3 points: 103-123 damage\n 4 points: 134-154 damage\n 5 points: 165-185 damage",
+   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 45-67 damage\n 2 points: 79-101 damage\n 3 points: 113-135 damage\n 4 points: 147-169 damage\n 5 points: 181-203 damage",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 24",
    "id": 6762,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 41-61 damage 2 points: 72-92 damage 3 points: 103-123 damage 4 points: 134-154 damage 5 points: 165-185 damage"
   },
   "Rogue|Eviscerate|Rank 5": {
    "l": [
@@ -38100,14 +38118,16 @@
      ""
     ]
    ],
-   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 60-90 damage\n 2 points: 105-135 damage\n 3 points: 150-180 damage\n 4 points: 195-225 damage\n 5 points: 240-270 damage",
+   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 67-99 damage\n 2 points: 117-149 damage\n 3 points: 167-199 damage\n 4 points: 217-249 damage\n 5 points: 267-299 damage",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 32",
    "id": 8623,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 60-90 damage 2 points: 105-135 damage 3 points: 150-180 damage 4 points: 195-225 damage 5 points: 240-270 damage"
   },
   "Rogue|Eviscerate|Rank 6": {
    "l": [
@@ -38124,14 +38144,16 @@
      ""
     ]
    ],
-   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 93-137 damage\n 2 points: 164-208 damage\n 3 points: 235-279 damage\n 4 points: 306-350 damage\n 5 points: 377-421 damage",
+   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 104-152 damage\n 2 points: 183-231 damage\n 3 points: 262-310 damage\n 4 points: 341-389 damage\n 5 points: 420-468 damage",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 40",
    "id": 8624,
    "sc": "Physical",
-   "cs": "same",
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 93-137 damage 2 points: 164-208 damage 3 points: 235-279 damage 4 points: 306-350 damage 5 points: 377-421 damage",
    "cx": "Classic Era's own tooltip for rank 6 says 99-143 damage at 1 point to 407-451 at 5, numbers its spell row does not give: the row is 93-137 to 377-421, the same as Forever's."
   },
   "Rogue|Eviscerate|Rank 7": {
@@ -38149,14 +38171,16 @@
      ""
     ]
    ],
-   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 144-212 damage\n 2 points: 254-322 damage\n 3 points: 364-432 damage\n 4 points: 474-542 damage\n 5 points: 584-652 damage",
+   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 160-234 damage\n 2 points: 282-356 damage\n 3 points: 404-478 damage\n 4 points: 526-600 damage\n 5 points: 648-722 damage",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 48",
    "id": 11299,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 144-212 damage 2 points: 254-322 damage 3 points: 364-432 damage 4 points: 474-542 damage 5 points: 584-652 damage"
   },
   "Rogue|Eviscerate|Rank 8": {
    "l": [
@@ -38173,14 +38197,16 @@
      ""
     ]
    ],
-   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 199-295 damage\n 2 points: 350-446 damage\n 3 points: 501-597 damage\n 4 points: 652-748 damage\n 5 points: 803-899 damage",
+   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 222-328 damage\n 2 points: 390-496 damage\n 3 points: 558-664 damage\n 4 points: 726-832 damage\n 5 points: 894-1,000 damage",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 56",
    "id": 11300,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 199-295 damage 2 points: 350-446 damage 3 points: 501-597 damage 4 points: 652-748 damage 5 points: 803-899 damage"
   },
   "Rogue|Eviscerate|Rank 9": {
    "l": [
@@ -38197,14 +38223,16 @@
      ""
     ]
    ],
-   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 224-332 damage\n 2 points: 394-502 damage\n 3 points: 564-672 damage\n 4 points: 734-842 damage\n 5 points: 904-1,012 damage",
+   "d": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 249-369 damage\n 2 points: 438-558 damage\n 3 points: 627-747 damage\n 4 points: 816-936 damage\n 5 points: 1,005-1,125 damage",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 60",
    "id": 31016,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 224-332 damage 2 points: 394-502 damage 3 points: 564-672 damage 4 points: 734-842 damage 5 points: 904-1012 damage"
   },
   "Rogue|Expose Armor|Rank 1": {
    "l": [
@@ -38351,14 +38379,16 @@
      ""
     ]
    ],
-   "d": "Garrote the enemy, causing 144 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+   "d": "Garrote the enemy, causing 168 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 14",
    "id": 703,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Garrote the enemy, causing 144 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point."
   },
   "Rogue|Garrote|Rank 2": {
    "l": [
@@ -38375,14 +38405,16 @@
      ""
     ]
    ],
-   "d": "Garrote the enemy, causing 204 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+   "d": "Garrote the enemy, causing 240 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 22",
    "id": 8631,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Garrote the enemy, causing 204 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point."
   },
   "Rogue|Garrote|Rank 3": {
    "l": [
@@ -38399,14 +38431,16 @@
      ""
     ]
    ],
-   "d": "Garrote the enemy, causing 282 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+   "d": "Garrote the enemy, causing 330 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 30",
    "id": 8632,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Garrote the enemy, causing 282 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point."
   },
   "Rogue|Garrote|Rank 4": {
    "l": [
@@ -38423,14 +38457,16 @@
      ""
     ]
    ],
-   "d": "Garrote the enemy, causing 354 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+   "d": "Garrote the enemy, causing 420 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 38",
    "id": 8633,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Garrote the enemy, causing 354 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point."
   },
   "Rogue|Garrote|Rank 5": {
    "l": [
@@ -38447,14 +38483,16 @@
      ""
     ]
    ],
-   "d": "Garrote the enemy, causing 444 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+   "d": "Garrote the enemy, causing 522 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 46",
    "id": 11289,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Garrote the enemy, causing 444 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point."
   },
   "Rogue|Garrote|Rank 6": {
    "l": [
@@ -38471,14 +38509,16 @@
      ""
     ]
    ],
-   "d": "Garrote the enemy, causing 552 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+   "d": "Garrote the enemy, causing 654 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 54",
    "id": 11290,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Garrote the enemy, causing 552 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point."
   },
   "Rogue|Kidney Shot|Rank 1": {
    "l": [
@@ -38543,9 +38583,9 @@
      ""
     ]
    ],
-   "d": "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+   "d": "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 40",
    "id": 399956,
@@ -38567,9 +38607,9 @@
      ""
     ]
    ],
-   "d": "Instantly attacks with both weapons for 90% weapon damage plus an additional 51 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+   "d": "Instantly attacks with both weapons for 100% weapon damage plus an additional 63 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 50",
    "id": 1241582,
@@ -38591,9 +38631,9 @@
      ""
     ]
    ],
-   "d": "Instantly attacks with both weapons for 90% weapon damage plus an additional 71 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+   "d": "Instantly attacks with both weapons for 100% weapon damage plus an additional 88 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 60",
    "id": 1241584,
@@ -38615,9 +38655,9 @@
      ""
     ]
    ],
-   "d": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 25 damage over 8 secs\n 2 points: 37 damage over 10 secs\n 3 points: 51 damage over 12 secs\n 4 points: 68 damage over 14 secs\n 5 points: 87 damage over 16 secs",
+   "d": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 30 damage over 8 secs\n 2 points: 44 damage over 10 secs\n 3 points: 61 damage over 12 secs\n 4 points: 81 damage over 14 secs\n 5 points: 104 damage over 16 secs",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 20",
    "id": 1943,
@@ -38641,9 +38681,9 @@
      ""
     ]
    ],
-   "d": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 35 damage over 8 secs\n 2 points: 53 damage over 10 secs\n 3 points: 74 damage over 12 secs\n 4 points: 99 damage over 14 secs\n 5 points: 127 damage over 16 secs",
+   "d": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 40 damage over 8 secs\n 2 points: 61 damage over 10 secs\n 3 points: 86 damage over 12 secs\n 4 points: 115 damage over 14 secs\n 5 points: 148 damage over 16 secs",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 28",
    "id": 8639,
@@ -38667,9 +38707,9 @@
      ""
     ]
    ],
-   "d": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 53 damage over 8 secs\n 2 points: 79 damage over 10 secs\n 3 points: 109 damage over 12 secs\n 4 points: 143 damage over 14 secs\n 5 points: 183 damage over 16 secs",
+   "d": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 63 damage over 8 secs\n 2 points: 93 damage over 10 secs\n 3 points: 128 damage over 12 secs\n 4 points: 169 damage over 14 secs\n 5 points: 216 damage over 16 secs",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 36",
    "id": 8640,
@@ -38693,9 +38733,9 @@
      ""
     ]
    ],
-   "d": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 76 damage over 8 secs\n 2 points: 110 damage over 10 secs\n 3 points: 149 damage over 12 secs\n 4 points: 195 damage over 14 secs\n 5 points: 246 damage over 16 secs",
+   "d": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 90 damage over 8 secs\n 2 points: 130 damage over 10 secs\n 3 points: 177 damage over 12 secs\n 4 points: 231 damage over 14 secs\n 5 points: 292 damage over 16 secs",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 44",
    "id": 11273,
@@ -38719,9 +38759,9 @@
      ""
     ]
    ],
-   "d": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 105 damage over 8 secs\n 2 points: 151 damage over 10 secs\n 3 points: 207 damage over 12 secs\n 4 points: 270 damage over 14 secs\n 5 points: 342 damage over 16 secs",
+   "d": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 124 damage over 8 secs\n 2 points: 179 damage over 10 secs\n 3 points: 244 damage over 12 secs\n 4 points: 319 damage over 14 secs\n 5 points: 404 damage over 16 secs",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 52",
    "id": 11274,
@@ -38745,9 +38785,9 @@
      ""
     ]
    ],
-   "d": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 159 damage over 8 secs\n 2 points: 222 damage over 10 secs\n 3 points: 295 damage over 12 secs\n 4 points: 377 damage over 14 secs\n 5 points: 469 damage over 16 secs",
+   "d": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 186 damage over 8 secs\n 2 points: 261 damage over 10 secs\n 3 points: 346 damage over 12 secs\n 4 points: 443 damage over 14 secs\n 5 points: 551 damage over 16 secs",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 60",
    "id": 11275,
@@ -39858,9 +39898,9 @@
      ""
     ]
    ],
-   "d": "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
+   "d": "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 30",
    "id": 16511,
@@ -47495,12 +47535,12 @@
    "l": [
     [
      "Instant",
-     "3 min cooldown"
+     "2 min cooldown"
     ]
    ],
    "d": "Gain mastery over Lightning, reducing the cast time of your Lightning Bolt spell by 0.5 sec, and removing the cooldown from your Chain Lightning spell. Lasts 15 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, server hotfix 2026-11-03",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 40",
    "id": 16166,
@@ -47509,7 +47549,13 @@
    "was": "Elemental Mastery",
    "cs": "changed",
    "ck": "r",
-   "cd": "When activated, this spell gives your next Fire, Frost, or Nature damage spell a 100% critical strike chance and reduces the mana cost by 100%."
+   "cd": "When activated, this spell gives your next Fire, Frost, or Nature damage spell a 100% critical strike chance and reduces the mana cost by 100%.",
+   "cl": [
+    [
+     "Instant",
+     "3 min cooldown"
+    ]
+   ]
   },
   "Shaman|Magma Totem|Rank 1": {
    "l": [
@@ -63990,9 +64036,9 @@
      ""
     ]
    ],
-   "d": "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
+   "d": "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 25",
    "id": 1328617,
@@ -64015,9 +64061,9 @@
      ""
     ]
    ],
-   "d": "Lacerates the enemy target, making them bleed for 30 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
+   "d": "Lacerates the enemy target, making them bleed for 30 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 34",
    "id": 1328616,
@@ -64039,9 +64085,9 @@
      ""
     ]
    ],
-   "d": "Lacerates the enemy target, making them bleed for 50 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
+   "d": "Lacerates the enemy target, making them bleed for 50 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 42",
    "id": 414644,
@@ -64063,9 +64109,9 @@
      ""
     ]
    ],
-   "d": "Lacerates the enemy target, making them bleed for 60 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
+   "d": "Lacerates the enemy target, making them bleed for 60 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 50",
    "id": 1235826,
@@ -64087,9 +64133,9 @@
      ""
     ]
    ],
-   "d": "Lacerates the enemy target, making them bleed for 75 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
+   "d": "Lacerates the enemy target, making them bleed for 75 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-04",
    "r": "",
    "lv": "Learned at level 58",
    "id": 1235827,
