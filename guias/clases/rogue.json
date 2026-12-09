@@ -1,6 +1,6 @@
 {
   "slug": "rogue",
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-12-09",
   "resumen": {
     "es": "El pícaro es el especialista en cuerpo a cuerpo que pega desde las sombras: sigilo, venenos, aturdimientos y mucho daño a un solo objetivo. En Forever gana <b>Shank</b> (un golpe con la mano izquierda que te devuelve energía), <b>Mutilate</b> y <b>Venom</b> (Assassination), puede usar <b>hachas</b> y un único talento, <b>Hack and Slash</b>, sirve para cualquier arma. Es para quien disfruta eligiendo cuándo empieza la pelea y quién la termina.",
     "en": "The rogue is the melee specialist who strikes from the shadows: stealth, poisons, stuns and heavy single-target damage. Forever adds <b>Shank</b> (an off-hand strike that gives Energy back), <b>Mutilate</b> and <b>Venom</b> (Assassination), lets rogues use <b>axes</b>, and a single talent, <b>Hack and Slash</b>, now works with every weapon type. It suits players who like choosing when a fight starts and who ends it."
@@ -935,8 +935,8 @@
       }
     ],
     "equipo": {
-      "es": "No hay lista única de mejor equipo: las mazmorras tienen botín renovado, el de banda sigue oculto hasta el 9 de diciembre y Blizzard dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). Desde el 20-11 el bonus de 3 piezas de Stormshroud es más flojo (3 % por golpe y 18 de energía). Busca cuero con Agility, golpe y crítico. Combat puede usar cualquier arma (espadas y hachas son lo más seguro); Assassination necesita dos dagas; Subtlety, daga en la principal para Ambush y Backstab.",
-      "en": "There is no single best-gear list: dungeons have reworked loot, raid loot stays hidden until 9 December and Blizzard says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). Since 20 November the Stormshroud 3-piece bonus is weaker (3% per hit and 18 energy). Look for leather with Agility, hit and crit. Combat can use any weapon (swords and axes are the safest bet); Assassination needs two daggers; Subtlety wants a main-hand dagger for Ambush and Backstab."
+      "es": "No hay lista única de mejor equipo: las mazmorras tienen botín renovado, el de banda sigue oculto hasta el 9 de diciembre y Blizzard dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). Desde el 20-11 el bonus de 3 piezas de Stormshroud es más flojo (3 % por golpe y 18 de energía), pero el patrón de los pantalones Stormshroud vuelve a venderse (arreglo del 8-12) a Leonard Porter (Alianza) y Werg Thickblade (Horda). Busca cuero con Agility, golpe y crítico. Combat puede usar cualquier arma (espadas y hachas son lo más seguro); Assassination necesita dos dagas; Subtlety, daga en la principal para Ambush y Backstab.",
+      "en": "There is no single best-gear list: dungeons have reworked loot, raid loot stays hidden until 9 December and Blizzard says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). Since 20 November the Stormshroud 3-piece bonus is weaker (3% per hit and 18 energy), but the Stormshroud Pants pattern is on sale again (8 December fix) from Leonard Porter (Alliance) and Werg Thickblade (Horde). Look for leather with Agility, hit and crit. Combat can use any weapon (swords and axes are the safest bet); Assassination needs two daggers; Subtlety wants a main-hand dagger for Ambush and Backstab."
     }
   },
   "pvp": [
