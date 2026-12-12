@@ -1,6 +1,6 @@
 {
   "slug": "priest",
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-12-12",
   "resumen": {
     "es": "El sacerdote de Forever sigue siendo el sanador de tela con los mejores beneficios del juego, pero ahora llega con más herramientas: <b>Penance</b>, <b>Prayer of Mending</b>, <b>Holy Binding</b> y <b>Shadow Word: Death</b>. <b>Fear Ward</b> y <b>Devouring Plague</b> ya los aprenden todas las razas. Es para quien quiere curar en grupo y en banda, o jugar Sombra: mucho aguante en solitario y un buen hueco en JcJ.",
     "en": "The Forever Priest is still the cloth healer with the best buffs in the game, but it now has more tools: <b>Penance</b>, <b>Prayer of Mending</b>, <b>Holy Binding</b> and <b>Shadow Word: Death</b>. Every race now learns <b>Fear Ward</b> and <b>Devouring Plague</b>. Pick it if you want to heal groups and raids, or play Shadow, which is very self-sufficient solo and has a real place in PvP."
@@ -25,6 +25,10 @@
     {
       "es": "Sombra tiene remate nuevo: <b>Shadow Word: Death</b> y el talento <b>Early Demise</b> cierran a los enemigos por debajo del 20 % de vida.",
       "en": "Shadow gets a new finisher: <b>Shadow Word: Death</b> plus the <b>Early Demise</b> talent close out enemies below 20% health."
+    },
+    {
+      "es": "Desde el 11-12 Power Word: Shield absorbe más en rangos bajos (rangos 1-6 un 30 %, rango 7 un 20 %, rango 8 un 15 %, rango 9 un 7 %; el 10 no cambia). Blizzard anuncia además, para el 15-12, más sanación de Penance (+100 %), Soul Warding con un 60 % de descuento en Power Word: Shield y Power Infusion que también afecta a ese escudo.",
+      "en": "Since 11 December Power Word: Shield absorbs more at low ranks (ranks 1-6 by 30%, rank 7 by 20%, rank 8 by 15%, rank 9 by 7%; rank 10 unchanged). Blizzard also announced for 15 December more Penance healing (+100%), Soul Warding giving a 60% discount on Power Word: Shield, and Power Infusion also applying to that shield."
     }
   ],
   "debiles": [
@@ -1163,7 +1167,10 @@
     }
   ],
   "fuentes": [
-    {"nombre": "Wowhead: Blizzard quiere acabar con la idea de un único mejor equipo (pódcast de Forever, 19-11)", "url": "https://www.wowhead.com/news=383931/blizzard-wants-to-get-rid-of-bis-in-wow-forever"},
+    {
+      "nombre": "Wowhead: Blizzard quiere acabar con la idea de un único mejor equipo (pódcast de Forever, 19-11)",
+      "url": "https://www.wowhead.com/news=383931/blizzard-wants-to-get-rid-of-bis-in-wow-forever"
+    },
     {
       "nombre": "Blizzard: arreglos del 23 de noviembre (Dark Inspiration, Chastise)",
       "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-23-2026/2403040/15"

@@ -1,6 +1,6 @@
 {
   "slug": "warlock",
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-12-12",
   "resumen": {
     "es": "El brujo es el lanzador de hechizos que pelea con un demonio al lado y gasta su propia vida como recurso. En Forever llega muy cambiado: Curse of Agony y Curse of Doom pasan a ser «Banes» (puedes tener a la vez una Bane y una maldición en el mismo objetivo), los demonios escalan con tu equipo y cada rama tiene un talento final nuevo (Wrack, Demonic Pact e Incinerate). Es ideal si te gusta subir solo, aguantar mucho sin descansar y aportar invocaciones y piedras al grupo.",
     "en": "The Warlock is a caster who fights with a demon at their side and spends their own health as a resource. Forever reworks it a lot: Curse of Agony and Curse of Doom are now «Banes» (you can keep one Bane and one Curse on the same target), demons scale with your gear, and every tree has a new capstone (Wrack, Demonic Pact and Incinerate). Pick it if you like leveling solo, rarely stopping to rest, and bringing summons and stones to your group."
@@ -29,6 +29,10 @@
     {
       "es": "Montura gratis a nivel 40 con una misión de clase: te ahorras el oro de la montura.",
       "en": "A free mount at level 40 from a class quest, which saves you the mount gold."
+    },
+    {
+      "es": "Desde el 11-12 Drain Life cura más en rangos bajos: rangos 1-4 un 20 % y rango 5 un 9 % (el 6 no cambia). Es para subir más cómodo; a nivel 60 no cambia.",
+      "en": "Since 11 December Drain Life is stronger at low ranks: ranks 1-4 by 20% and rank 5 by 9% (rank 6 unchanged). It is for easier leveling; nothing changes at level 60."
     }
   ],
   "debiles": [
@@ -1181,7 +1185,10 @@
     }
   ],
   "fuentes": [
-    {"nombre": "Wowhead: Blizzard quiere acabar con la idea de un único mejor equipo (pódcast de Forever, 19-11)", "url": "https://www.wowhead.com/news=383931/blizzard-wants-to-get-rid-of-bis-in-wow-forever"},
+    {
+      "nombre": "Wowhead: Blizzard quiere acabar con la idea de un único mejor equipo (pódcast de Forever, 19-11)",
+      "url": "https://www.wowhead.com/news=383931/blizzard-wants-to-get-rid-of-bis-in-wow-forever"
+    },
     {
       "nombre": "Blizzard: arreglos del 10 de noviembre (Wrack, Soul Siphon, demonios)",
       "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-10-2026/2403040/6"
