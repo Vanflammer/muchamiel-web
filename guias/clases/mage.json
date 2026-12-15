@@ -1,6 +1,6 @@
 {
   "slug": "mage",
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-15",
   "resumen": {
     "es": "El mago es el lanzador de hechizos a distancia por excelencia: mucho daño, control (ovejas, congelaciones, ralentizaciones) y utilidad que nadie más tiene, como comida y agua gratis, teletransportes y portales. En Forever estrena Ice Lance, Frostfire Bolt, un Arcano rehecho alrededor de Arcane Blast y Arcane Wrath, y un sistema propio para descifrar pergaminos. Es para quien disfruta jugando a distancia, controlando la pelea y no le importa morir rápido si se equivoca.",
     "en": "The mage is the classic ranged caster: big damage, crowd control (sheep, freezes, slows) and utility no one else brings, like free food and water, teleports and portals. Forever adds Ice Lance, Frostfire Bolt, an Arcane tree rebuilt around Arcane Blast and Arcane Wrath, and a mage-only system for deciphering scrolls. It suits players who like fighting from range and controlling the fight, and who accept dying fast when they slip up."
@@ -255,8 +255,8 @@
         "niveles": "44-48",
         "puntos": "5/5 Winter's Chill",
         "nota": {
-          "es": "Tus Frostbolt cargan el siguiente Cone of Cold: cada acumulación le suma un 20 % de daño (confirmado el 2-11; antes 5 %). Útil cuando peleas contra varios.",
-          "en": "Your Frostbolts empower your next Cone of Cold: each stack adds 20% damage (confirmed on 2 November; it was 5%). Useful against several enemies."
+          "es": "Tus Frostbolt cargan el siguiente Cone of Cold: cada acumulación le suma un 20 % de daño (confirmado el 2-11; antes 5 %). Útil cuando peleas contra varios. Desde el 14-12, la probabilidad de aplicar Winter's Chill con Frostbolt depende de su tiempo de lanzamiento (1 s con Improved Frostbolt: 40 %; 1,5 s sin él: 50 %), así que da igual el rango que uses.",
+          "en": "Your Frostbolts empower your next Cone of Cold: each stack adds 20% damage (confirmed on 2 November; it was 5%). Useful against several enemies. Since 14 December, Frostbolt's chance to apply Winter's Chill depends on its cast time (1 s with Improved Frostbolt: 40%; 1.5 s without it: 50%), so the rank you cast doesn't matter."
         }
       },
       {
