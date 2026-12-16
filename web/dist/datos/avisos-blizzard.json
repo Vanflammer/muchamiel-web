@@ -2,6 +2,24 @@
  "fuente": "https://us.forums.blizzard.com/en/wow/groups/blizzard-tracker/posts",
  "avisos": [
   {
+   "id": 2452302,
+   "titulo": "WoW: Forever Additional Raid Adjustments - December 16",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302",
+   "autor": "Kaivax",
+   "fecha": "2026-12-16T02:13:28.609Z",
+   "resumen": "Greetings, As many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to progress. We agree, and to put it simply,…",
+   "foro": "Forever"
+  },
+  {
+   "id": 2452142,
+   "titulo": "The WoW Forever Patch 1.60.2 Public Test Realm",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-patch-1602-public-test-realm/2452142",
+   "autor": "Kaivax",
+   "fecha": "2026-12-16T00:04:43.476Z",
+   "resumen": "Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content. To get started testing the PTR, first install its unique client by going to your Battle.net Launcher app, selecting the WoW…",
+   "foro": "Noticias"
+  },
+  {
    "id": 2447984,
    "titulo": "WoW Forever Class Tuning Incoming - December 15",
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
@@ -17,15 +35,6 @@
    "autor": "Kaivax",
    "fecha": "2026-12-12T01:35:54.070Z",
    "resumen": "As soon as players began finishing the encounters in the new raids, we started to see a great deal of feedback on the desirability and usefulness of the loot that was dropping. This caused us to work to see where we can…",
-   "foro": "Forever"
-  },
-  {
-   "id": 2447585,
-   "titulo": "Adjustments to Consumables are Now Live - December 11",
-   "url": "https://us.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-december-11/2447585",
-   "autor": "Kaivax",
-   "fecha": "2026-12-11T22:06:43.435Z",
-   "resumen": "Over the first 48 hours of raids and the adjustments that we made to encounters yesterday, we’ve been keeping a close eye on raid consumable usage and costs. We want preparing for raid night to feel rewarding, and we…",
    "foro": "Forever"
   }
  ]
