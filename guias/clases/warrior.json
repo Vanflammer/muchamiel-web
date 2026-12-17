@@ -1,6 +1,6 @@
 {
   "slug": "warrior",
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-12-17",
   "resumen": {
     "es": "El guerrero es la clase de cuerpo a cuerpo con armadura de placas que vive de la ira: la gana al golpear y al recibir golpes, y la gasta en sus habilidades. En Forever llega con cambios grandes: Victory Rush para curarse tras cada muerte, Tactical Mastery para cambiar de actitud sin perder toda la ira y una rama de Protección que ya sirve para subir de nivel en solitario. Es para quien quiere tanquear o pegar fuerte con armas y no le importa depender de su equipo.",
     "en": "The Warrior is the plate-wearing melee class that runs on Rage: you earn it by hitting and getting hit, then spend it on your abilities. Forever brings big changes: Victory Rush to heal after each kill, Tactical Mastery so stance swaps no longer wipe your Rage, and a Protection tree that now works for solo leveling. Pick it if you want to tank or hit hard with weapons and don't mind leaning on your gear."
@@ -88,8 +88,8 @@
         "en": "Dungeon and raid damage"
       },
       "texto": {
-        "es": "Dos armas, mucho crítico y Flurry para atacar más rápido. Bloodthirst ya no cura: ahora da un 10 % de velocidad de movimiento. Es floja antes del 30, cuando le llegan las piezas clave. En la beta la rehicieron entera el 1 de octubre y el 2-11 volvió a cambiar: Flurry pasa a 3 puntos y ya no pide Death Wish, Bloodthirst ahora sí lo pide, Enrage sube a la fila 3 y llegan Reckless Swings (ira extra a cambio de vida) e Improved Whirlwind.",
-        "en": "Two weapons, lots of crit and Flurry for faster swings. Bloodthirst no longer heals: it now grants 10% movement speed. It's weak before 30, when its key pieces arrive. The tree was rebuilt on 1 October during the beta and changed again on November 2: Flurry is now 3 points and no longer needs Death Wish, Bloodthirst now does, Enrage moves up to row 3, and Reckless Swings (extra Rage for health) and Improved Whirlwind are new."
+        "es": "Dos armas, mucho crítico y Flurry para atacar más rápido. Bloodthirst ya no cura: ahora da un 10 % de velocidad de movimiento. Es floja antes del 30, cuando le llegan las piezas clave. En la beta la rehicieron entera el 1 de octubre y el 2-11 volvió a cambiar: Flurry pasa a 3 puntos y ya no pide Death Wish, Bloodthirst ahora sí lo pide, Enrage sube a la fila 3 y llegan Reckless Swings (ira extra a cambio de vida) e Improved Whirlwind. El 16-12 arreglaron que Enrage no daba el aumento de daño correcto al recibir un golpe crítico.",
+        "en": "Two weapons, lots of crit and Flurry for faster swings. Bloodthirst no longer heals: it now grants 10% movement speed. It's weak before 30, when its key pieces arrive. The tree was rebuilt on 1 October during the beta and changed again on November 2: Flurry is now 3 points and no longer needs Death Wish, Bloodthirst now does, Enrage moves up to row 3, and Reckless Swings (extra Rage for health) and Improved Whirlwind are new. On December 16 they fixed Enrage not granting the correct damage increase when you take a critical hit."
       }
     },
     {
