@@ -5,7 +5,7 @@
     "en": "Cooking"
   },
   "tipo": "secundaria",
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-18",
   "resumen": {
     "es": "Cocinas carne, pescado y huevos para hacer comida con estadísticas. En Forever pesa más que nunca: casi toda la comida da un 5 % más de experiencia por cada enemigo que matas (cifra vista antes del lanzamiento, sin dato oficial) y la Cocina es la base de la acampada, porque monta la hoguera. No ocupa hueco: súbela con cualquier personaje.",
     "en": "You cook meat, fish and eggs into food with stats. In Forever it matters more than ever: most food gives 5% extra XP per kill (a figure seen before launch, not official), and Cooking is the core of camping, since it builds the campfire. It takes no slot: level it on every character."
@@ -210,6 +210,10 @@
     {
       "es": "Si subes Fishing a la vez, casi no gastas nada.",
       "en": "Level Fishing alongside it and you barely spend a coin."
+    },
+    {
+      "es": "Arreglo del 17-12 (Blizzard): Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor y Clam Linguine se venden ahora por 5 platas y ya no se ligan al recogerlas. Además, los enemigos que sueltan comida la sueltan algo menos.",
+      "en": "Hotfix of December 17 (Blizzard): Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor and Clam Linguine now sell for 5 silver and are no longer Bind-on-Pickup. Enemies that drop food also drop it somewhat less often."
     }
   ],
   "pendiente": [

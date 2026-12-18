@@ -5,7 +5,7 @@
     "en": "Herbalism"
   },
   "tipo": "recoleccion",
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-12-18",
   "resumen": {
     "es": "Recoges plantas del mundo y las vendes o las usas. No cuesta dinero: lo da. En Forever además te salen semillas que puedes plantar en tu campamento, y las hierbas también sirven a Primeros auxilios, que ahora hace las pociones de sanación. Ideal para cualquiera que quiera dinero mientras sube.",
     "en": "You pick plants out in the world and sell or use them. It costs nothing and earns gold. In Forever you also find seeds you can grow at your camp, and herbs now feed First Aid too, since it makes the healing potions. Great for anyone who wants gold while leveling."
@@ -233,6 +233,10 @@
     {
       "es": "Monta pronto el invernadero (140): te da hierbas mientras haces otra cosa.",
       "en": "Get the greenhouse (140) early: it grows herbs while you do something else."
+    },
+    {
+      "es": "Arreglo del 17-12 (Blizzard): cada nodo de hierba da ahora el doble de hierbas de media (no vale para las escasas ni las de zona o misión), y las hierbas de nivel alto (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage y Marefoil) tienen un 1-3 % de soltar además 1 Black Lotus. Cuenta con que los precios de las hierbas bajen.",
+      "en": "Hotfix of December 17 (Blizzard): each herb node now gives twice as many herbs on average (not for scarce herbs or zone- and quest-specific ones), and high-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage and Marefoil) have a 1-3% chance to also drop 1 bonus Black Lotus. Expect herb prices to fall."
     }
   ],
   "pendiente": [
