@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-12-20",
   "intro": {
     "es": "En WoW Forever el oro cuesta más que en Classic. Blizzard cerró antes del lanzamiento los atajos de siempre (lo fabricado se vende al vendedor por muy poco, cada criatura se desuella una sola vez y un vendedor pone techo al precio de los materiales más caros) y, desde que salió el juego, ha ido cerrando cada granja que daba demasiado: Bastión Faucenegra, Uldaman, los reinicios de mazmorra. Lo que funciona es lo de toda la vida: recolectar mientras subes, vender en la subasta lo que otros necesitan, los tiempos de espera de las profesiones y no gastar de más. Aquí tienes qué hacer en cada tramo de nivel, qué profesiones dan dinero y qué ya no sirve.",
     "en": "In WoW Forever gold is harder to come by than in Classic. Before launch Blizzard closed the usual shortcuts (crafted goods sell to vendors for very little, each creature can only be skinned once and a vendor caps the price of the most expensive materials), and since launch it has shut down every farm that paid too much: Blackmaw Hold, Uldaman, dungeon resets. What works is the old-fashioned way: gather while leveling, sell on the auction house what others need, use your profession cooldowns and don't overspend. Here's what to do in each level range, which professions make money and what no longer works."
@@ -180,8 +180,8 @@
         {
           "titulo": {"es": "Consumibles para bandas", "en": "Raid consumables"},
           "texto": {
-            "es": "Las primeras bandas abren el 9 de diciembre y ahí se disparan los precios de frascos, elixires, pociones de maná, aceites (<b>Wizard Oil</b>, <b>Mana Oil</b>), piedras de afilar y comida. Prepara materiales antes de esa fecha: es el dinero más seguro del 60.",
-            "en": "The first raids open on 9 December, and that's when flasks, elixirs, mana potions, oils (<b>Wizard Oil</b>, <b>Mana Oil</b>), sharpening stones and food spike in price. Stock up on materials before then: it's the safest money at 60."
+            "es": "Las primeras bandas abrieron el 9 de diciembre y gastan frascos, elixires, pociones de maná, aceites (<b>Wizard Oil</b>, <b>Mana Oil</b>), piedras de afilar y comida. Ojo: el 16 de diciembre Blizzard bajó la dificultad de las bandas porque pedían demasiados consumibles, y está haciendo más fáciles de conseguir algunos materiales. Mira la subasta antes de acumular.",
+            "en": "The first raids opened on 9 December and they use up flasks, elixirs, mana potions, oils (<b>Wizard Oil</b>, <b>Mana Oil</b>), sharpening stones and food. Careful: on 16 December Blizzard made raids easier because they needed too many consumables, and it is making some materials easier to get. Check the auction house before you stock up."
           },
           "estado": "forever"
         },

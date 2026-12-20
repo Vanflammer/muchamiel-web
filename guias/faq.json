@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-12-20",
   "intro": {
     "es": "Las preguntas que más se repiten en el chat, con una respuesta corta y el enlace donde está todo. En el chat de Muchamiel, <code>!faq</code> trae aquí.",
     "en": "The questions that come up most in chat, with a short answer and the link where you'll find everything. In Muchamiel's chat, <code>!faq</code> brings you here."
@@ -50,8 +50,8 @@
             "en": "When do raids open?"
           },
           "r": {
-            "es": "El 9 de diciembre: Cavernas del Túmulo (10 jugadores), Cima Hyjal (20) y la Guarida de Onyxia (40). Blizzard dice que tendrán una sola dificultad, parecida a Naxxramas.",
-            "en": "On December 9: Barrow Deeps (10 players), Hyjal Summit (20) and Onyxia's Lair (40). Blizzard says they'll have a single difficulty, close to Naxxramas."
+            "es": "Ya están abiertas, desde el 9 de diciembre: Cavernas del Túmulo (10 jugadores), Cima Hyjal (20) y la Guarida de Onyxia (40). Tienen una sola dificultad, y Blizzard la bajó bastante en los primeros días porque habían salido demasiado duras.",
+            "en": "They're open now, since December 9: Barrow Deeps (10 players), Hyjal Summit (20) and Onyxia's Lair (40). They have a single difficulty, and Blizzard lowered it a lot in the first days because they had launched too hard."
           },
           "url": "../bandas-forever/"
         },
@@ -289,8 +289,8 @@
             "en": "Are there BiS gear lists?"
           },
           "r": {
-            "es": "Para antes de las bandas, sí: ya se conoce el botín de las mazmorras y hay listas por especialización (Icy Veins, por ejemplo). Las de banda llegarán después del 9 de diciembre. Blizzard, además, quiere que lo mejor cambie según el enemigo y la zona, no una lista fija. Te resumimos lo que más se repite.",
-            "en": "For pre-raid, yes: dungeon loot is known now and there are lists per spec (Icy Veins, for example). Raid lists will come after December 9. Blizzard also wants the best gear to depend on the enemy and the area, not a fixed list. We sum up what shows up most."
+            "es": "Para antes de las bandas, sí: ya se conoce el botín de las mazmorras y hay listas por especialización (Icy Veins, por ejemplo). Las de banda ya están saliendo, pero cambian: Blizzard mejoró ese botín el 14 y el 15 de diciembre. Blizzard, además, quiere que lo mejor cambie según el enemigo y la zona, no una lista fija. Te resumimos lo que más se repite.",
+            "en": "For pre-raid, yes: dungeon loot is known now and there are lists per spec (Icy Veins, for example). Raid lists are coming out now, but they keep changing: Blizzard improved that loot on December 14 and 15. Blizzard also wants the best gear to depend on the enemy and the area, not a fixed list. We sum up what shows up most."
           },
           "url": "../objetos/"
         },
@@ -363,8 +363,8 @@
             "en": "What do I do at level 60?"
           },
           "r": {
-            "es": "Equitación rápida, mazmorras de 60, reputaciones y prepararte para las bandas del 9 de diciembre. Va todo en orden.",
-            "en": "Fast riding, level 60 dungeons, reputations and getting ready for the December 9 raids. It's all in order."
+            "es": "Equitación rápida, mazmorras de 60, reputaciones y las bandas, abiertas desde el 9 de diciembre. Va todo en orden.",
+            "en": "Fast riding, level 60 dungeons, reputations and the raids, open since December 9. It's all in order."
           },
           "url": "../nivel-60/"
         },

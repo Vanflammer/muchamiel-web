@@ -1,6 +1,6 @@
 {
   "slug": "rogue",
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-20",
   "resumen": {
     "es": "El pícaro es el especialista en cuerpo a cuerpo que pega desde las sombras: sigilo, venenos, aturdimientos y mucho daño a un solo objetivo. En Forever gana <b>Shank</b> (un golpe con la mano izquierda que te devuelve energía), <b>Mutilate</b> y <b>Venom</b> (Assassination), puede usar <b>hachas</b> y un único talento, <b>Hack and Slash</b>, sirve para cualquier arma. Es para quien disfruta eligiendo cuándo empieza la pelea y quién la termina.",
     "en": "The rogue is the melee specialist who strikes from the shadows: stealth, poisons, stuns and heavy single-target damage. Forever adds <b>Shank</b> (an off-hand strike that gives Energy back), <b>Mutilate</b> and <b>Venom</b> (Assassination), lets rogues use <b>axes</b>, and a single talent, <b>Hack and Slash</b>, now works with every weapon type. It suits players who like choosing when a fight starts and who ends it."
@@ -766,8 +766,8 @@
   },
   "nivel60": {
     "intro": {
-      "es": "El 2-11 Blizzard reorganizó los tres árboles del pícaro y las builds de la calculadora de la beta ya no se pueden hacer. El árbol ya está en los datos del juego (arreglo del 3-11): Weapon Expertise pide Precision, Mutilate pide Venom y Death Mark pide Preparation, y los tres repartos de 60 de esta guía (15/36/0 Combat, 37/14/0 Assassination y 18/0/33 Subtlety) encajan tal cual. Ese mismo día Blizzard subió el daño de todas las clases y la vida de los enemigos de nivel alto, y no prevé grandes ajustes hasta las bandas (abren el 9 de diciembre). Desde el lanzamiento: Shank ya no quita tus puntos de combo de otros objetivos si no llevas Boot Knife y los venenos ya no pasan de su rango máximo (16-11), Blade Flurry hace que Shank golpee a un segundo objetivo (20-11) y Poised se quita al usar Sap o Distract en sigilo (25-11). Ya hay pícaros a 60 en mazmorras, pero sin bandas no hay registros de daño de banda.",
-      "en": "On November 2 Blizzard reorganized all three rogue trees, so the beta calculator builds can no longer be made. The tree is now in the game data (November 3 hotfix): Weapon Expertise requires Precision, Mutilate requires Venom and Death Mark requires Preparation, and this guide's three level 60 setups (15/36/0 Combat, 37/14/0 Assassination and 18/0/33 Subtlety) fit as they are. The same day Blizzard raised damage for every class and health for high-level enemies, and it doesn't plan big tuning changes until raids open on 9 December. Since launch: Shank no longer wipes your combo points on other targets if you don't have Boot Knife and poisons no longer go past their top rank (November 16), Blade Flurry makes Shank hit a second target (November 20) and Poised is removed when you use Sap or Distract in stealth (November 25). There are level 60 rogues running dungeons, but with no raids there are no raid damage logs."
+      "es": "El 2-11 Blizzard reorganizó los tres árboles del pícaro y las builds de la calculadora de la beta ya no se pueden hacer. El árbol ya está en los datos del juego (arreglo del 3-11): Weapon Expertise pide Precision, Mutilate pide Venom y Death Mark pide Preparation, y los tres repartos de 60 de esta guía (15/36/0 Combat, 37/14/0 Assassination y 18/0/33 Subtlety) encajan tal cual. Ese mismo día Blizzard subió el daño de todas las clases y la vida de los enemigos de nivel alto, y el 4, el 7 y el 15 de diciembre volvió a ajustar varias clases. Desde el lanzamiento: Shank ya no quita tus puntos de combo de otros objetivos si no llevas Boot Knife y los venenos ya no pasan de su rango máximo (16-11), Blade Flurry hace que Shank golpee a un segundo objetivo (20-11) y Poised se quita al usar Sap o Distract en sigilo (25-11). Las bandas abrieron el 9 de diciembre y ya hay registros, pero son de los primeros días, con Blizzard retocando clases y jefes, y esta guía aún no los usa.",
+      "en": "On November 2 Blizzard reorganized all three rogue trees, so the beta calculator builds can no longer be made. The tree is now in the game data (November 3 hotfix): Weapon Expertise requires Precision, Mutilate requires Venom and Death Mark requires Preparation, and this guide's three level 60 setups (15/36/0 Combat, 37/14/0 Assassination and 18/0/33 Subtlety) fit as they are. The same day Blizzard raised damage for every class and health for high-level enemies, and it tuned several classes again on 4, 7 and 15 December. Since launch: Shank no longer wipes your combo points on other targets if you don't have Boot Knife and poisons no longer go past their top rank (November 16), Blade Flurry makes Shank hit a second target (November 20) and Poised is removed when you use Sap or Distract in stealth (November 25). Raids opened on 9 December and there are logs now, but they come from the first days, with Blizzard still changing classes and bosses, and this guide doesn't use them yet."
     },
     "ramas": [
       {
@@ -935,8 +935,8 @@
       }
     ],
     "equipo": {
-      "es": "No hay lista única de mejor equipo: las mazmorras tienen botín renovado, el de banda sigue oculto hasta el 9 de diciembre y Blizzard dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). Desde el 20-11 el bonus de 3 piezas de Stormshroud es más flojo (3 % por golpe y 18 de energía), pero el patrón de los pantalones Stormshroud vuelve a venderse (arreglo del 8-12) a Leonard Porter (Alianza) y Werg Thickblade (Horda). Busca cuero con Agility, golpe y crítico. Combat puede usar cualquier arma (espadas y hachas son lo más seguro); Assassination necesita dos dagas; Subtlety, daga en la principal para Ambush y Backstab.",
-      "en": "There is no single best-gear list: dungeons have reworked loot, raid loot stays hidden until 9 December and Blizzard says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). Since 20 November the Stormshroud 3-piece bonus is weaker (3% per hit and 18 energy), but the Stormshroud Pants pattern is on sale again (8 December fix) from Leonard Porter (Alliance) and Werg Thickblade (Horde). Look for leather with Agility, hit and crit. Combat can use any weapon (swords and axes are the safest bet); Assassination needs two daggers; Subtlety wants a main-hand dagger for Ambush and Backstab."
+      "es": "No hay lista única de mejor equipo: las mazmorras tienen botín renovado, el de banda ya se va conociendo (Blizzard lo mejoró el 14 y el 15 de diciembre) y Blizzard dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). Desde el 20-11 el bonus de 3 piezas de Stormshroud es más flojo (3 % por golpe y 18 de energía), pero el patrón de los pantalones Stormshroud vuelve a venderse (arreglo del 8-12) a Leonard Porter (Alianza) y Werg Thickblade (Horda). Busca cuero con Agility, golpe y crítico. Combat puede usar cualquier arma (espadas y hachas son lo más seguro); Assassination necesita dos dagas; Subtlety, daga en la principal para Ambush y Backstab.",
+      "en": "There is no single best-gear list: dungeons have reworked loot, raid loot is now being discovered (Blizzard improved it on 14 and 15 December) and Blizzard says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). Since 20 November the Stormshroud 3-piece bonus is weaker (3% per hit and 18 energy), but the Stormshroud Pants pattern is on sale again (8 December fix) from Leonard Porter (Alliance) and Werg Thickblade (Horde). Look for leather with Agility, hit and crit. Combat can use any weapon (swords and axes are the safest bet); Assassination needs two daggers; Subtlety wants a main-hand dagger for Ambush and Backstab."
     }
   },
   "pvp": [
@@ -1188,12 +1188,12 @@
       "en": "Hit cap and exact stat priority at level 60: Blizzard gives no numbers and guides use their own maths."
     },
     {
-      "es": "Equipo de banda: oculto hasta el 9-12-2026; los bonus de los conjuntos de tier fabricados son provisionales.",
-      "en": "Raid gear: hidden until 9 Dec 2026; the crafted tier set bonuses are placeholders."
+      "es": "Equipo de banda: el botín ya se va conociendo y Blizzard lo mejoró el 14 y el 15 de diciembre, pero esta guía aún no trae una lista de banda.",
+      "en": "Raid gear: loot is now being discovered and Blizzard improved it on 14 and 15 December, but this guide doesn't have a raid list yet."
     },
     {
-      "es": "Qué rama da más daño en banda: hay que esperar a los primeros registros, a partir del 9-12.",
-      "en": "Which tree deals the most raid damage: we need the first logs, from 9 December."
+      "es": "Qué rama da más daño en banda: los registros son de los primeros días y aún no los hemos pasado a la guía.",
+      "en": "Which tree deals the most raid damage: logs only cover the first days and we haven't brought them into the guide yet."
     },
     {
       "es": "Si Shank da puntos de combo por sí solo sin Boot Knife: ni la nota de Blizzard ni el texto del hechizo lo dicen.",

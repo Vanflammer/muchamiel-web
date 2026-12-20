@@ -5,7 +5,7 @@
     "en": "Herbalism"
   },
   "tipo": "recoleccion",
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-20",
   "resumen": {
     "es": "Recoges plantas del mundo y las vendes o las usas. No cuesta dinero: lo da. En Forever además te salen semillas que puedes plantar en tu campamento, y las hierbas también sirven a Primeros auxilios, que ahora hace las pociones de sanación. Ideal para cualquiera que quiera dinero mientras sube.",
     "en": "You pick plants out in the world and sell or use them. It costs nothing and earns gold. In Forever you also find seeds you can grow at your camp, and herbs now feed First Aid too, since it makes the healing potions. Great for anyone who wants gold while leveling."
@@ -201,8 +201,8 @@
       "en": "Peacebloom, Briarthorn, Bruiseweed, Sungrass and Golden Sansam: they make First Aid's healing potions, so everyone wants them now."
     },
     {
-      "es": "Dreamfoil, Mountain Silversage, Plaguebloom y Black Lotus: frascos y elixires de banda. Las bandas abren el 9 de diciembre.",
-      "en": "Dreamfoil, Mountain Silversage, Plaguebloom and Black Lotus: raid flasks and elixirs. Raids open on December 9."
+      "es": "Dreamfoil, Mountain Silversage, Plaguebloom y Black Lotus: frascos y elixires de banda. Las bandas ya están abiertas (desde el 9 de diciembre).",
+      "en": "Dreamfoil, Mountain Silversage, Plaguebloom and Black Lotus: raid flasks and elixirs. Raids are open now (since December 9)."
     },
     {
       "es": "Las semillas y las hierbas escasas (Frilled Lichen, Rosecap): las piden recetas nuevas de Alquimia y Encantamiento.",

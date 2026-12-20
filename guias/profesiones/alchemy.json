@@ -5,7 +5,7 @@
     "en": "Alchemy"
   },
   "tipo": "fabricacion",
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-20",
   "resumen": {
     "es": "Pociones de maná, elixires, aceites y, a nivel alto, frascos y transmutaciones. En Forever ya no hace las pociones de sanación normales: pasan a First Aid. A cambio gana decenas de recetas nuevas (elixires de 30 minutos, pociones arrojadizas, pociones de estadísticas cortas). Es la profesión de las bandas: tus frascos y elixires no dependen de nadie.",
     "en": "Mana potions, elixirs, oils and, at high skill, flasks and transmutes. In Forever it no longer makes the regular healing potions: those moved to First Aid. In exchange it gets dozens of new recipes (30-minute elixirs, thrown potions, short stat potions). It is the raiding profession: your own flasks and elixirs, no middleman."
@@ -256,8 +256,8 @@
       "en": "Mana potions of every rank: healers and casters always buy them."
     },
     {
-      "es": "Elixires para bandas, incluidos los nuevos de Favor (Mageblood, Cleric's, Elixir of the Grizzly) y los clásicos (Mongoose, Sages, Brute Force). Las bandas abren el 9 de diciembre: ahí se disparan los precios.",
-      "en": "Raid elixirs, including the new Favor ones (Mageblood, Cleric's, Elixir of the Grizzly) and the classics (Mongoose, Sages, Brute Force). Raids open on 9 December: that is when prices jump."
+      "es": "Elixires para bandas, incluidos los nuevos de Favor (Mageblood, Cleric's, Elixir of the Grizzly) y los clásicos (Mongoose, Sages, Brute Force). Las bandas ya están abiertas (desde el 9 de diciembre).",
+      "en": "Raid elixirs, including the new Favor ones (Mageblood, Cleric's, Elixir of the Grizzly) and the classics (Mongoose, Sages, Brute Force). Raids are open now (since 9 December)."
     },
     {
       "es": "Pociones de protección (Greater Fire, Shadow, Nature…): imprescindibles en ciertos jefes de banda.",

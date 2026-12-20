@@ -1,6 +1,6 @@
 {
   "slug": "druid",
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-12-20",
   "resumen": {
     "es": "El druida es la clase que cambia de forma: lanza hechizos como lechúcico, pega como gato, aguanta golpes como oso y cura con efectos de curación en el tiempo. En Forever recibe mucho: Omen of Clarity y Nature's Grasp pasan a ser de base, las formas aprovechan el arma y los consumibles, y llegan Primal Bite, Lacerate, Shifting Power, Wild Growth y Revive. El 2-11 Blizzard confirmó en su nota los árboles nuevos de Feral y Restoration (desaparece Berserk; llegan Bloom y Predatory Discipline), añadió la pasiva Poised al 32 y subió bastante el daño del gato y de Starfire. Es para quien quiere hacer de todo con un solo personaje y no le importa tener muchos botones.",
     "en": "The druid is the shapeshifting class: it casts as a Moonkin, fights as a cat, tanks as a bear and heals with heal-over-time effects. Forever gives it a lot: Omen of Clarity and Nature's Grasp become baseline, forms now benefit from your weapon and consumables, and you get Primal Bite, Lacerate, Shifting Power, Wild Growth and Revive. On 2 November Blizzard's notes confirmed the new Feral and Restoration trees (Berserk is gone; Bloom and Predatory Discipline are in), added the Poised passive at 32 and gave the cat and Starfire a solid damage boost. It suits players who want to do everything with one character and don't mind lots of buttons."
@@ -45,8 +45,8 @@
       "en": "Balance levels slower than Feral, and Restoration barely kills anything alone."
     },
     {
-      "es": "El botín de banda de Forever sigue oculto hasta el 9-12, así que las prioridades finales pueden cambiar.",
-      "en": "Forever's raid loot stays hidden until 9 December, so the final stat priorities may change."
+      "es": "El botín de banda de Forever es muy reciente (Blizzard lo mejoró el 14 y el 15 de diciembre), así que las prioridades finales pueden cambiar.",
+      "en": "Forever's raid loot is very new (Blizzard improved it on 14 and 15 December), so the final stat priorities may change."
     },
     {
       "es": "Tiene cuatro papeles, pero la doble especialización solo guarda dos. Elige cuáles: para el tercero tendrás que pagar el cambio de talentos en el entrenador.",
@@ -727,8 +727,8 @@
   },
   "nivel60": {
     "intro": {
-      "es": "Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida, y Blizzard no prevé grandes ajustes hasta que abran las bandas en diciembre. Su nota de ese día confirmó los árboles nuevos de Feral y Restoration que llegaron el 30-10: desaparecen Berserk, Improved Shifting Power y Gift of the Earthmother, Furor y Heart of the Wild cambian de árbol, Reflection sube a la fila 2 (y Subtlety baja a la 3), y Primal Bite y Shifting Power bajan a la fila 7. El 25-11 cambió también Balance: Starlight Wrath, Moon and Stars, Improved Starfire de 2 puntos, Dreamstate en lugar de Moonfury y Moonkin Form con un 10 % más de daño Arcano y de Naturaleza. Las rutas de subida de esta guía acaban en repartos de 60 hechos con los árboles actuales: 7/34/10 gato, 0/43/8 oso, 33/0/18 Balance y 11/0/40 Restoration. Ya hay muchos druidas a 60 en mazmorras, pero hasta que abran las bandas el 9-12-2026 no hay registros de daño de banda: lo de abajo son prioridades, no builds cerradas.",
-      "en": "Since 2 November every class deals more damage and high-level enemies have more health, and Blizzard doesn't plan big tuning changes until raids open in December. That day's notes confirmed the new Feral and Restoration trees that arrived on 30 October: Berserk, Improved Shifting Power and Gift of the Earthmother are gone, Furor and Heart of the Wild swap trees, Reflection moves up to row 2 (and Subtlety down to row 3), and Primal Bite and Shifting Power drop to row 7. Balance changed too on 25 November: Starlight Wrath, Moon and Stars, a 2-point Improved Starfire, Dreamstate in place of Moonfury and Moonkin Form with 10% more Arcane and Nature damage. This guide's leveling routes end in level 60 builds made on the current trees: 7/34/10 cat, 0/43/8 bear, 33/0/18 Balance and 11/0/40 Restoration. Plenty of druids are already 60 and running dungeons, but there are no raid damage logs until raids open on 9 December 2026: what follows are priorities, not final builds."
+      "es": "Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida, y Blizzard volvió a ajustar varias clases el 4, el 7 y el 15 de diciembre. La nota del 2-11 confirmó los árboles nuevos de Feral y Restoration que llegaron el 30-10: desaparecen Berserk, Improved Shifting Power y Gift of the Earthmother, Furor y Heart of the Wild cambian de árbol, Reflection sube a la fila 2 (y Subtlety baja a la 3), y Primal Bite y Shifting Power bajan a la fila 7. El 25-11 cambió también Balance: Starlight Wrath, Moon and Stars, Improved Starfire de 2 puntos, Dreamstate en lugar de Moonfury y Moonkin Form con un 10 % más de daño Arcano y de Naturaleza. Las rutas de subida de esta guía acaban en repartos de 60 hechos con los árboles actuales: 7/34/10 gato, 0/43/8 oso, 33/0/18 Balance y 11/0/40 Restoration. Las bandas abrieron el 9 de diciembre y ya hay registros, pero son de los primeros días, con Blizzard retocando clases y jefes, y esta guía aún no los usa: lo de abajo son prioridades, no builds cerradas.",
+      "en": "Since 2 November every class deals more damage and high-level enemies have more health, and Blizzard tuned several classes again on 4, 7 and 15 December. The 2 November notes confirmed the new Feral and Restoration trees that arrived on 30 October: Berserk, Improved Shifting Power and Gift of the Earthmother are gone, Furor and Heart of the Wild swap trees, Reflection moves up to row 2 (and Subtlety down to row 3), and Primal Bite and Shifting Power drop to row 7. Balance changed too on 25 November: Starlight Wrath, Moon and Stars, a 2-point Improved Starfire, Dreamstate in place of Moonfury and Moonkin Form with 10% more Arcane and Nature damage. This guide's leveling routes end in level 60 builds made on the current trees: 7/34/10 cat, 0/43/8 bear, 33/0/18 Balance and 11/0/40 Restoration. Raids opened on 9 December and there are logs now, but they come from the first days, with Blizzard still changing classes and bosses, and this guide doesn't use them yet: what follows are priorities, not final builds."
     },
     "ramas": [
       {
@@ -975,8 +975,8 @@
       }
     ],
     "equipo": {
-      "es": "El botín de banda sigue oculto hasta que abran el 9-12-2026, y Blizzard no quiere una lista única de mejores piezas: dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). Las piezas de tier fabricadas de la primera fase ya enseñan sus estadísticas, pero los bonus de conjunto son provisionales. Lleva cuero (la tela casi nunca trae lo que necesitas) e ídolos en la ranura de reliquia. Para Feral, busca un buen arma de dos manos: en Forever su daño cuenta en forma. Para subir sirven el Wolfshead Helm (Peletería), el Manual Crowd Pummeler (Gnomeregan) y el conjunto Embrace of the Viper (Cuevas de los Lamentos). Balance y Restoration buscan maza de una mano o daga con objeto de mano izquierda, o un bastón con buenas estadísticas.",
-      "en": "Raid loot stays hidden until raids open on 9 December 2026, and Blizzard doesn't want a single best-in-slot list: it says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). The crafted tier pieces of the first phase already show their stats, but the set bonuses are placeholders. Wear leather (cloth rarely has the right stats) and use idols in the relic slot. For Feral, look for a strong two-hander: in Forever its damage counts in form. For leveling, the Wolfshead Helm (Leatherworking), the Manual Crowd Pummeler (Gnomeregan) and the Embrace of the Viper set (Wailing Caverns) are good. Balance and Restoration want a one-hand mace or dagger with an off-hand item, or a staff with good stats."
+      "es": "El botín de banda ya se va conociendo (Blizzard lo mejoró el 14 y el 15 de diciembre), y Blizzard no quiere una lista única de mejores piezas: dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). Lleva cuero (la tela casi nunca trae lo que necesitas) e ídolos en la ranura de reliquia. Para Feral, busca un buen arma de dos manos: en Forever su daño cuenta en forma. Para subir sirven el Wolfshead Helm (Peletería), el Manual Crowd Pummeler (Gnomeregan) y el conjunto Embrace of the Viper (Cuevas de los Lamentos). Balance y Restoration buscan maza de una mano o daga con objeto de mano izquierda, o un bastón con buenas estadísticas.",
+      "en": "Raid loot is now being discovered (Blizzard improved it on 14 and 15 December), and Blizzard doesn't want a single best-in-slot list: it says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). Wear leather (cloth rarely has the right stats) and use idols in the relic slot. For Feral, look for a strong two-hander: in Forever its damage counts in form. For leveling, the Wolfshead Helm (Leatherworking), the Manual Crowd Pummeler (Gnomeregan) and the Embrace of the Viper set (Wailing Caverns) are good. Balance and Restoration want a one-hand mace or dagger with an off-hand item, or a staff with good stats."
     },
     "sin_builds_beta": true
   },
@@ -1219,8 +1219,8 @@
   ],
   "pendiente": [
     {
-      "es": "Equipo de banda: el botín sigue oculto hasta el 9-12-2026 y los bonus de los conjuntos de tier son provisionales.",
-      "en": "Raid gear: loot stays hidden until 9 December 2026 and the tier set bonuses are placeholders."
+      "es": "Equipo de banda: el botín ya se va conociendo y Blizzard lo mejoró el 14 y el 15 de diciembre, pero esta guía aún no trae una lista de banda.",
+      "en": "Raid gear: loot is now being discovered and Blizzard improved it on 14 and 15 December, but this guide doesn't have a raid list yet."
     },
     {
       "es": "Los topes de golpe de Forever (Blizzard no los ha dado; las guías usan cálculos propios) y cuánto valen exactamente Expertise y la celeridad.",

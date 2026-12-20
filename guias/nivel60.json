@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-20",
   "intro": {
-    "es": "En WoW Forever el tope es 60 y no va a subir, así que todo lo que hagas al llegar cuenta para siempre. Las bandas abren el 9 de diciembre: <b>Cavernas del Túmulo</b> (10 jugadores), <b>Cima Hyjal</b> (20) y <b>Guarida de Onyxia</b> (40). Tienes unas semanas para montar a caballo rápido, sacar las llaves, hacer las mazmorras de 60 y empezar la cadena de Onyxia. Cada punto lleva su estado: <b>forever</b> = anunciado por Blizzard o comprobado en el juego; <b>beta</b> = visto en la beta y sin cambios conocidos; <b>classic</b> = así era en WoW Classic y en Forever nadie ha publicado lo contrario.",
-    "en": "In WoW Forever the level cap is 60 and it is staying there, so everything you do once you ding counts for good. Raids open on December 9: <b>Barrow Deeps</b> (10 players), <b>Hyjal Summit</b> (20) and <b>Onyxia's Lair</b> (40). That gives you a few weeks to get your fast mount, collect your keys, run the level 60 dungeons and start the Onyxia chain. Each point has a status: <b>forever</b> = announced by Blizzard or checked in the game; <b>beta</b> = seen in the beta, no known changes; <b>classic</b> = how it worked in WoW Classic, and nobody has published otherwise for Forever."
+    "es": "En WoW Forever el tope es 60 y no va a subir, así que todo lo que hagas al llegar cuenta para siempre. Las bandas abrieron el 9 de diciembre: <b>Cavernas del Túmulo</b> (10 jugadores), <b>Cima Hyjal</b> (20) y <b>Guarida de Onyxia</b> (40). Antes de entrar te conviene montar a caballo rápido, sacar las llaves, hacer las mazmorras de 60 y empezar la cadena de Onyxia. Cada punto lleva su estado: <b>forever</b> = anunciado por Blizzard o comprobado en el juego; <b>beta</b> = visto en la beta y sin cambios conocidos; <b>classic</b> = así era en WoW Classic y en Forever nadie ha publicado lo contrario.",
+    "en": "In WoW Forever the level cap is 60 and it is staying there, so everything you do once you ding counts for good. Raids opened on December 9: <b>Barrow Deeps</b> (10 players), <b>Hyjal Summit</b> (20) and <b>Onyxia's Lair</b> (40). Before you go in, get your fast mount, collect your keys, run the level 60 dungeons and start the Onyxia chain. Each point has a status: <b>forever</b> = announced by Blizzard or checked in the game; <b>beta</b> = seen in the beta, no known changes; <b>classic</b> = how it worked in WoW Classic, and nobody has published otherwise for Forever."
   },
   "pasos": [
     {
@@ -46,7 +46,7 @@
       "estado": "classic"
     },
     {
-      "titulo": {"es": "6. Conoce Monte Hyjal antes del 9-12", "en": "6. Learn Mount Hyjal before Dec 9"},
+      "titulo": {"es": "6. Conoce Monte Hyjal antes de las bandas", "en": "6. Learn Mount Hyjal before raiding"},
       "texto": {
         "es": "Monte Hyjal es la zona nueva de nivel 60 de Forever, en disputa (se puede pelear con la otra facción). Se llega desde Cuna del Invierno, hacia el este por Darkwhisper Gorge. Allí están las dos bandas nuevas: Cima Hyjal arriba, junto a Nordrassil, y las Cavernas del Túmulo debajo, con entradas desde Hyjal, desde Cuna del Invierno y desde el Bastión Faucenegra. Ve a verla antes del día de las bandas para no perder tiempo buscando la puerta.",
         "en": "Mount Hyjal is Forever's new level 60 zone, and it's contested (you can fight the other faction there). You reach it from Winterspring, heading east through Darkwhisper Gorge. Both new raids are there: Hyjal Summit up top, next to Nordrassil, and Barrow Deeps underneath, with entrances from Hyjal, Winterspring and Blackmaw Hold. Scout it before raid day so you're not hunting for the door."
@@ -78,10 +78,10 @@
       "estado": "forever"
     },
     {
-      "titulo": {"es": "10. Prepara el grupo para el 9 de diciembre", "en": "10. Get your group ready for December 9"},
+      "titulo": {"es": "10. Prepara el grupo para las bandas", "en": "10. Get your group ready for raids"},
       "texto": {
-        "es": "Para entrar en las bandas hay que ser nivel 60. Blizzard dice que tendrán una sola dificultad, parecida a Naxxramas, y que una hermandad media tardará dos o tres semanas en completar cada una. Los tamaños son fijos (10, 20 y 40), sin modo flexible ni dificultades heroica o mítica, y las tres reinician cada semana. Monta el grupo de 10 para las Cavernas antes que nada: es la banda más fácil de llenar con amigos.",
-        "en": "You need to be level 60 to enter the raids. Blizzard says they'll have a single difficulty, close to Naxxramas, and that an average guild will need two or three weeks to clear each one. Sizes are fixed (10, 20 and 40), with no flexible mode and no heroic or mythic difficulty, and all three reset weekly. Put your 10-player group for Barrow Deeps together first: it's the easiest raid to fill with friends."
+        "es": "Para entrar en las bandas hay que ser nivel 60. Tienen una sola dificultad. Salieron más duras de lo que Blizzard quería, y el 10, el 15 y el 16 de diciembre bajó la vida y el daño de casi todos los jefes: ahora se llevan mucho mejor. Los tamaños son fijos (10, 20 y 40), sin modo flexible ni dificultades heroica o mítica, y las tres reinician cada semana. Monta el grupo de 10 para las Cavernas antes que nada: es la banda más fácil de llenar con amigos.",
+        "en": "You need to be level 60 to enter the raids. They have a single difficulty. They launched harder than Blizzard wanted, and on December 10, 15 and 16 it cut the health and damage of almost every boss: they're much more manageable now. Sizes are fixed (10, 20 and 40), with no flexible mode and no heroic or mythic difficulty, and all three reset weekly. Put your 10-player group for Barrow Deeps together first: it's the easiest raid to fill with friends."
       },
       "estado": "forever"
     }
@@ -147,7 +147,7 @@
   "accesos": [
     {
       "banda": {"es": "Todas las bandas", "en": "All raids"},
-      "requisito": {"es": "Nivel 60. Abren el 9 de diciembre de 2026, con tamaño fijo y reinicio semanal.", "en": "Level 60. They open on December 9, 2026, with fixed sizes and a weekly reset."},
+      "requisito": {"es": "Nivel 60. Abiertas desde el 9 de diciembre de 2026, con tamaño fijo y reinicio semanal.", "en": "Level 60. Open since December 9, 2026, with fixed sizes and a weekly reset."},
       "estado": "forever"
     },
     {
@@ -162,12 +162,12 @@
     },
     {
       "banda": {"es": "Cavernas del Túmulo (10, bajo Monte Hyjal)", "en": "Barrow Deeps (10, under Mount Hyjal)"},
-      "requisito": {"es": "Sin cadena de acceso. Entradas desde Monte Hyjal, Cuna del Invierno y el Bastión Faucenegra. Los desarrolladores han dejado caer que habrá algún paso extra para vivirla entera, sin detallar.", "en": "No attunement chain. Entrances from Mount Hyjal, Winterspring and Blackmaw Hold. The developers hinted there will be some extra steps to get the full experience, without details."},
+      "requisito": {"es": "Sin cadena de acceso. Entradas desde Monte Hyjal, Cuna del Invierno y el Bastión Faucenegra. La puerta de los últimos jefes pide reputación con The Watchers, así que no se completa en la primera semana.", "en": "No attunement chain. Entrances from Mount Hyjal, Winterspring and Blackmaw Hold. The door to the last bosses needs reputation with The Watchers, so you can't finish it in your first week."},
       "estado": "forever"
     },
     {
       "banda": {"es": "Cima Hyjal (20, Monte Hyjal)", "en": "Hyjal Summit (20, Mount Hyjal)"},
-      "requisito": {"es": "Sin cadena de acceso. En la cumbre, junto a Nordrassil: primero un guardián antiguo y luego varios caminos a elegir. Igual que en las Cavernas, puede haber pasos extra opcionales.", "en": "No attunement chain. At the summit, next to Nordrassil: an ancient guardian first, then several paths to choose from. As with Barrow Deeps, there may be optional extra steps."},
+      "requisito": {"es": "Sin cadena de acceso. En la cumbre, junto a Nordrassil: primero un guardián antiguo y luego varios caminos a elegir. Puede haber pasos extra opcionales.", "en": "No attunement chain. At the summit, next to Nordrassil: an ancient guardian first, then several paths to choose from. There may be optional extra steps."},
       "estado": "forever"
     }
   ],
@@ -181,7 +181,7 @@
     {"es": "Para el Legado, el reto de completar todas las mazmorras cuenta cada ala por separado (La Masacre Este, Oeste y Norte; las dos de Stratholme; Cumbre Inferior y Superior).", "en": "For Legacy, the challenge to clear every dungeon counts each wing separately (Dire Maul East, West and North; both Stratholme sides; Lower and Upper Spire)."}
   ],
   "pendiente": [
-    {"es": "Cuáles son los «pasos extra» de las Cavernas del Túmulo y Cima Hyjal.", "en": "What the \"extra steps\" for the Barrow Deeps and Hyjal Summit are."},
+    {"es": "Si Cima Hyjal tiene «pasos extra» opcionales, como insinuaron los desarrolladores.", "en": "Whether Hyjal Summit has optional \"extra steps\", as the developers hinted."},
     {"es": "El tamaño de grupo de la Cumbre de Roca Negra Superior y si el Tier 0 cae igual que en Classic. El Dungeon Set 2 (Tier 0.5) sí existe: se consigue con su cadena de misiones y sale en las listas de antes de las bandas.", "en": "Upper Blackrock Spire's group size and whether Tier 0 drops as in Classic. Dungeon Set 2 (Tier 0.5) does exist: it comes from its quest chain and shows up on pre-raid lists."},
     {"es": "Qué venden en Forever la Argent Dawn, la Thorium Brotherhood y el Kirin Tor a nivel 60, y todo lo que da Guardians of Hyjal.", "en": "What the Argent Dawn, Thorium Brotherhood and Kirin Tor sell at level 60 in Forever, and everything Guardians of Hyjal offers."},
     {"es": "Qué banda clásica vuelve renovada en verano de 2027 (de eso depende que sirvan los Hydraxian Waterlords).", "en": "Which classic raid returns revamped in summer 2027 (that decides whether the Hydraxian Waterlords matter)."}

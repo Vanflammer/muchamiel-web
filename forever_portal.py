@@ -33,10 +33,11 @@ def nav_forever(actual):
 
 # ---------- Lanzamiento ----------
 FECHAS = [
-    ('23 oct, 19:00', 'Se cierra la beta, con 24 horas de fiesta de despedida (en México, a las 11:00; en Chile y Argentina, a las 14:00). Lo que hayas subido en la beta no pasa al juego: todos empiezan de nivel 1. <a href="../fin-beta/">La fiesta</a>.'),
-    ('27 oct – 3 nov', 'Reserva de nombres: abre el 27 a las 18:00 (en América, a las 14:00 en México y a las 17:00 en Chile y Argentina). Hasta 3 personajes por cuenta, por orden de llegada. Solo con el pack Heroico, Épico o la Colección. <a href="../reserva-nombres/">Cómo se hace</a>.'),
+    ('23 oct, 19:00', 'Se cerró la beta, con 24 horas de fiesta de despedida (en México, a las 11:00; en Chile y Argentina, a las 14:00). Lo que hayas subido en la beta no pasa al juego: todos empiezan de nivel 1. <a href="../fin-beta/">La fiesta</a>.'),
+    ('27 oct – 3 nov', 'Reserva de nombres: abrió el 27 a las 18:00 (en América, a las 14:00 en México y a las 17:00 en Chile y Argentina). Hasta 3 personajes por cuenta, por orden de llegada. Solo con el pack Heroico, Épico o la Colección. <a href="../reserva-nombres/">Cómo se hace</a>.'),
     ('5 nov, 00:00', '<strong>Lanzamiento</strong> (en México, el 4 a las 17:00; en Chile y Argentina, el 4 a las 20:00). Nivel 60 desde el primer día.'),
-    ('9 dic', 'Primeras bandas: Cavernas del Túmulo (10 jugadores), Cima Hyjal (20) y Guarida de Onyxia (40). <a href="../bandas-forever/">Las bandas y cómo entrar en Onyxia</a>.'),
+    ('9 dic', 'Primeras bandas, ya abiertas: Cavernas del Túmulo (10 jugadores), Cima Hyjal (20) y Guarida de Onyxia (40). <a href="../bandas-forever/">Las bandas y cómo entrar en Onyxia</a>.'),
+    ('5 feb 2027, 00:00', 'Reinos <strong>Hardcore</strong>: una sola vida, sin resurrección (en México, el 4 a las 17:00; en Chile y Argentina, el 4 a las 20:00). Ya se pueden probar en el PTR. <a href="../avisos-lanzamiento/">Las reglas</a>.'),
     ('Primavera 2027', 'Dos bandas nuevas (10 y 20), dos mazmorras y una misión legendaria.'),
     ('Verano 2027', 'Una banda clásica renovada, otra nueva, dos mazmorras más y una actualización de profesiones.'),
 ]
@@ -51,7 +52,7 @@ NOVEDADES = [
     ('inv_misc_map_01', 'Zonas nuevas', 'Riverglades (35-45), Shen\'dralas, el Monte Hyjal renovado a nivel 60 y Dalaran de vuelta en Alterac. Más de 1.000 misiones nuevas.'),
     ('spell_fire_fire', 'Acampada', 'Hogueras para descansar, cocinar y montar puestos de profesión en mitad de la zona.'),
     ('inv_misc_book_09', 'Legacy', 'Progreso de cuenta: ventajas que comparten todos tus personajes. Te lo contamos en su página.'),
-    ('inv_misc_gear_08', 'Sin reinos', 'Eliges conjunto de reglas (Normal, JcJ o Rol; Hardcore más adelante) y el juego reparte en capas. Facciones separadas como siempre.'),
+    ('inv_misc_gear_08', 'Sin reinos', 'Eliges conjunto de reglas (Normal, JcJ o Rol; Hardcore, desde el 5 de febrero) y el juego reparte en capas. Facciones separadas como siempre.'),
     ('inv_misc_coin_01', 'Mano dura con el oro', 'Comprar oro también se castiga (en la beta ya han cerrado unas 3.700 cuentas, y a los sospechosos se les bloquea un tiempo el comercio, el correo y la subasta), el juego avisa al comerciar oro con desconocidos y las bandas por subasta de oro (GDKP) están prohibidas. Sin ficha de WoW ni subidas de nivel.'),
     ('inv_misc_note_01', 'Nombre y apellido', 'Tu personaje lleva nombre y apellido obligatorio, únicos en toda Europa. En las reglas JcJ, una sola facción por cuenta.'),
     ('inv_misc_bag_10', 'Banco y buscador de grupo', 'El banco pasa a 48 casillas y hay banco de hermandad. El buscador de grupo filtra por idioma y por estilo (aprendiendo, relajado o competitivo), pero no teletransporta.'),
@@ -327,7 +328,7 @@ def mazmorras():
 # Lo general de cada profesión es como en Classic; lo propio de Forever sale de research/forever-subir-nivel.md (beta, puede cambiar).
 POR_QUE = [
     ('inv_misc_coin_01', 'Dinero de verdad', 'En Forever lo caro es la equitación: 100 de oro a nivel 40 y 1.000 a nivel 60. Recolectar mientras subes y vender en la subasta es la forma más directa de pagarla sin farmear.'),
-    ('trade_alchemy', 'Bandas y PvP', 'Las primeras bandas abren el 9 de diciembre. Frascos, pociones, encantamientos, bombas y comida marcan la diferencia, y quien los fabrica no depende de nadie.'),
+    ('trade_alchemy', 'Bandas y PvP', 'Las primeras bandas están abiertas desde el 9 de diciembre. Frascos, pociones, encantamientos, bombas y comida marcan la diferencia, y quien los fabrica no depende de nadie.'),
     ('spell_fire_fire', 'La acampada', 'Cada profesión tiene tres objetos de campamento: el primero se aprende con 20 de habilidad (la hoguera básica de Cocina, con 1) y los mejores salen de planos que sueltan los jefes de mazmorra. Junto a la hoguera dan beneficios de una hora.'),
     ('inv_misc_book_09', 'Legacy', '18 de los 65 puntos de Legacy salen de las profesiones (150, 225 y 300 en las seis de fabricación), y tienen un árbol entero de ventajas para toda la cuenta.'),
     ('inv_misc_bag_10', 'Recompensas propias', 'Vuelven los Waylaid Supplies: cajas de encargo que dan experiencia, dinero y premios. Y al llegar a 300 te llevas un título para toda la cuenta.'),

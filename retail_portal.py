@@ -34,10 +34,10 @@ PUERTA = ('<div class="r-puerta"><p class="eyebrow">¿SIN NADA QUE HACER HASTA E
           '<a class="btn ghost" href="{base}#empieza">Empieza en Forever</a></div></div>')
 
 ESTADO = [('spell_shadow_shadowfury', 'Expansión', 'Midnight (salió el 2 de marzo de 2026)'), ('achievement_level_90', 'Nivel máximo', '90'),
-          ('inv_misc_note_01', 'Parche en vivo', '12.1.5 (desde el 14 de octubre en Europa)'),
+          ('inv_misc_note_01', 'Parche en vivo', '12.1.7 (desde el 2 de diciembre en Europa)'),
           ('inv_relics_hourglass', 'Temporada', 'Temporada 2 de Míticas+, banda y JcJ (desde el 19 de agosto)'),
-          ('inv_misc_spyglass_03', 'Próximo parche', '12.1.7 «Echoes of the Worldcore», en pruebas: Blizzard dice «finales de otoño o principios de invierno»'),
-          ('spell_arcane_portaldalaran', 'Después', '12.2 «Eclipse» y la Temporada 3 (sin fecha) · The Last Titan, la siguiente expansión, para 2027')]
+          ('inv_misc_spyglass_03', 'Próximo parche', '12.2 «Eclipse», en pruebas: Blizzard lo ha retrasado a mediados de febrero, seguramente la semana del 17'),
+          ('spell_arcane_portaldalaran', 'Después', 'La Temporada 3, tras el 12.2 · The Last Titan, la siguiente expansión, para 2027')]
 
 SECCIONES = [('clases/', 'inv_sword_04', 'Clases', 'Las 40 especializaciones: rol, cómo van en Míticas+ y en banda, guía y talentos.'),
              ('subir-nivel/', 'achievement_level_80', 'Subir de nivel', 'Del 1 al 90: Chromie Time, la ruta de Midnight y trucos para ir rápido.'),
@@ -45,7 +45,7 @@ SECCIONES = [('clases/', 'inv_sword_04', 'Clases', 'Las 40 especializaciones: ro
              ('mazmorras/', 'inv_misc_key_13', 'Mazmorras M+', 'Las 8 de la temporada, afijos de la semana, recompensas y puntuaciones.'),
              ('banda/', 'achievement_boss_ragnaros', 'Banda', 'El Abismo Venenoso jefe a jefe, Kith\'ix y la guarida de Nymrissa.'),
              ('profesiones/', 'trade_blacksmithing', 'Profesiones', 'Qué cambia en Midnight y en 12.1, y las mejores guías.'),
-             ('notas/', 'inv_misc_book_09', 'Notas del parche', 'Lo nuevo de 12.1.5 y lo que viene en 12.1.7 y 12.2.'),
+             ('notas/', 'inv_misc_book_09', 'Notas del parche', 'Lo nuevo de 12.1.5 y 12.1.7 y lo que viene en 12.2.'),
              ('calendario/', 'inv_misc_pocketwatch_01', 'Calendario', 'Parches, temporada y eventos de los próximos meses.')]
 
 SEMANA = [('inv_misc_bag_10', 'Gran Cámara', 'Desde +10 en Míticas+ te da opciones de hasta nivel de objeto 318 (Mito 1/6); el cofre final de una +10 llega a 311.'),
@@ -213,12 +213,12 @@ def mazmorras(base):
                     for en, es, x, entr, t in MMAS)
     af = ''.join(f'<tr><th>{ic(i, "r-ic r-ic-s")}{E(n)}</th><td>{E(t)}</td></tr>' for i, (n, t) in zip(AF_IC, AFIJOS))
     return ('<div class="r-hero"><p class="eyebrow">WOW RETAIL · MÍTICAS+ · TEMPORADA 2</p><h1>Mazmorras de Míticas+ de la Temporada 2</h1>'
-            '<p class="lead">Las 8 mazmorras de la temporada con su entrada y su tiempo, los afijos por nivel de llave, la semana actual, las recompensas y las puntuaciones para estar arriba.</p></div>'
+            '<p class="lead">Las 8 mazmorras de la temporada con su entrada y su tiempo, los afijos por nivel de llave, las recompensas y las puntuaciones para estar arriba.</p></div>'
             '<div class="divider"><h2>Las 8 mazmorras</h2></div><div class="r-mms">' + cards + '</div>'
             '<p>Las que no son de Midnight se entran por la <strong>sala de portales de Míticas+</strong>: un portal dorado en Lunargenta (53.3, 66.1), junto a Lindormi y Agmera. '
             'Al completar una +10 a tiempo, ganas un teletransporte permanente a esa mazmorra. Entre paréntesis, el nombre del cliente latinoamericano cuando cambia.</p>'
             '<div class="divider"><h2>Afijos por nivel de llave</h2></div><table class="keys">' + af + '</table>'
-            '<p><strong>Esta semana</strong> (desde el 14 de octubre, Europa): Trato de Xal\'atath: Púlsar, Reforzada, Tiránica y Argucia de Xal\'atath.</p>'
+            '<p>Los afijos cambian cada semana con el reinicio del miércoles. Los de la semana actual, en <a href="https://raider.io/mythic-plus" target="_blank" rel="noopener noreferrer">Raider.IO</a>.</p>'
             '<div class="divider"><h2>Recompensas y puntuación</h2></div><ul>'
             '<li>El cofre final sube hasta nivel de objeto <strong>311</strong> (Héroe 3/6) en una +10; la Gran Cámara, hasta <strong>318</strong> (Mito 1/6) desde +10. Más allá de +12 no sube.</li>'
             '<li>Logros: <strong>Maestro de piedra angular</strong> con 2.000 de puntuación (montura), <strong>Leyenda</strong> con 3.000 (otra montura) y <strong>Mito</strong> con 3.600 (título y montura, desde el 12.1.5).</li>'
@@ -352,7 +352,11 @@ def addons(base):
 def notas(base):
     return ('<div class="r-hero"><p class="eyebrow">WOW RETAIL · NOTAS DEL PARCHE</p><h1>Notas del parche de WoW Midnight</h1>'
             '<p class="lead">Lo nuevo del parche en vivo y lo que viene, en castellano. Con el enlace a las notas oficiales de Blizzard.</p></div>'
-            '<div class="divider"><h2>12.1.5 (en vivo desde el 14 de octubre)</h2></div><ul>'
+            '<div class="divider"><h2>12.1.7 «Echoes of the Worldcore» (en vivo desde el 2 de diciembre)</h2></div><ul>'
+            '<li>Campaña nueva que vuelve a Dornogal para ver qué hay bajo el Núcleo.</li>'
+            '<li><strong>Talebound</strong> («Historias de leyenda»): un modo aparte, un RPG de acción JcE con tres relatos de terror. Blizzard ha ido bajando su dificultad Normal.</li>'
+            '<li>El Omnium Folio tiene dos rasgos nuevos y el 15 de diciembre se mejoró mucho.</li></ul>'
+            '<div class="divider"><h2>12.1.5 (desde el 14 de octubre)</h2></div><ul>'
             '<li>Capítulo de campaña «The Promise of Tomorrow».</li>'
             '<li><strong>El Desatamiento de Kith\'ix:</strong> banda de un solo jefe bajo el Abismo Venenoso.</li>'
             '<li>Primer <strong>Laberinto</strong>: el Laberinto de Kindo\'jan.</li>'
@@ -379,9 +383,7 @@ def notas(base):
             '<li>' + ic('ability_hunter_focusedaim', 'r-ic r-ic-s') + '<strong>Puntería</strong> (cazador): se quita Unload y entra Blood Fletching.</li></ul>'
             f'<p>{a("https://worldofwarcraft.blizzard.com/news/24304162", "Notas oficiales completas del 12.1.5 (Blizzard, en inglés)")}</p>'
             '<div class="divider"><h2>Lo que viene</h2></div><table class="keys">'
-            '<tr><th>12.1.7 «Echoes of the Worldcore»</th><td>En pruebas. Campaña en Dornogal, el modo <strong>Talebound</strong> (un RPG de acción JcE aparte), Lorewalking, vuelven las Turbulent Timeways y novedades de las fiestas. '
-            'Blizzard dice «finales de otoño o principios de invierno»; BlizzardWatch calcula el 8 de diciembre.</td></tr>'
-            '<tr><th>12.2 «Eclipse»</th><td>Una mazmorra nueva de 3 jefes y una banda de 8 en el núcleo del mundo. Después, la Temporada 3. Sin fecha.</td></tr>'
+            '<tr><th>12.2 «Eclipse»</th><td>Una mazmorra nueva de 3 jefes y una banda de 8 en el núcleo del mundo. Después, la Temporada 3. Blizzard lo ha retrasado unas semanas para pulirlo: apunta a mediados de febrero, seguramente la semana del 17.</td></tr>'
             '<tr><th>The Last Titan</th><td>La siguiente expansión, prevista para 2027.</td></tr></table>'
             + PUERTA.format(base=base)
             + fuentes(('Blizzard: notas del 12.1.5', 'https://worldofwarcraft.blizzard.com/news/24304162'),
@@ -401,18 +403,18 @@ CAL = [('14 oct', '12.1.5 en Europa: Kith\'ix, el Laberinto de Kindo\'jan y las 
        ('5 nov, 00:00', 'Sale WoW Forever, incluido en tu suscripción (en México, el 4 a las 17:00; en Chile y Argentina, el 4 a las 20:00)', 'Oficial'),
        ('Mediados de nov', 'Aniversario de WoW, con bonificación de experiencia', 'Habitual'),
        ('Semana del 26 nov', 'Generosidad del Peregrino', 'Habitual'),
-       ('Hacia el 8 dic', 'Parche 12.1.7 «Echoes of the Worldcore»', 'Estimado'),
+       ('2 dic', 'Parche 12.1.7 «Echoes of the Worldcore» en Europa', 'Oficial'),
        ('16 dic – 2 ene', 'Festival de Invierno (regalos desde el 25)', 'Habitual'),
        ('Cada mes', 'Feria de la Luna Negra (primer domingo) y Paseo en el tiempo cada pocas semanas', 'Habitual'),
-       ('Hacia el 26 ene', 'Posible final de la Temporada 2', 'Estimado'),
-       ('Sin fecha', '12.2 «Eclipse» y, justo después, la Temporada 3', 'Oficial, sin fecha')]
+       ('Febrero', 'Posible final de la Temporada 2, con la llegada del 12.2', 'Estimado'),
+       ('Hacia el 17 feb', '12.2 «Eclipse» y, justo después, la Temporada 3 (Blizzard avisa de que puede cambiar)', 'Estimado')]
 
 
 def calendario(base):
     filas = ''.join(f'<div class="r-tl-i{" r-tl-forever" if "Forever" in t else ""}">{ic(i)}<div><b>{E(f)}</b> <span class="r-est r-est-{E(e.split(",")[0].lower())}">{E(e)}</span><p>{E(t)}</p></div></div>'
                     for i, (f, t, e) in zip(CAL_IC, CAL))
     return ('<div class="r-hero"><p class="eyebrow">WOW RETAIL · FECHAS</p><h1>Calendario de WoW Retail</h1>'
-            '<p class="lead">Parches, temporada y eventos de World of Warcraft de aquí a enero. Marcado si es oficial, si es la fecha de cada año o si es una estimación.</p></div>'
+            '<p class="lead">Parches, temporada y eventos de World of Warcraft de octubre a febrero. Marcado si es oficial, si es la fecha de cada año o si es una estimación.</p></div>'
             '<div class="divider"><h2>Próximas fechas</h2></div><div class="r-tl">' + filas + '</div>'
             '<p class="fine"><strong>Habitual:</strong> las fechas de otros años; Blizzard aún no las ha anunciado para 2026. <strong>Estimado:</strong> cálculos de BlizzardWatch o ggseason.com.</p>'
             + PUERTA.format(base=base)
@@ -424,6 +426,10 @@ def calendario(base):
 
 # Van 24-10: Retail con sus propias noticias (antes el menú llevaba a las de Forever). De más nueva a más antigua; cada una con su enlace oficial.
 NOTICIAS = [  # (fecha, icono, título, texto, enlace o ruta interna)
+    ('14 dic', 'inv_misc_spyglass_03', 'El 12.2 «Eclipse» se retrasa a mediados de febrero',
+     'Blizzard prefiere darle unas semanas más para que salga pulido: apunta a mediados de febrero, seguramente la semana del 17, aunque puede cambiar. También va a revisar cada cuánto saca parches.', 'https://worldofwarcraft.blizzard.com/en-gb/news/24317870'),
+    ('2 dic', 'inv_misc_note_01', 'Ya está aquí el 12.1.7 «Echoes of the Worldcore»',
+     'Campaña nueva en Dornogal y el modo Talebound, con sus propios relatos de terror.', 'notas/'),
     ('29 oct', 'spell_shadow_raisedead', 'Demo de «Historias de leyenda» (Talebound), del 30 de octubre al 1 de noviembre',
      'Una demo en el reino de pruebas que se puede jugar <strong>sin suscripción</strong>: tres relatos de terror (Darkhaven, Greenthistle Wood y la expedición de Greywake), tres dificultades (Normal, Veterano y Heroico) y tres clases propias (Slayer, Inquisitor y Witch), todas con doble salto, esquiva y bloqueo. Algunos talentos aún pueden cambiar.', 'https://worldofwarcraft.blizzard.com/news/24313107'),
     ('27 oct', 'inv_misc_wrench_01', 'Ajustes de clase en el mantenimiento',
@@ -476,13 +482,13 @@ PAGINAS = [
     ('profesiones', profesiones, 'Profesiones en WoW Midnight: cambios y mejores guías | Muchamiel',
      'Qué cambia en las profesiones de WoW Midnight y en el parche 12.1, y las mejores guías para subirlas y hacer oro.'),
     ('noticias', noticias, 'Noticias de WoW Midnight: parches, ajustes de clase y eventos | Muchamiel',
-     'Lo último de WoW Midnight en castellano: ajustes de clase, parche 12.1.7, Halloween de Azeroth, ofertas y cómic animado, con enlace oficial.'),
+     'Lo último de WoW Midnight en castellano: ajustes de clase, el parche 12.1.7, el retraso del 12.2 y eventos, con enlace a la fuente.'),
     ('addons', addons, 'Mejores addons de WoW Midnight en 2026 | Muchamiel',
      'Los 15 addons imprescindibles de WoW Midnight y qué cambió con WeakAuras en la expansión.'),
-    ('notas', notas, 'Notas del parche 12.1.5 de WoW Midnight en castellano | Muchamiel',
-     'Lo nuevo del parche 12.1.5 de WoW Midnight, cambios de clase y lo que viene en 12.1.7 y 12.2 Eclipse.'),
+    ('notas', notas, 'Notas del parche 12.1.7 de WoW Midnight en castellano | Muchamiel',
+     'Lo nuevo de los parches 12.1.7 y 12.1.5 de WoW Midnight, cambios de clase y lo que viene en 12.2 Eclipse.'),
     ('calendario', calendario, 'Calendario de WoW Retail: parches, temporada y eventos | Muchamiel',
-     'Fechas de WoW Midnight de aquí a enero: parches, fin de temporada, Halloween de Azeroth, aniversario y Festival de Invierno.'),
+     'Fechas de WoW Midnight hasta febrero: parches, fin de temporada, Halloween de Azeroth, aniversario y Festival de Invierno.'),
 ]
 
 CSS = '''

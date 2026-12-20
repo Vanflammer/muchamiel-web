@@ -1,6 +1,6 @@
 {
   "slug": "warlock",
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-20",
   "resumen": {
     "es": "El brujo es el lanzador de hechizos que pelea con un demonio al lado y gasta su propia vida como recurso. En Forever llega muy cambiado: Curse of Agony y Curse of Doom pasan a ser «Banes» (puedes tener a la vez una Bane y una maldición en el mismo objetivo), los demonios escalan con tu equipo y cada rama tiene un talento final nuevo (Wrack, Demonic Pact e Incinerate). Es ideal si te gusta subir solo, aguantar mucho sin descansar y aportar invocaciones y piedras al grupo.",
     "en": "The Warlock is a caster who fights with a demon at their side and spends their own health as a resource. Forever reworks it a lot: Curse of Agony and Curse of Doom are now «Banes» (you can keep one Bane and one Curse on the same target), demons scale with your gear, and every tree has a new capstone (Wrack, Demonic Pact and Incinerate). Pick it if you like leveling solo, rarely stopping to rest, and bringing summons and stones to your group."
@@ -757,8 +757,8 @@
   },
   "nivel60": {
     "intro": {
-      "es": "Ya hay brujos a 60 en mazmorras y las guías publican builds de 60, pero hasta que abran las bandas el 9 de diciembre no hay registros de daño de banda. Las rutas de esta guía terminan en repartos de 60 comprobados con los datos actuales: Affliction con algo de Demonology para aguantar, Demonology 5/36/10 y Destruction 5/11/35. Tras el lanzamiento Affliction cambió a fondo (10-11): Wrack ya no se usa solo, sino para acelerar tus tres efectos, y Soul Siphon solo cuenta Corruption, Siphon Life y Bane of Agony. Además, Intensity ya funciona con Incinerate (23-11), los demonios hacen críticos cuerpo a cuerpo (25-11; súcubo e íncubo tenían un 5 % de más) y el encantamiento Revelation ya solo da crítico al primer pulso de Hellfire (24-11). Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida para compensar; Blizzard no prevé grandes ajustes hasta las bandas de diciembre. Al brujo le subieron Wrack y Shadow and Flame, y sus demonios ganan menos vida de tu Stamina. Actualizaremos esta parte cuando haya registros de banda.",
-      "en": "There are level 60 warlocks running dungeons and guides publish level 60 builds, but until raids open on 9 December there are no raid damage logs. This guide's routes end in level 60 setups checked against the current data: Affliction with some Demonology for survivability, Demonology 5/36/10 and Destruction 5/11/35. After launch Affliction changed deeply (November 10): Wrack is no longer spammed but used to speed up your three effects, and Soul Siphon only counts Corruption, Siphon Life and Bane of Agony. Also, Intensity now works with Incinerate (November 23), demons land melee crits (November 25; Succubus and Incubus had 5% too much) and the Revelation enchant now only crits the first Hellfire tick (November 24). Since November 2 every class deals more damage and high-level enemies have more health to make up for it; Blizzard doesn't plan big tuning changes until the December raids. The Warlock got stronger Wrack and Shadow and Flame, and its demons get less health from your Stamina. We will update this part once there are raid logs."
+      "es": "Las bandas abrieron el 9 de diciembre y ya hay registros, pero son de los primeros días, con Blizzard retocando clases y jefes, y esta guía aún no los usa. Las rutas de esta guía terminan en repartos de 60 comprobados con los datos actuales: Affliction con algo de Demonology para aguantar, Demonology 5/36/10 y Destruction 5/11/35. Tras el lanzamiento Affliction cambió a fondo (10-11): Wrack ya no se usa solo, sino para acelerar tus tres efectos, y Soul Siphon solo cuenta Corruption, Siphon Life y Bane of Agony. Además, Intensity ya funciona con Incinerate (23-11), los demonios hacen críticos cuerpo a cuerpo (25-11; súcubo e íncubo tenían un 5 % de más) y el encantamiento Revelation ya solo da crítico al primer pulso de Hellfire (24-11). Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida para compensar; el 4, el 7 y el 15 de diciembre Blizzard volvió a ajustar varias clases. El 2-11 al brujo le subieron Wrack y Shadow and Flame, y sus demonios ganan menos vida de tu Stamina. Actualizaremos esta parte cuando los registros de banda sean estables.",
+      "en": "Raids opened on 9 December and there are logs now, but they come from the first days, with Blizzard still changing classes and bosses, and this guide doesn't use them yet. This guide's routes end in level 60 setups checked against the current data: Affliction with some Demonology for survivability, Demonology 5/36/10 and Destruction 5/11/35. After launch Affliction changed deeply (November 10): Wrack is no longer spammed but used to speed up your three effects, and Soul Siphon only counts Corruption, Siphon Life and Bane of Agony. Also, Intensity now works with Incinerate (November 23), demons land melee crits (November 25; Succubus and Incubus had 5% too much) and the Revelation enchant now only crits the first Hellfire tick (November 24). Since November 2 every class deals more damage and high-level enemies have more health to make up for it; on December 4, 7 and 15 Blizzard tuned several classes again. On November 2 the Warlock got stronger Wrack and Shadow and Flame, and its demons get less health from your Stamina. We will update this part once raid logs settle."
     },
     "ramas": [
       {
@@ -926,8 +926,8 @@
       }
     ],
     "equipo": {
-      "es": "No hay lista única de mejor equipo: el botín de mazmorras está renovado, el de banda sigue oculto hasta el 9-12 y Blizzard dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). También reconoció que falta equipo con potencia con hechizos entre los niveles 15 y 40 y que añadirá más. Mientras tanto, busca tela con potencia con hechizos (o daño de sombra para Affliction y fuego para Destruction), luego acierto y crítico, e Intellect y Stamina. Sastrería hace piezas ligadas de sombra y fuego que sirven mucho mientras subes.",
-      "en": "There is no single best-gear list: dungeon loot has been redone, raid loot stays hidden until 9 December and Blizzard says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). It also admitted there is too little spell power gear between levels 15 and 40 and said it will add more. Meanwhile, look for cloth with spell power (or Shadow damage for Affliction and Fire for Destruction), then hit and crit, then Intellect and Stamina. Tailoring makes soulbound Shadow and Fire pieces that help a lot while leveling."
+      "es": "No hay lista única de mejor equipo: el botín de mazmorras está renovado, el de banda ya se va conociendo (Blizzard lo mejoró el 14 y el 15 de diciembre) y Blizzard dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). También reconoció que falta equipo con potencia con hechizos entre los niveles 15 y 40 y que añadirá más. Mientras tanto, busca tela con potencia con hechizos (o daño de sombra para Affliction y fuego para Destruction), luego acierto y crítico, e Intellect y Stamina. Sastrería hace piezas ligadas de sombra y fuego que sirven mucho mientras subes.",
+      "en": "There is no single best-gear list: dungeon loot has been redone, raid loot is now being discovered (Blizzard improved it on 14 and 15 December) and Blizzard says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). It also admitted there is too little spell power gear between levels 15 and 40 and said it will add more. Meanwhile, look for cloth with spell power (or Shadow damage for Affliction and Fire for Destruction), then hit and crit, then Intellect and Stamina. Tailoring makes soulbound Shadow and Fire pieces that help a lot while leveling."
     }
   },
   "pvp": [
@@ -1160,8 +1160,8 @@
   ],
   "pendiente": [
     {
-      "es": "Qué rinde más en banda: Bane of Agony o Bane of Doom, y si el mejor relleno de Affliction es Shadow Bolt o Drain Life (no habrá registros de banda hasta el 9-12).",
-      "en": "What does more in raids: Bane of Agony or Bane of Doom, and whether Affliction's best filler is Shadow Bolt or Drain Life (no raid logs until 9 December)."
+      "es": "Qué rinde más en banda: Bane of Agony o Bane of Doom, y si el mejor relleno de Affliction es Shadow Bolt o Drain Life (los registros de banda son de los primeros días).",
+      "en": "What does more in raids: Bane of Agony or Bane of Doom, and whether Affliction's best filler is Shadow Bolt or Drain Life (raid logs only cover the first days)."
     },
     {
       "es": "El tope de acierto con hechizos de Forever (Blizzard no lo ha dado) y el orden exacto de estadísticas.",
@@ -1172,8 +1172,8 @@
       "en": "The details of the Incubus and Felhunter quests in Forever."
     },
     {
-      "es": "Equipo de banda (oculto hasta el 9-12-2026; los bonus de los conjuntos de tier fabricados son provisionales) y qué consumibles de Classic siguen igual.",
-      "en": "Raid gear (hidden until 9 Dec 2026; the crafted tier set bonuses are placeholders) and which Classic consumables stay the same."
+      "es": "Equipo de banda (botín muy reciente, mejorado el 14 y el 15 de diciembre) y qué consumibles de Classic siguen igual.",
+      "en": "Raid gear (very new loot, improved on 14 and 15 December) and which Classic consumables stay the same."
     },
     {
       "es": "El coste real de Ritual of Summoning: los datos del juego dicen 1 fragmento y 300 de maná, pero en octubre se habló de 5 fragmentos y 1 hora de recarga, y Blizzard no lo ha aclarado.",

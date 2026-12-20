@@ -1,6 +1,6 @@
 {
   "slug": "priest",
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-20",
   "resumen": {
     "es": "El sacerdote de Forever sigue siendo el sanador de tela con los mejores beneficios del juego, pero ahora llega con más herramientas: <b>Penance</b>, <b>Prayer of Mending</b>, <b>Holy Binding</b> y <b>Shadow Word: Death</b>. <b>Fear Ward</b> y <b>Devouring Plague</b> ya los aprenden todas las razas. Es para quien quiere curar en grupo y en banda, o jugar Sombra: mucho aguante en solitario y un buen hueco en JcJ.",
     "en": "The Forever Priest is still the cloth healer with the best buffs in the game, but it now has more tools: <b>Penance</b>, <b>Prayer of Mending</b>, <b>Holy Binding</b> and <b>Shadow Word: Death</b>. Every race now learns <b>Fear Ward</b> and <b>Devouring Plague</b>. Pick it if you want to heal groups and raids, or play Shadow, which is very self-sufficient solo and has a real place in PvP."
@@ -27,8 +27,8 @@
       "en": "Shadow gets a new finisher: <b>Shadow Word: Death</b> plus the <b>Early Demise</b> talent close out enemies below 20% health."
     },
     {
-      "es": "Desde el 11-12 Power Word: Shield absorbe más en rangos bajos (rangos 1-6 un 30 %, rango 7 un 20 %, rango 8 un 15 %, rango 9 un 7 %; el 10 no cambia). Blizzard anuncia además, para el 15-12, más sanación de Penance (+100 %), Soul Warding con un 60 % de descuento en Power Word: Shield y Power Infusion que también afecta a ese escudo.",
-      "en": "Since 11 December Power Word: Shield absorbs more at low ranks (ranks 1-6 by 30%, rank 7 by 20%, rank 8 by 15%, rank 9 by 7%; rank 10 unchanged). Blizzard also announced for 15 December more Penance healing (+100%), Soul Warding giving a 60% discount on Power Word: Shield, and Power Infusion also applying to that shield."
+      "es": "Desde el 11-12 Power Word: Shield absorbe más en rangos bajos (rangos 1-6 un 30 %, rango 7 un 20 %, rango 8 un 15 %, rango 9 un 7 %; el 10 no cambia). Desde el 15-12, además, más sanación de Penance (+100 %), Soul Warding con un 60 % de descuento en Power Word: Shield y Power Infusion que también afecta a ese escudo.",
+      "en": "Since 11 December Power Word: Shield absorbs more at low ranks (ranks 1-6 by 30%, rank 7 by 20%, rank 8 by 15%, rank 9 by 7%; rank 10 unchanged). Since 15 December there is also more Penance healing (+100%), Soul Warding giving a 60% discount on Power Word: Shield, and Power Infusion also applying to that shield."
     }
   ],
   "debiles": [
@@ -203,8 +203,8 @@
         "niveles": "22-24",
         "puntos": "1/1 Mind Flay, 2/2 Improved Mind Flay",
         "nota": {
-          "es": "Tu nuevo hechizo principal. Con la mejora, cada golpe del canalizado pega un 20 % más que el anterior: termina siempre el canalizado.",
-          "en": "Your new main spell. With the upgrade, each tick hits 20% harder than the one before: always finish the channel."
+          "es": "Tu nuevo hechizo principal. Con la mejora, cada golpe del canalizado pega un 25 % más que el anterior: termina siempre el canalizado.",
+          "en": "Your new main spell. With the upgrade, each tick hits 25% harder than the one before: always finish the channel."
         }
       },
       {
@@ -704,8 +704,8 @@
   },
   "nivel60": {
     "intro": {
-      "es": "Ya hay sacerdotes a 60 en mazmorras y las guías publican builds de 60 con los árboles actuales, con repartos de Sombra muy parecidos al de esta guía. Las rutas de subida de aquí terminan en repartos de 60 comprobados con los datos actuales (incluidos los arreglos del 17 y 18-11): Sombra 17/0/34, Disciplina 33/18/0 y Sagrado 19/32/0. Lo que aún no hay son registros de banda: las bandas abren el 9 de diciembre de 2026. Desde el lanzamiento, Vampiric Embrace cura el 10 % del daño de Sombra al grupo y el doble al propio sacerdote (16-11), Dark Inspiration ya no se acumula entre varios sacerdotes (16-11) y da el Espíritu correcto con Mind Flay (23-11), y Chastise se puede usar en Shadowform (23-11). Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida, y Blizzard no prevé grandes ajustes hasta esas bandas.",
-      "en": "There are level 60 priests running dungeons and guides publish level 60 builds on the current trees, with Shadow setups very close to this guide's. The leveling routes here end in level 60 setups checked against the current data (including the November 17 and 18 hotfixes): Shadow 17/0/34, Discipline 33/18/0 and Holy 19/32/0. What there isn't yet is raid logs: raids open on 9 December 2026. Since launch, Vampiric Embrace heals the group for 10% of Shadow damage and the priest for double that (November 16), Dark Inspiration no longer stacks between several priests (November 16) and gives the right Spirit with Mind Flay (November 23), and Chastise works in Shadowform (November 23). Since November 2 every class deals more damage and high-level enemies have more health, and Blizzard doesn't plan big tuning changes until those raids."
+      "es": "Ya hay sacerdotes a 60 en mazmorras y las guías publican builds de 60 con los árboles actuales, con repartos de Sombra muy parecidos al de esta guía. Las rutas de subida de aquí terminan en repartos de 60 comprobados con los datos actuales (incluidos los arreglos del 17 y 18-11): Sombra 17/0/34, Disciplina 33/18/0 y Sagrado 19/32/0. Las bandas abrieron el 9 de diciembre y ya hay registros, pero son de los primeros días, con Blizzard retocando clases y jefes, y esta guía aún no los usa. Desde el lanzamiento, Vampiric Embrace cura el 10 % del daño de Sombra al grupo y el doble al propio sacerdote (16-11), Dark Inspiration ya no se acumula entre varios sacerdotes (16-11) y da el Espíritu correcto con Mind Flay (23-11), y Chastise se puede usar en Shadowform (23-11). Desde el 2-11 todas las clases hacen más daño y los enemigos de nivel alto tienen más vida, y Blizzard volvió a ajustar varias clases el 4, el 7 y el 15 de diciembre.",
+      "en": "There are level 60 priests running dungeons and guides publish level 60 builds on the current trees, with Shadow setups very close to this guide's. The leveling routes here end in level 60 setups checked against the current data (including the November 17 and 18 hotfixes): Shadow 17/0/34, Discipline 33/18/0 and Holy 19/32/0. Raids opened on 9 December and there are logs now, but they come from the first days, with Blizzard still changing classes and bosses, and this guide doesn't use them yet. Since launch, Vampiric Embrace heals the group for 10% of Shadow damage and the priest for double that (November 16), Dark Inspiration no longer stacks between several priests (November 16) and gives the right Spirit with Mind Flay (November 23), and Chastise works in Shadowform (November 23). Since November 2 every class deals more damage and high-level enemies have more health, and Blizzard tuned several classes again on 4, 7 and 15 December."
     },
     "ramas": [
       {
@@ -889,8 +889,8 @@
       }
     ],
     "equipo": {
-      "es": "No hay lista única de mejor equipo: el botín de las mazmorras se ha renovado, el de las bandas (Cavernas del Túmulo, Cima Hyjal y Guarida de Onyxia) sigue oculto hasta el 9 de diciembre y Blizzard dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). También reconoció que falta equipo con poder con hechizos entre los niveles 15 y 40 y que añadirá más en parches futuros. Desde el 17-11 los sacerdotes de Sombra pueden llevar la Night Watchman's Torch. Mientras tanto, busca tela con poder con hechizos o daño de Sombra (Sombra) o con poder de curación (Disciplina y Sagrado). Las mazmorras nuevas de nivel alto (Bastión Faucenegra y Bancal del Creador) y las clásicas de 60, más Sastrería, serán la base del equipo. El arma suele ser la mejora más grande.",
-      "en": "There is no single best-gear list: dungeon loot has been reworked, raid loot (Barrow Deeps, Hyjal Summit and Onyxia's Lair) stays hidden until 9 December and Blizzard says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). It also admitted there is too little spell power gear between levels 15 and 40 and said it will add more in future patches. Since 17 November Shadow priests can use the Night Watchman's Torch. Until then, look for cloth with spell power or Shadow damage (Shadow) or healing power (Discipline and Holy). The new high-level dungeons (Blackmaw Hold and Shaper's Terrace), the classic level 60 dungeons and Tailoring will be your main gear sources. Your weapon is usually the biggest upgrade."
+      "es": "No hay lista única de mejor equipo: el botín de las mazmorras se ha renovado, el de las bandas (Cavernas del Túmulo, Cima Hyjal y Guarida de Onyxia) ya se va conociendo (Blizzard lo mejoró el 14 y el 15 de diciembre) y Blizzard dice que lo mejor dependerá del tipo de criatura y del bioma de cada combate (pódcast del 19-11). También reconoció que falta equipo con poder con hechizos entre los niveles 15 y 40 y que añadirá más en parches futuros. Desde el 17-11 los sacerdotes de Sombra pueden llevar la Night Watchman's Torch. Mientras tanto, busca tela con poder con hechizos o daño de Sombra (Sombra) o con poder de curación (Disciplina y Sagrado). Las mazmorras nuevas de nivel alto (Bastión Faucenegra y Bancal del Creador) y las clásicas de 60, más Sastrería, serán la base del equipo. El arma suele ser la mejora más grande.",
+      "en": "There is no single best-gear list: dungeon loot has been reworked, raid loot (Barrow Deeps, Hyjal Summit and Onyxia's Lair) is now being discovered (Blizzard improved it on 14 and 15 December) and Blizzard says the best gear will depend on the creature type and biome of each fight (podcast of 19 November). It also admitted there is too little spell power gear between levels 15 and 40 and said it will add more in future patches. Since 17 November Shadow priests can use the Night Watchman's Torch. Until then, look for cloth with spell power or Shadow damage (Shadow) or healing power (Discipline and Holy). The new high-level dungeons (Blackmaw Hold and Shaper's Terrace), the classic level 60 dungeons and Tailoring will be your main gear sources. Your weapon is usually the biggest upgrade."
     }
   },
   "pvp": [
@@ -1070,8 +1070,8 @@
           "en": "Don't clip Mind Flay"
         },
         "texto": {
-          "es": "Con <b>Improved Mind Flay</b>, cada golpe del canalizado pega un 20 % más que el anterior y <b>Dark Inspiration</b> solo salta si lo terminas: no lo cortes (clipping) para lanzar otra cosa. Si <b>Mind Blast</b> queda listo a mitad, pulsa el botón justo antes de que acabe el canalizado y el juego lo deja en cola para lanzarlo enseguida. Mantén <b>Shadow Word: Pain</b> y <b>Devouring Plague</b> puestos para que <b>Shadow Weaving</b> no se caiga.",
-          "en": "With <b>Improved Mind Flay</b> every tick hits 20% harder than the last, and <b>Dark Inspiration</b> only triggers on a full channel, so don't clip it to cast something else. If <b>Mind Blast</b> comes off cooldown mid-channel, press it just before the channel ends and the game queues it up to fire right after. Keep <b>Shadow Word: Pain</b> and <b>Devouring Plague</b> up so <b>Shadow Weaving</b> doesn't fall off."
+          "es": "Con <b>Improved Mind Flay</b>, cada golpe del canalizado pega un 25 % más que el anterior y <b>Dark Inspiration</b> solo salta si lo terminas: no lo cortes (clipping) para lanzar otra cosa. Si <b>Mind Blast</b> queda listo a mitad, pulsa el botón justo antes de que acabe el canalizado y el juego lo deja en cola para lanzarlo enseguida. Mantén <b>Shadow Word: Pain</b> y <b>Devouring Plague</b> puestos para que <b>Shadow Weaving</b> no se caiga.",
+          "en": "With <b>Improved Mind Flay</b> every tick hits 25% harder than the last, and <b>Dark Inspiration</b> only triggers on a full channel, so don't clip it to cast something else. If <b>Mind Blast</b> comes off cooldown mid-channel, press it just before the channel ends and the game queues it up to fire right after. Keep <b>Shadow Word: Pain</b> and <b>Devouring Plague</b> up so <b>Shadow Weaving</b> doesn't fall off."
         }
       }
     ],
@@ -1142,16 +1142,16 @@
   ],
   "pendiente": [
     {
-      "es": "Qué rama y qué reparto rinden más en las bandas: no habrá registros hasta que abran el 9-12-2026.",
-      "en": "Which tree and setup perform best in raids: there will be no logs until raids open on 9 December 2026."
+      "es": "Qué rama y qué reparto rinden más en las bandas: los registros son de los primeros días y aún no los hemos pasado a la guía.",
+      "en": "Which tree and setup perform best in raids: logs only cover the first days and we haven't brought them into the guide yet."
     },
     {
       "es": "El tope de golpe con hechizos en Forever: Blizzard no lo ha dado y las guías usan cálculos propios (en Classic era el 16 % contra jefes de banda).",
       "en": "The spell hit cap in Forever: Blizzard hasn't given it and guides use their own maths (in Classic it was 16% against raid bosses)."
     },
     {
-      "es": "Equipo de banda: oculto hasta el 9-12-2026; los bonus de los conjuntos de tier fabricados son provisionales.",
-      "en": "Raid gear: hidden until 9 December 2026; the crafted tier set bonuses are placeholders."
+      "es": "Equipo de banda: el botín ya se va conociendo y Blizzard lo mejoró el 14 y el 15 de diciembre, pero esta guía aún no trae una lista de banda.",
+      "en": "Raid gear: loot is now being discovered and Blizzard improved it on 14 and 15 December, but this guide doesn't have a raid list yet."
     },
     {
       "es": "Qué consumibles de Classic siguen igual y cuáles son nuevos en Forever.",

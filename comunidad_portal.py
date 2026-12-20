@@ -45,7 +45,7 @@ BRANDS = [
 MEDIA = [('79,1 K', 'suscriptores en YouTube'), ('73 M', 'visualizaciones en YouTube'), ('35,6 K', 'seguidores en Twitch'), ('8,4 K', 'seguidores en Kick'),
          ('460 K', 'me gusta en TikTok'), ('14,2 K', 'seguidores en TikTok'), ('20–110 K', 'visitas por vídeo de WoW Forever'), ('A diario', 'directos en Twitch y Kick')]
 
-STATS = dict(yt_subs=83100, yt_goal=100000, tw_subs=1837, tw_goal=2000, tw_followers=35663, kick_followers=8470)  # Kick: API de Kick, 16-10
+STATS = dict(yt_subs=89500, yt_goal=100000, tw_subs=1837, tw_goal=2000, tw_followers=35663, kick_followers=8470)  # Kick: API de Kick, 16-10
 
 # Bios copiadas de sus perfiles (09-10-2026).
 BIOS = [
@@ -401,7 +401,7 @@ def roads():
     return ('<div class="roads">'
             f'<div class="road yt"><div class="road-top"><strong>Road to 100K</strong><span><span data-yt-subs>{yt_txt}</span> K / 100 K</span></div>'
             f'<div class="bar"><i data-yt-bar style="width:{yt / STATS["yt_goal"] * 100:.1f}%"></i></div>'
-            f'<p>Suscriptores en YouTube. Sorteo de <strong>1 año de WoW a los 90 K</strong> <span data-yt-80>{"(¡conseguido!)" if yt >= 90000 else "(¡casi!)"}</span> y de <strong>otro año a los 100 K</strong>, solo por suscribirte.</p>'
+            f'<p>Suscriptores en YouTube. Sorteo de <strong>1 año de WoW a los 90 K</strong> <span data-yt-80>{"(¡conseguido!)" if yt >= 90000 else "(¡casi!)"}</span> y de <strong>una PS5 Digital, una Xbox Series S o un portátil a los 100 K</strong> (el ganador elige). <a href="https://muchamielwow.github.io/marcas/sorteo/">Cómo participar</a>.</p>'
             f'<a class="btn yt" href="{YT_SUB}" target="_blank" rel="noopener noreferrer">Suscribirme en YouTube</a></div>'
             f'<div class="road tw"><div class="road-top"><strong>Road to 2K subs</strong><span>{miles(tw)} / {miles(STATS["tw_goal"])}</span></div>'
             f'<div class="bar"><i style="width:{tw / STATS["tw_goal"] * 100:.1f}%"></i></div>'
@@ -572,7 +572,7 @@ def mazmorras_nuevas_page():
             '<div class="tfo-stats"><div><b>9</b><span>mazmorras nuevas</span></div><div><b>13-60</b><span>niveles</span></div>'
             '<div><b>6 + 3</b><span>Reinos del Este + Kalimdor</span></div><div><b>5</b><span>jugadores por grupo</span></div></div>'
             '<div class="divider"><h2>Las nueve, de menor a mayor nivel</h2></div><div class="tiles">' + tiles + '</div>'
-            '<div class="divider"><h2>Más novedades de esta semana</h2></div><ul>'
+            '<div class="divider"><h2>Más novedades de aquella semana (octubre)</h2></div><ul>'
             '<li><strong>Prueba de estrés gratis: ahora el miércoles 21 a las 19:00.</strong> Blizzard la ha movido del lunes 19. En México, a las 15:00; en Chile y Argentina, a las 18:00. <a href="../beta-gratis/">Cómo entrar</a>.</li>'
             '<li><strong>Mano dura con el oro comprado.</strong> Blizzard ya no va solo a por los vendedores: también castiga a quien compra, y estrena unos '
             '<strong>bloqueos temporales de economía</strong> que impiden comerciar, usar el correo, el banco de hermandad y la casa de subastas a las cuentas sospechosas mientras lo revisan. '
@@ -621,28 +621,33 @@ CADENA_HORDA = [
 
 def bandas_page():
     ol = lambda pasos: '<ol class="pasos">' + ''.join(f'<li><span>{p}</span></li>' for p in pasos) + '</ol>'
-    body = ('<p class="eyebrow">NOTICIA · BLIZZARD · 20 DE OCTUBRE DE 2026</p><h1>Las bandas de WoW Forever: dónde están y cómo entrar en Onyxia</h1>'
-            '<p class="lead">El <strong>9 de diciembre</strong> abren las tres primeras bandas de WoW Forever, todas de <strong>nivel 60</strong>. '
-            'Blizzard ha contado dónde está cada una, para cuántos jugadores es y la cadena de misiones que hay que hacer para entrar en Onyxia.</p>'
-            '<div class="tfo-stats"><div><b data-countdown="2026-12-09">9 dic</b><span>abren las bandas</span></div><div><b>3</b><span>bandas</span></div>'
+    body = ('<p class="eyebrow">WOW FOREVER · NIVEL 60 · AL DÍA EL 20 DE DICIEMBRE DE 2026</p><h1>Las bandas de WoW Forever: dónde están y cómo entrar en Onyxia</h1>'
+            '<p class="lead">Las tres primeras bandas de WoW Forever están abiertas desde el <strong>9 de diciembre</strong>, todas de <strong>nivel 60</strong>. '
+            'Aquí tienes dónde está cada una, para cuántos jugadores es, sus jefes y la cadena de misiones que hay que hacer para entrar en Onyxia.</p>'
+            '<div class="tfo-stats"><div><b>9 dic</b><span>abrieron las bandas</span></div><div><b>3</b><span>bandas</span></div>'
             '<div><b>10 · 20 · 40</b><span>jugadores</span></div><div><b>Semanal</b><span>reinicio</span></div></div>'
             '<div class="divider"><h2>Las tres bandas</h2></div><table class="keys">'
             '<tr><th>Cavernas del Túmulo<br><small>10 jugadores · 8 jefes</small></th><td>Escondidas bajo Kalimdor, en el monte Hyjal. Tiene varias entradas: desde Hyjal, desde Cuna del Invierno y desde el Bastión Faucenegra. Sin cadena de acceso.</td></tr>'
             '<tr><th>Cima Hyjal<br><small>20 jugadores · 13 jefes</small></th><td>En lo alto del monte Hyjal, junto al Árbol del Mundo, Nordrassil. Empieza con un guardián antiguo y luego eliges entre varios caminos por la montaña. Sin cadena de acceso.</td></tr>'
             '<tr><th>Guarida de Onyxia<br><small>40 jugadores</small></th><td>En el Marjal Revolcafango. Es el combate de siempre, en tres fases y con mucho fuego: conviene llevar <strong>resistencia al fuego</strong>. Para entrar hace falta el <strong>Drakefire Amulet</strong>.</td></tr></table>'
+            '<div class="divider"><h2>Los jefes</h2></div><table class="keys">'
+            '<tr><th>Cavernas del Túmulo</th><td>Chillhowl, Khalith the Dreadspinner, Amethrax, Ravus y Darlissa, Elder Tangleclaw, Well of Sorrow, Del\'lynar Songwood y Sonya Darkhallow. Hay además un jefe oculto y opcional, <strong>Umbrinoth</strong>, que Blizzard ha dejado difícil a propósito.</td></tr>'
+            '<tr><th>Cima Hyjal</th><td>Entre otros, Bandalar, Ancient of Decay, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Council of Thorns, Nythus the Dreambound y, al final, The Wild King.</td></tr></table>'
+            '<div class="prepare"><h3>Ahora son más fáciles</h3><p>Blizzard reconoció que las dos bandas nuevas salieron demasiado duras y pedían demasiados consumibles. El 10, el 15 y el 16 de diciembre bajó la vida y el daño de casi todos los jefes y de los enemigos normales, y el 14 mejoró la mayoría del botín. '
+            'Todos los cambios, jefe a jefe, en <a href="../avisos-lanzamiento/">Avisos</a>.</p></div>'
             '<div class="prepare"><h3>Para entrar en Onyxia: el Drakefire Amulet</h3><p>Lo tiene que llevar <strong>cada jugador</strong> del grupo, en la bolsa (no hace falta ponérselo). '
             'Se consigue con una cadena de misiones distinta para cada facción, y las dos acaban matando al General Drakkisath en la Cumbre de Roca Negra. Empieza pronto: es larga y pasa por varias mazmorras.</p></div>'
             '<div class="divider"><h2>Cadena de la Alianza</h2></div>' + ol(CADENA_ALIANZA) +
             '<div class="divider"><h2>Cadena de la Horda</h2></div>' + ol(CADENA_HORDA) +
             '<p class="fine">Los nombres de las misiones van en inglés, como en el anuncio de Blizzard; en el juego en castellano pueden llamarse de otra forma.</p>'
-            '<div class="divider"><h2>Hora de apertura y lo último confirmado (3 de diciembre)</h2></div><div class="facts"><div class="fact ok"><h3>Cuándo abren</h3><ul>'
-            '<li>Las tres bandas se desbloquean el <strong>9 de diciembre a las 15:00 (hora del Pacífico), en todo el mundo a la vez</strong>. En España* es a las <strong>00:00 de la noche del 9 al 10 de diciembre</strong>. México*: 17:00 del 9; Chile y Argentina*: 20:00 del 9.</li></ul></div>'
+            '<div class="divider"><h2>Lo que conviene saber</h2></div><div class="facts"><div class="fact ok"><h3>Cuándo abrieron</h3><ul>'
+            '<li>Las tres bandas se desbloquearon el <strong>9 de diciembre a las 15:00 (hora del Pacífico), en todo el mundo a la vez</strong>. En España* fue a las <strong>00:00 de la noche del 9 al 10 de diciembre</strong>. México*: 17:00 del 9; Chile y Argentina*: 20:00 del 9.</li></ul></div>'
             '<div class="fact ok"><h3>Bloqueo semanal para todas</h3><ul>'
-            '<li>Los desarrolladores han confirmado en el pódcast que <strong>las tres bandas tendrán el mismo bloqueo, de una semana</strong>: las Cavernas del Túmulo (10 jugadores) no van a un ritmo más corto que Cima Hyjal y Onyxia.</li></ul></div>'
+            '<li>Los desarrolladores han confirmado en el pódcast que <strong>las tres bandas tienen el mismo bloqueo, de una semana</strong>: las Cavernas del Túmulo (10 jugadores) no van a un ritmo más corto que Cima Hyjal y Onyxia.</li></ul></div>'
             '<div class="fact ok"><h3>Onyxia no es una copia exacta</h3><ul>'
             '<li>El vídeo del 1 de diciembre decía que Onyxia vuelve «como la recuerdas». En el pódcast del 3 aclaran que <strong>se parece mucho pero no es idéntica a la de 2004</strong>: está ajustada al poder de los jugadores de Forever, es bastante más dura y mecánicas como el Aliento Profundo se han limpiado. Hay algún cambio pequeño más que no quisieron contar.</li></ul></div>'
             '<div class="fact ok"><h3>La puerta final de las Cavernas del Túmulo</h3><ul>'
-            '<li>El diseñador jefe de encuentros espera que a los jugadores les lleve <strong>más de una semana</strong> abrir la puerta que da a la parte final de la prisión, así que no se limpiará entera en el primer bloqueo. Aun así, se puede acceder a la mayor parte de la banda antes de abrirla. Detalles de cómo se abre, en <a href="../a-medias/">A medias</a>.</li></ul></div></div>'
+            '<li>La puerta que da a la parte final de la prisión pide reputación con The Watchers, así que <strong>no se limpia entera la primera semana</strong>: hace falta al menos un segundo reinicio. La mayor parte de la banda se puede hacer antes de abrirla. Detalles de cómo se abre, en <a href="../a-medias/">A medias</a>.</li></ul></div></div>'
             '<p class="latam">* Horas de España. México: restar 7 horas (invierno); Chile y Argentina: restar 4 horas.</p>'
             '<p class="fine">Novedad del 1 de diciembre: Blizzard ha publicado un vídeo de las tres bandas (<a href="https://www.youtube.com/watch?v=SiSLScfbQmQ" target="_blank" rel="noopener noreferrer">verlo</a>). Las Cavernas del Túmulo aparecen allí como Barrow Deeps. Los detalles sin confirmar por escrito, en <a href="../a-medias/">A medias</a>. Novedades del 3 de diciembre: <a href="https://www.youtube.com/watch?v=dHjbjHEVsCQ" target="_blank" rel="noopener noreferrer">episodio 9 del pódcast oficial</a> y <a href="https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-forever-raids-go-live-december-9/2437911/1" target="_blank" rel="noopener noreferrer">anuncio de Blizzard</a>.</p>'
             '<div class="divider"><h2>Prepárate</h2></div><div class="tiles">'
@@ -651,9 +656,9 @@ def bandas_page():
             '<a class="tile" href="../mazmorras/"><strong>Mazmorras y bandas</strong><span>Todo lo que trae Forever, de un vistazo.</span></a>'
             '<a class="tile" href="../builds-60/"><strong>Builds de nivel 60</strong><span>Prepara tu personaje para las bandas.</span></a></div>'
             f'<p class="fine">Fuente: <a href="{BLIZZ_BANDAS}" target="_blank" rel="noopener noreferrer">Blizzard: las bandas de WoW Forever, tamaños y cómo entrar</a> (20 de octubre de 2026). '
-            'Blizzard puede cambiar las fechas. Los nombres de los jefes y las pistas del pódcast, en <a href="../a-medias/">A medias</a>.</p>')
+            'Nombres de los jefes y ajustes: <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27" target="_blank" rel="noopener noreferrer">arreglos de Blizzard de diciembre</a> y <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302" target="_blank" rel="noopener noreferrer">su mensaje sobre la dificultad</a>.</p>')
     page('bandas-forever', 'Las bandas de WoW Forever y cómo entrar en Onyxia | Muchamiel',
-         'Cavernas del Túmulo, Cima Hyjal y Guarida de Onyxia abren el 9 de diciembre en WoW Forever. Dónde están, para cuántos jugadores y la cadena del Drakefire Amulet de cada facción.', body)
+         'Cavernas del Túmulo, Cima Hyjal y Guarida de Onyxia, ya abiertas en WoW Forever: dónde están, para cuántos jugadores, sus jefes y la cadena del Drakefire Amulet de cada facción.', body)
 
 
 # Van 22-10: la fiesta de fin de la beta (Blizzard, 22-10) en las dos facciones y lo que cuentan los jugadores (elementales en Ventormenta, botín del Núcleo de Magma).
@@ -796,8 +801,8 @@ A_MEDIAS = [  # (nivel, icono, título, texto, fuente)
     ('juego', 'inv_pants_cloth_14', 'Moonwoven Leggings: pantalones de tela para sanar que doblan el poder con los hechizos de noche',
      'Wowhead ha visto en las bandas unos pantalones de tela de sanador cuyo poder con los hechizos se duplica por la noche. Por los datos del cliente, sería de las 21:00 a las 5:30 de la hora del servidor. Encaja con lo que dijo el equipo en un pódcast sobre querer acabar con el «mejor equipo único», pero no hay confirmación oficial del efecto.',
      'Visto en el juego (Wowhead)'),
-    ('juego', 'inv_misc_note_01', 'Primera banda completada: Cima Hyjal cae antes que Barrow Deeps',
-     'Según Wowhead, el gremio Vexillum ha conseguido la primera muerte mundial de Cima Hyjal, derrotando a The Wild King, tras una carrera muy igualada con otros gremios. Barrow Deeps aún no estaba completada. Es un dato de la carrera, no un anuncio de Blizzard.',
+    ('juego', 'inv_misc_note_01', 'Las primeras bandas completadas: Cima Hyjal y, después, Barrow Deeps',
+     'Según Wowhead, el gremio Vexillum ha conseguido la primera muerte mundial de Cima Hyjal, derrotando a The Wild King, tras una carrera muy igualada con otros gremios. Barrow Deeps cayó el 15 de diciembre, tras el primer reinicio semanal: el gremio Ice Bear fue el primero en completar las tres bandas, con 22 de 22 jefes. Es un dato de la carrera, no un anuncio de Blizzard.',
      'Visto en el juego (Wowhead)'),
     ('juego', 'inv_misc_coin_01', 'Recorte masivo del coste de fabricación de más de 150 recetas',
      'Según Wowhead, los arreglos de estos días han bajado los materiales necesarios en más de 150 recetas: sobre todo menos barras de Thorium y Mithril, Globe of Water, Golden Pearl, Black Pearl, tintes y Elemental Air/Water. Algunas pierden o ganan un material y se ajustan encantamientos. La nota oficial solo menciona las recetas de reputación, así que el resto es lo que se ve en el juego.',
@@ -815,8 +820,8 @@ A_MEDIAS = [  # (nivel, icono, título, texto, fuente)
      'Blizzard explicó en su pódcast que mucha gente confunde la reputación con la Azeroth Commerce Authority o Durotar Supply and Logistics y el Favor del Mercader: la reputación se saca con los Craftsman\'s Writs y el Favor, con los Waylaid Crates. El truco: al llegar a Amistoso con tu facción, puedes entregar un Waylaid Crate completo junto con un Forged Delivery Receipt y también te da reputación. Lo vende el Uncertified Scribe de cada campamento (Dianne Softstep en Montañas Crestagrana para la Alianza, Kurvelk Shadowhoof en Los Baldíos para la Horda), así que ya no hace falta recorrer Azeroth para gastar los Writs. Aún no hay nota oficial con las cifras exactas.',
      'Wowhead (resumen del pódcast de Blizzard)'),
     ('confirmado', 'inv_misc_key_04', 'Barrow Deeps: puerta final y llave con reputación',
-     'Según el resumen que hace Wowhead del vídeo de Blizzard, en Barrow Deeps hay una gran puerta cerrada cerca de la entrada que lleva a la parte final de la prisión. Para abrirla habría que derrotar a los cinco primeros jefes: cada uno suelta un fragmento con el que se forjaría el Broach of the Wardens, objeto que solo se puede hacer con suficiente reputación con The Watchers. '
-     'El 3 de diciembre, en el pódcast oficial, un diseñador confirmó la idea general (una puerta sellada que se abre con reputación) y dijo que esperan que lleve <strong>más de una semana</strong> llegar a la parte final. Los detalles exactos (fragmentos, objeto) siguen sin estar por escrito.',
+     'Según el resumen que hace Wowhead del vídeo de Blizzard, en Barrow Deeps hay una gran puerta cerrada cerca de la entrada que lleva a la parte final de la prisión. Para abrirla hay que derrotar a los cinco primeros jefes: cada uno suelta un fragmento con el que se forja el Broach of the Wardens, objeto que solo se puede hacer con suficiente reputación con The Watchers. '
+     'El 3 de diciembre, en el pódcast oficial, un diseñador confirmó la idea general (una puerta sellada que se abre con reputación) y dijo que esperaban que llevase <strong>más de una semana</strong> llegar a la parte final. Así fue: según Wowhead, los tres últimos jefes solo se pudieron alcanzar tras el primer reinicio semanal, al juntar reputación de sobra. Blizzard no ha puesto por escrito los detalles exactos (fragmentos, objeto).',
      'Pódcast oficial, episodio 9 · Wowhead (resumen del vídeo de Blizzard)'),
     ('pista', 'inv_misc_note_01', 'Una banda nueva de 10 jugadores, con aire pirata',
      'Al final del episodio 9 del pódcast, Blizzard enseñó un avance de <strong>una banda de 10 jugadores de la que no habían hablado nunca</strong>, y dijeron que con las imágenes se podría adivinar de qué va. Wowhead interpreta por esas imágenes que tiene temática de piratas. No han dicho nombre ni fecha; la hoja de ruta ya habla de dos bandas nuevas (10 y 20 jugadores) para la primavera de 2027, pero no está claro si es una de ellas.',
@@ -977,16 +982,6 @@ A_MEDIAS = [  # (nivel, icono, título, texto, fuente)
     ('juego', 'trade_engineering', 'Objetos: planeador y elixir',
      '<strong>Planeador goblin ultraligero</strong>: 5 minutos de reutilización (antes 3). <strong>Elixir de sabiduría</strong>: 3 de intelecto durante 30 minutos (antes 6 durante una hora). La <strong>gema corrupta</strong> pide nivel 60.',
      'Versión del juego del 28 de octubre (servidores de lanzamiento). Blizzard no ha publicado notas · recopilado por <a href="https://foreverchanges.pro/patch-notes" target="_blank" rel="noopener noreferrer">ForeverChanges</a>'),
-    ('pista', 'inv_misc_head_dragon_01', 'Los jefes de las bandas nuevas',
-     'Blizzard confirma <strong>más de 20 jefes nuevos</strong> entre las Cavernas del Túmulo (8) y Cima Hyjal (13), pero no ha dicho sus nombres. En el pódcast admiten que algunos nombres ya se ven en el sistema de Legado. '
-     'Pistas que dieron: en las Cavernas, un jefe en el que te das una mejora de daño con un precio (si te pasas, mueres) y <strong>una pareja de arañas</strong>; '
-     'en Hyjal, un <strong>dios salvaje no-muerto con forma de crocolisco</strong> poseído (primero el cuerpo, luego el espíritu, y vuelta a empezar) y un jefe de «terror corporal».',
-     'Pódcast oficial, episodio 5'),
-    ('rumor', 'inv_misc_book_09', 'Los nombres que circulan',
-     'Salen de una demo de la BlizzCon y de los archivos de la beta. Cavernas del Túmulo: Deepscar Matriarch, Khalith the Dreadspinner, Amethrax, Ravus y Darlissa, Elder Tangleclaw, Well of Sorrow, Del&#39;lynar Songwood y Sonya Darkhallow. '
-     'Cima Hyjal: Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns, Nythus the Dreambound y The Wild King. '
-     'Pueden cambiar antes de diciembre.',
-     'Conquest Capped y Quissy (datos de la beta)'),
     ('pista', 'spell_fire_incinerate', 'Un Núcleo de Magma «renovado»',
      'Para el verano de 2027 Blizzard anuncia una «banda clásica renovada», sin decir cuál. En el pódcast, al preguntarles por el Núcleo de Magma, no quisieron dar detalles, pero dejaron caer que no será quedarse quieto pegando a Golemagg: '
      'tendrá algo más. Sin fecha ni confirmación de que sea esa banda.',
@@ -1153,7 +1148,7 @@ def a_medias_page():
             '<a href="https://conquestcapped.com/guides/wow-forever/wow-forever-barrow-deeps-guide/" target="_blank" rel="noopener noreferrer">Conquest Capped: Cavernas del Túmulo</a> · '
             '<a href="https://quissy.tv/forever/raids/hyjal-summit/" target="_blank" rel="noopener noreferrer">Quissy: Cima Hyjal</a>.</p>')
     page('a-medias', 'A medias: lo que aún no es seguro de WoW Forever | Muchamiel',
-         'Pistas de Blizzard, anuncios sin detalles y datos de la beta de WoW Forever, separados de lo confirmado: jefes de las bandas nuevas, Núcleo de Magma renovado, legendaria, Hardcore y más.', body)
+         'Pistas de Blizzard, anuncios sin detalles y datos de la beta de WoW Forever, separados de lo confirmado: la puerta final de las Cavernas del Túmulo, Núcleo de Magma renovado, legendaria, Hardcore y más.', body)
 
 
 # Van 26-10: noticia del repaso final de raciales (Blizzard, 26-10, notas de desarrollo). Los textos de cada racial, en raciales_15oct.RACIALES_26.
@@ -1188,13 +1183,13 @@ def raciales26_page():
             '<div class="tfo-stats"><div><b>7</b><span>razas cambian</span></div><div><b>+1 %</b><span>golpe del enano</span></div><div><b>60 %</b><span>velocidad del tauren</span></div><div><b>27 oct</b><span>reserva de nombres</span></div></div>'
             '<div class="divider"><h2>Raza a raza</h2></div><div class="rc-grid">' + cards + '</div>'
             '<p class="sub">▲ mejora · ▼ empeora · ● cambia. Elfos de la noche y gnomos no cambian. El 27 de octubre Blizzard añadió al aviso los cambios del orco (Blood Fury), el trol y el no-muerto, que se les habían olvidado.</p>'
-            '<div class="prepare"><h3>¿Te cambia la raza que elegir?</h3><p>Mañana, martes 27 a las 18:00 (hora peninsular)*, se abre la reserva de nombres y la creación de personajes. '
+            '<div class="prepare"><h3>¿Te cambia la raza que elegir?</h3><p>El martes 27 de octubre a las 18:00 (hora peninsular)* se abrió la reserva de nombres y la creación de personajes. '
             'Si dudabas de raza, míralo antes: el enano gana golpe, que siempre se agradece al principio, y el orco vuelve a ser la raza de los brujos y cazadores con mascota. '
             '<span class="latam">* En los servidores de América: México 14:00 · Chile y Argentina 17:00.</span></p></div>'
             '<div class="divider"><h2>Más</h2></div><div class="tiles">'
             '<a class="tile" href="../razas/"><strong>Razas</strong><span>Todas las raciales, ya al día.</span></a>'
             '<a class="tile" href="../cambios/"><strong>Notas del parche</strong><span>Todos los cambios, por clase.</span></a>'
-            '<a class="tile" href="../reserva-nombres/"><strong>Reserva de nombres</strong><span>Cómo hacerla mañana.</span></a>'
+            '<a class="tile" href="../reserva-nombres/"><strong>Reserva de nombres</strong><span>Cómo fue, paso a paso.</span></a>'
             '<a class="tile" href="../a-medias/"><strong>A medias</strong><span>Lo que aún no es seguro.</span></a></div>'
             '<p class="fine">Fuente: <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-updated-october-26/2360696/7" target="_blank" rel="noopener noreferrer">Blizzard: notas de desarrollo de WoW Forever, 26 de octubre</a>.</p>')
     page('raciales-forever', 'Cambian las raciales de WoW Forever antes del lanzamiento | Muchamiel',
@@ -1413,7 +1408,7 @@ def avisos_lanzamiento_page():
             '<li>Ajustes de clase publicados a las 06:55 (España)* del sábado 12. México*: 23:55 del viernes 11; Chile y Argentina*: 02:55 del sábado 12. Botín: 02:35 (España)*. <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1" target="_blank" rel="noopener noreferrer">Ver ajustes de sanadores</a> · <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/2" target="_blank" rel="noopener noreferrer">Ver guerrero</a> · <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1" target="_blank" rel="noopener noreferrer">Ver botín</a>.</li></ul></div>'
             '<div class="fact"><h3>Consumibles y arreglos del 11 de diciembre (Blizzard)</h3><ul>'
             '<li><strong>Elixires más largos:</strong> todos los elixires de estadísticas de 30 minutos duran ahora <strong>1 hora</strong>. Los que ya duraban una hora y las pociones cortas no cambian. Winterfall Firewater y Distilled Firewater duran 30 minutos (antes 20).</li>'
-            '<li><strong>Frascos más baratos:</strong> Flask of the Titans pide 20 Gromsblood y 6 Stonescale Oil (antes 30 y 10); Flask of Distilled Wisdom, 20 Dreamfoil y 6 Icecap; Flask of Supreme Power, 20 Dreamfoil y 6 Mountain Silversage; Flask of Chromatic Resistance, 20 Icecap y 6 Mountain Silversage. Además unas 20 recetas de elixires y pociones (Greater Mageblood, Phalanx, Ferocity, Cunning, Grizzly, Whale, Sages, Owl, Shadow Power, Major Mana, Mighty Rage…) gastan una hierba menos, y varias cambian Imbued Vial por Crystal Vial. <a href="../alchemy/">Guía de Alquimia</a>.</li>'
+            '<li><strong>Frascos más baratos:</strong> Flask of the Titans pide 20 Gromsblood y 6 Stonescale Oil (antes 30 y 10); Flask of Distilled Wisdom, 20 Dreamfoil y 6 Icecap; Flask of Supreme Power, 20 Dreamfoil y 6 Mountain Silversage; Flask of Chromatic Resistance, 20 Icecap y 6 Mountain Silversage. Además unas 20 recetas de elixires y pociones (Greater Mageblood, Phalanx, Ferocity, Cunning, Grizzly, Whale, Sages, Owl, Shadow Power, Major Mana, Mighty Rage…) gastan una hierba menos, y varias cambian Imbued Vial por Crystal Vial. <a href="../profesiones/alchemy/">Guía de Alquimia</a>.</li>'
             '<li><strong>Cajas de Undermine:</strong> la Damaged Undermine Supply Crate da bastantes más materiales (sobre todo hierbas de banda), mucha más probabilidad de material raro, y ahora puede traer Dark Rune y Death Lotus. Deja de dar Raw Winter Squid, Stonescale Eel, Devilsaur Leather y Huge Emerald.</li>'
             '<li><strong>Escudos y Drain Life de rangos bajos:</strong> Ice Barrier rangos 1-2 +20 % y 3 +10 %; Mana Shield rangos 1-4 +20 % y 5 +8 %; Fire Ward y Frost Ward rangos 1-3 +30 % y 4 +15 %; Power Word: Shield rangos 1-6 +30 %, 7 +20 %, 8 +15 %, 9 +7 %; Drain Life rangos 1-4 +20 % y 5 +9 %. Blizzard dice que es para subir más cómodo sin dar poder a nivel 60.</li>'
             '<li><strong>Cima Hyjal, Anara Chillwind:</strong> Singularity y Starfall hacen un 35 % menos de daño y ahora se pueden resistir; Starfall tarda 2 s más al empezar; Lunar Mark se recarga 7 s más lento, afecta a 5 objetivos (antes 6) y pega un 4 % menos; Lunar Fire se recarga 2 s antes y Lunar Venting baja un 35 %.</li>'
@@ -1630,7 +1625,7 @@ def dia1_page():
             '<li><strong>Zonas nuevas:</strong> el monte Hyjal, Shen\'dralas, Riverglades y la Isla de Zephras. <a href="../subir-nivel/">Cómo subir de nivel</a>.</li>'
             '<li><strong>El Legado:</strong> ventajas para toda tu cuenta. <a href="../legacy/">Cómo funciona</a>.</li>'
             '<li><strong>Nuevo campo de batalla, las Islas Lanza Negra:</strong> 15 contra 15, de nivel 30 a 60, frente al Marjal Revolcafango. Gana el primero que llega a 2.000 puntos.</li>'
-            '<li><strong>Las 9 mazmorras nuevas</strong>, del nivel 13 al 60: <a href="../mazmorras-nuevas/">dónde está cada una</a>. Las bandas abren el 9 de diciembre: <a href="../bandas-forever/">cómo entrar en Onyxia</a>.</li></ul>'
+            '<li><strong>Las 9 mazmorras nuevas</strong>, del nivel 13 al 60: <a href="../mazmorras-nuevas/">dónde está cada una</a>. Las bandas, abiertas desde el 9 de diciembre: <a href="../bandas-forever/">cómo entrar en Onyxia</a>.</li></ul>'
             '<div class="prepare"><h3>Si no puedes entrar</h3><p>Si te pide recuperar la cuenta, usa «¿No puedes iniciar sesión?» en la web de Battle.net. Si te la han robado, cambia la contraseña de tu correo y de Battle.net y añade el autenticador de Battle.net. '
             'Las primeras horas de un lanzamiento suele haber colas: paciencia, y no reinstales nada.</p></div>'
             f'<p class="fine">Fuentes: <a href="{BLIZZ_NUEVOS}" target="_blank" rel="noopener noreferrer">Blizzard: guía para jugadores nuevos</a> (28 de octubre) · '
@@ -1762,14 +1757,14 @@ def calendario_filas():
 def calendario_page():
     filas = ''.join(f'<tr><th>{E(f)}</th><td>{t}</td></tr>' for f, t in calendario_filas())
     body = ('<p class="eyebrow">WOW FOREVER · FECHAS CLAVE</p><h1>Calendario de WoW Forever</h1>'
-            '<p class="lead">Todas las fechas de WoW Forever en orden, desde el torneo de la beta hasta el lanzamiento y lo que llega después. '
+            '<p class="lead">Todas las fechas de WoW Forever en orden, desde el final de la beta y el lanzamiento hasta lo que llega en 2027. '
             'Cada una con su enlace, para que no se te escape ninguna.</p>'
             '<div class="divider"><h2>Fechas clave</h2></div><table class="keys">' + filas + '</table>'
             '<p class="fine">Hora peninsular. Prueba de estrés del 21: en México a las 15:00; en Chile y Argentina a las 18:00. Fin de la beta, el 23 a las 19:00: en México a las 11:00; en Chile y Argentina a las 14:00. ''Lanzamiento: en la península, las 00:00 del 5; en México, el 4 a las 17:00; en Chile y Argentina, el 4 a las 20:00. '
-            'Blizzard puede cambiar las fechas.</p>')
+            'Hardcore: en la península, las 00:00 del 5 de febrero; en México, el 4 a las 17:00; en Chile y Argentina, el 4 a las 20:00. Blizzard puede cambiar las fechas.</p>')
     page('calendario', 'Calendario de WoW Forever: todas las fechas clave | Muchamiel',
-         'Todas las fechas de WoW Forever en orden: la prueba de estrés gratis y el fin de la beta (21), '
-         'la reserva de nombres (27 de octubre al 3 de noviembre) y el lanzamiento (4 de noviembre).', body)
+         'Todas las fechas de WoW Forever en orden: el lanzamiento (4 de noviembre), las primeras bandas (9 de diciembre), '
+         'los reinos Hardcore (4 de febrero de 2027) y los parches de 2027.', body)
 
 
 def build_pages():
@@ -1843,13 +1838,13 @@ def build_pages():
             '<h3>Cambian las raciales a una semana del lanzamiento</h3><p>Humano, enano, orco, tauren, trol, no-muerto y célicos: qué gana y qué pierde cada raza en el repaso final de Blizzard.</p>'
             '</span></a>'
             '<a class="news-card" href="../a-medias/"><span class="badge-new">NUEVO</span><span><p class="eyebrow">PISTAS Y RUMORES · SIN CONFIRMAR</p>'
-            '<h3>A medias: lo que aún no es seguro</h3><p>Los jefes de las bandas nuevas, el Núcleo de Magma renovado, dónde están los portales escondidos y más, separado de lo confirmado y con su etiqueta. Con lo que contó el pódcast oficial.</p>'
+            '<h3>A medias: lo que aún no es seguro</h3><p>La puerta final de las Cavernas del Túmulo, el Núcleo de Magma renovado, dónde están los portales escondidos y más, separado de lo confirmado y con su etiqueta. Con lo que contó el pódcast oficial.</p>'
             '</span></a>'
             '<a class="news-card" href="../fin-beta/"><span><p class="eyebrow">BETA · TERMINADA EL 23 DE OCTUBRE</p>'
             '<h3>Fiesta de despedida de la beta: ataques y épicos en las dos facciones</h3><p>24 horas de evento en las zonas de inicio de la Alianza y de la Horda, con elementales en Ventormenta y botín del Núcleo de Magma. Más: reinos de Rol-JcJ y el podcast de fin de beta.</p>'
             '</span></a>'
-            '<a class="news-card" href="../bandas-forever/"><span class="badge-new">9 DIC</span><span><p class="eyebrow">BLIZZARD · BANDAS · 9 DE DICIEMBRE</p>'
-            '<h3>Las bandas de Forever y cómo entrar en Onyxia</h3><p>Cavernas del Túmulo, Cima Hyjal y Onyxia: dónde están, para cuántos y la cadena del Drakefire Amulet de cada facción.</p>'
+            '<a class="news-card" href="../bandas-forever/"><span><p class="eyebrow">BLIZZARD · BANDAS · ABIERTAS DESDE EL 9 DE DICIEMBRE</p>'
+            '<h3>Las bandas de Forever y cómo entrar en Onyxia</h3><p>Cavernas del Túmulo, Cima Hyjal y Onyxia: dónde están, para cuántos, sus jefes y la cadena del Drakefire Amulet de cada facción.</p>'
             '</span></a>'
             '<a class="news-card" href="../mazmorras-nuevas/"><span><p class="eyebrow">BLIZZARD · 20 DE OCTUBRE</p>'
             '<h3>Las 9 mazmorras nuevas de WoW Forever</h3><p>Del nivel 13 al 60: dónde está cada una y qué cuenta Blizzard. Más las novedades de la semana: mano dura con el oro comprado y el podcast de PvP.</p>'
@@ -1875,12 +1870,12 @@ def build_pages():
          'Noticias y vídeos de WoW Forever de Muchamiel: avisos y arreglos de Blizzard desde el lanzamiento, clases, razas, profesiones, la beta y el torneo The Forever Open de 100.000 $ (17 y 18 de octubre).', body)
     # Sorteos
     body = ('<p class="eyebrow">SORTEOS EN MARCHA</p><h1>Sorteos de Muchamiel</h1>'
-            '<p class="lead">WoW gratis por apoyar al canal. Cada meta que se alcanza, se sortea. Así de sencillo.</p>' + roads() +
+            '<p class="lead">Premios por apoyar al canal. Cada meta que se alcanza, se sortea. Así de sencillo.</p>' + roads() +
             '<div class="divider"><h2>Qué se sortea</h2></div><div class="cards3">'
             + ('<div class="prize"><span class="tag">META CONSEGUIDA</span><h3>1 año de WoW</h3><p>Su YouTube ya ha pasado de los <strong>90.000 suscriptores</strong>. Muchamiel anunciará en directo cuándo lo sortea.</p>' if STATS['yt_subs'] >= 90000 else '<div class="prize"><span class="tag">EN MARCHA</span><h3>1 año de WoW</h3><p>Al llegar a <strong>90.000 suscriptores en YouTube</strong>. Solo tienes que suscribirte.</p>')
             + f'<a class="btn yt" href="{YT_SUB}" target="_blank" rel="noopener noreferrer">Suscribirme</a></div>'
-            '<div class="prize"><span class="tag">EN MARCHA</span><h3>Otro año de WoW</h3><p>Al llegar a <strong>100.000 suscriptores en YouTube</strong>. El gran objetivo del canal: Road to 100K.</p>'
-            f'<a class="btn yt" href="{YT_SUB}" target="_blank" rel="noopener noreferrer">Suscribirme</a></div>'
+            '<div class="prize"><span class="tag">EN MARCHA</span><h3>PS5, Xbox o portátil</h3><p>Al llegar a <strong>100.000 suscriptores en YouTube</strong>: una PS5 Digital, una Xbox Series S o un portátil, a elegir por el ganador, con premios sorpresa por el camino. Se participa gratis en la página del sorteo.</p>'
+            '<a class="btn yt" href="https://muchamielwow.github.io/marcas/sorteo/">Participar en el sorteo</a></div>'
             '<div class="prize"><span class="tag">EN MARCHA</span><h3>1 año de WoW</h3><p>Al llegar a <strong>2.000 subs en Twitch</strong>. Si tienes Amazon Prime, tu sub de Prime Gaming es gratis cada mes: úsala aquí.</p>'
             '<a class="btn tw" href="https://www.twitch.tv/subs/muchamiel" target="_blank" rel="noopener noreferrer">Suscribirme</a></div></div>'
             '<div class="divider"><h2>Sorteos en directo</h2></div>'
@@ -1892,7 +1887,7 @@ def build_pages():
             f'<a class="btn donar" href="{DONAR}" target="_blank" rel="noopener noreferrer">Donar</a></div>'
             '<p class="fine">Las condiciones, fechas y ganadores de cada sorteo los anuncia Muchamiel en sus canales; esta página solo los recopila.</p>')
     page('sorteos', 'Sorteos de Muchamiel: WoW gratis, Road to 100K y Road to 2K subs',
-         'Sorteos activos de Muchamiel: 1 año de WoW a los 90K y otro año a los 100K suscriptores en YouTube, y 1 año de WoW a los 2.000 subs de Twitch.', body)
+         'Sorteos activos de Muchamiel: 1 año de WoW a los 90K suscriptores en YouTube, una PS5, una Xbox o un portátil a los 100K, y 1 año de WoW a los 2.000 subs de Twitch.', body)
     # Muchamiel
     bios = ''.join(f'<a class="bio" href="{u}" target="_blank" rel="noopener noreferrer"><strong>{E(n)}</strong><small>{E(c)}</small><q>{E(b)}</q></a>' for n, u, c, b in BIOS)
     bios += f'<a class="bio" href="{DISCORD}" target="_blank" rel="noopener noreferrer"><strong>Discord</strong><small>La comunidad</small><q>Únete al servidor para hablar de WoW, torneos y directos.</q></a>'
@@ -2243,7 +2238,7 @@ def footer(base):
                                 ('Directo en Twitch', TWITCH), ('Donar a Muchamiel', DONAR)])
             + col('Patrocinadores', [('Colaboraciones', base + 'colaboraciones/'), ('Contacto profesional', base + 'colaboraciones/#contacto'), ('Patreon', PATREON), ('Discord', DISCORD)])
             + f'</div><div class="foot-partners"><h4>Colaboran con Muchamiel</h4><div>{partners}</div></div>'
-            '<div class="foot-legal"><p>© 2026 Comunidad de Muchamiel · Guía no oficial, hecha por y para la comunidad. Datos de la beta consultados el 9 de octubre de 2026; '
+            '<div class="foot-legal"><p>© 2026 Comunidad de Muchamiel · Guía no oficial, hecha por y para la comunidad. Contenido al día con lo que publica Blizzard; '
             'builds y macros son propuestas para practicar.</p>'
             '<p>World of Warcraft, Warcraft y Blizzard Entertainment son marcas comerciales o registradas de Blizzard Entertainment, Inc. Arte e iconos: Blizzard Entertainment. '
             'Datos de talentos y raciales: <a href="https://talentsforever.com/" target="_blank" rel="noopener noreferrer">Talents Forever</a> '

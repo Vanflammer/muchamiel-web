@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-12-20",
   "intro": {
-    "es": "¿No sabes qué clase elegir? Aquí tienes las 9 clases de WoW Forever comparadas para alguien que empieza: lo difícil que es, lo rápido que sube, qué hace en grupo y qué tal va en JcJ. Debajo, una clasificación por niveles de cada rama. Un aviso antes de nada: las bandas abren el 9 de diciembre, así que <b>todavía no hay registros de combate de banda</b>, y Blizzard sigue retocando clases cada semana (chamán Mejora, brujo Aflicción, druida Equilibrio…). Elige la clase que te divierta: la diferencia entre ramas se nota en las bandas de élite, no en tus primeras semanas.",
-    "en": "Not sure which class to pick? Here are all 9 WoW Forever classes compared for a new player: how hard they are, how fast they level, what they do in a group and how they fare in PvP. Below that you'll find a tier list for every spec. One warning up front: raids open on December 9, so <b>there are no raid combat logs yet</b>, and Blizzard keeps adjusting classes every week (Enhancement shaman, Affliction warlock, Balance druid…). Pick the class you enjoy: the gap between specs matters in top-end raiding, not in your first few weeks."
+    "es": "¿No sabes qué clase elegir? Aquí tienes las 9 clases de WoW Forever comparadas para alguien que empieza: lo difícil que es, lo rápido que sube, qué hace en grupo y qué tal va en JcJ. Debajo, una clasificación por niveles de cada rama. Un aviso antes de nada: las bandas abrieron el 9 de diciembre, pero <b>esta clasificación todavía no usa sus registros de combate</b>, y Blizzard ha retocado muchas clases en diciembre. Elige la clase que te divierta: la diferencia entre ramas se nota en las bandas de élite, no en tus primeras semanas.",
+    "en": "Not sure which class to pick? Here are all 9 WoW Forever classes compared for a new player: how hard they are, how fast they level, what they do in a group and how they fare in PvP. Below that you'll find a tier list for every spec. One warning up front: raids opened on December 9, but <b>this ranking doesn't use their combat logs yet</b>, and Blizzard has adjusted many classes in December. Pick the class you enjoy: the gap between specs matters in top-end raiding, not in your first few weeks."
   },
   "clases": [
     {
@@ -197,8 +197,8 @@
   ],
   "tier": {
     "nota": {
-      "es": "<b>Léelo antes de mirar las letras.</b> Las bandas abren el 9 de diciembre y todavía no hay registros de combate de banda. Estas listas son una <b>media nuestra</b> de las clasificaciones provisionales publicadas antes del lanzamiento: las de Seemeta (28-10) y RankedBoost (JcJ, octubre), las listas por papel de Noobtoboss (19-10) y una simulación de daño del 21-10. Todas se basan en los talentos de antes del lanzamiento y en lo que cada rama aporta, no en partidas reales. Desde entonces Blizzard ha cambiado varias ramas: el chamán Mejora (Stormstrike y Maelstrom Weapon), el brujo Aflicción (Wrack), el druida Equilibrio (talentos rehechos y +10 % de daño en Moonkin Form, el 25-11), las mascotas del cazador y del brujo, y más ajustes que llegarán con datos de banda. Cada rama se compara con las de su papel (tanques con tanques, sanadores con sanadores, daño con daño). Tómalo como una primera idea: la rehacemos cuando haya registros de banda.",
-      "en": "<b>Read this before looking at the letters.</b> Raids open on December 9 and there are no raid combat logs yet. These lists are <b>our average</b> of the provisional rankings published before launch: Seemeta (Oct 28) and RankedBoost (PvP, October), Noobtoboss's role lists (Oct 19) and a damage simulation from Oct 21. All of them are based on pre-launch talents and what each spec brings, not on real play. Since then Blizzard has changed several specs: Enhancement shaman (Stormstrike and Maelstrom Weapon), Affliction warlock (Wrack), Balance druid (reworked talents and +10% damage in Moonkin Form, Nov 25), hunter and warlock pets, with more tuning to come once there's raid data. Each spec is compared within its role (tanks with tanks, healers with healers, damage with damage). Treat it as a first impression: we'll redo it once there are raid logs."
+      "es": "<b>Léelo antes de mirar las letras.</b> Las bandas abrieron el 9 de diciembre, pero aquí todavía no usamos sus registros de combate. Estas listas son una <b>media nuestra</b> de las clasificaciones provisionales publicadas antes del lanzamiento: las de Seemeta (28-10) y RankedBoost (JcJ, octubre), las listas por papel de Noobtoboss (19-10) y una simulación de daño del 21-10. Todas se basan en los talentos de antes del lanzamiento y en lo que cada rama aporta, no en partidas reales. Desde entonces Blizzard ha cambiado varias ramas: el chamán Mejora (Stormstrike y Maelstrom Weapon), el brujo Aflicción (Wrack), el druida Equilibrio (talentos rehechos y +10 % de daño en Moonkin Form, el 25-11), las mascotas del cazador y del brujo, y varias clases más el 4, el 7 y el 15 de diciembre (el cazador baja; los sanadores paladín, sacerdote y chamán suben). Cada rama se compara con las de su papel (tanques con tanques, sanadores con sanadores, daño con daño). Tómalo como una primera idea: la reharemos cuando los registros de banda sean estables.",
+      "en": "<b>Read this before looking at the letters.</b> Raids opened on December 9, but we don't use their combat logs here yet. These lists are <b>our average</b> of the provisional rankings published before launch: Seemeta (Oct 28) and RankedBoost (PvP, October), Noobtoboss's role lists (Oct 19) and a damage simulation from Oct 21. All of them are based on pre-launch talents and what each spec brings, not on real play. Since then Blizzard has changed several specs: Enhancement shaman (Stormstrike and Maelstrom Weapon), Affliction warlock (Wrack), Balance druid (reworked talents and +10% damage in Moonkin Form, Nov 25), hunter and warlock pets, and several more classes on December 4, 7 and 15 (hunters down; paladin, priest and shaman healers up). Each spec is compared within its role (tanks with tanks, healers with healers, damage with damage). Treat it as a first impression: we'll redo it once raid logs settle."
     },
     "pve": [
       {
@@ -338,8 +338,8 @@
         "en": "What do raids need?"
       },
       "respuesta": {
-        "es": "Siempre faltan tanques y sanadores, así que si tanqueas (guerrero, paladín, druida) o curas (sacerdote, chamán, paladín, druida) encontrarás grupo antes. Daño hay de sobra. Las bandas de Forever abren el 9 de diciembre.",
-        "en": "Tanks and healers are always in short supply, so if you tank (warrior, paladin, druid) or heal (priest, shaman, paladin, druid) you'll find a group faster. Damage dealers are plentiful. Forever raids open on December 9."
+        "es": "Siempre faltan tanques y sanadores, así que si tanqueas (guerrero, paladín, druida) o curas (sacerdote, chamán, paladín, druida) encontrarás grupo antes. Daño hay de sobra. Las bandas de Forever ya están abiertas (desde el 9 de diciembre).",
+        "en": "Tanks and healers are always in short supply, so if you tank (warrior, paladin, druid) or heal (priest, shaman, paladin, druid) you'll find a group faster. Damage dealers are plentiful. Forever raids are open now (since December 9)."
       }
     },
     {
@@ -358,8 +358,8 @@
         "en": "Should I pick the spec at the top of the list?"
       },
       "respuesta": {
-        "es": "No hace falta. Las listas son teoría hasta que haya registros de banda, y en mazmorras y en tus primeras bandas cualquier rama sirve si la juegas bien. Elige lo que te divierta: es lo que harás durante cientos de horas.",
-        "en": "You don't need to. The lists are theory until there are raid logs, and any spec works in dungeons and early raids if you play it well. Pick what you enjoy: you'll be doing it for hundreds of hours."
+        "es": "No hace falta. Las listas son orientativas, y en mazmorras y en tus primeras bandas cualquier rama sirve si la juegas bien. Elige lo que te divierta: es lo que harás durante cientos de horas.",
+        "en": "You don't need to. The lists are only a rough guide, and any spec works in dungeons and early raids if you play it well. Pick what you enjoy: you'll be doing it for hundreds of hours."
       }
     },
     {
