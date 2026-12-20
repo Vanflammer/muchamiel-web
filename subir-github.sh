@@ -17,6 +17,8 @@ git -C $G fetch -q origin && git -C $G reset -q --hard origin/main
 # marcas/ es de Muchamiel (su media kit, que sube él desde GitHub): no se borra ni se pisa (Van 16-10).
 find $G -mindepth 1 -maxdepth 1 ! -name .git ! -name .nojekyll ! -name .github ! -name marcas -exec rm -rf {} +
 cp -r web/dist/. $G/
+# 20-12: los datos que escribe la tarea de GitHub no se pisan ni se borran (como en publicar.yml)
+for d in avisos-blizzard.json directo.json youtube-feed.xml youtube.json; do git -C $G checkout -q HEAD -- "datos/$d" 2>/dev/null || true; done
 rm -f $G/_worker.js $G/_routes.json $G/_fuentes.html
 cp avisos_blizzard.py $G/.github/avisos_blizzard.py
 cp youtube_directo.py $G/.github/youtube_directo.py
