@@ -2,7 +2,7 @@
  "_readme": "talentsforever.com data export. Fan-made WoW Forever talent calculator; talents, racials, Legacy perks and the class spellbooks come from the WoW Forever client's own data files (the site began as frame-by-frame reads of the BlizzCon 2026 demo), so numbers can lag live tuning. A class can carry the server's hotfixes over the build it was read from, where the client's files do not have them: that class's talents.source line says so and names the days, and a spell rank a hotfix changed names it in its src. talents: per class, trees with talents (row/col are 1-based grid positions, max is the rank cap, desc lists the tooltip text of each rank, rank 1 first, as the client's files give it at level 60, or in the game's own words where a rank was read in game; confirmed lists the ranks whose text is real and not an estimate, which is every rank for trees from the beta client; classic compares the talent with Classic Era: status same, moved, changed or new, Classic's tree, row, col, rank count and rank 1 text, and renamed, note or replaces where they apply). spellbooks: per class, every trainer spell to level 60 with every rank (levels = the level each rank is learned at; checked = that class's city trainer was read in game, the rest are from the files only; the General tab is kept by hand from the demo and in-game reads). spell_desc: tooltip text keyed class|spell|rank, s=beta means the beta client's text at level 60 with no gear, s=demo means read off the BlizzCon demo footage, or read in game where src begins Read in game, s=classic means Wowhead Classic fallback, nt=1, 2, 3 or 4 means the class trainer does not sell that rank (1 portal trainer, 2 tome, quest or drop, 3 comes with the talent: taking the talent puts it in the book, 4 not sold by the class trainer, checked in game, and where it is learned is not known yet), ns=quest means a class quest teaches it (Wowhead Forever and Blizzard's notes), not a trainer read. racials and legacy: racial abilities and the Legacy perk trees. changelog: what changed on the site, newest first. License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). You may copy, adapt and republish this data, including commercially, as long as you credit talentsforever.com with a link. Game names, icons and tooltip text belong to Blizzard Entertainment.",
  "license": "CC-BY-4.0",
  "attribution": "Data from talentsforever.com (https://talentsforever.com)",
- "generated": "2026-12-12",
+ "generated": "2026-12-21",
  "talents": {
   "Warrior": {
    "icon": "class_warrior",
@@ -245,15 +245,15 @@
        "passive": false,
        "icon": "inv_spear_01",
        "desc": [
-        "A brutal attack that deals 75% weapon damage and generates 15 Rage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage absorb. Mounted targets are dismounted."
+        "A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
-       "hotfix": "2026-12-12",
-       "cost": "Melee Range | Instant | 20 sec cooldown | Requires Battle Stance",
+       "hotfix": "2026-12-15",
+       "cost": "Melee Range | Instant | 15 sec cooldown | Requires Battle Stance",
        "classic": {
         "status": "new"
        }
@@ -458,17 +458,18 @@
        "passive": false,
        "icon": "ability_warrior_savageblow",
        "desc": [
-        "A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec."
+        "A vicious strike that deals 150% weapon damage plus 127 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
+       "hotfix": "2026-12-15",
        "req": "Sweeping Strikes",
        "cost": "30 Rage | Melee Range | Instant | 6 sec cooldown",
        "classic": {
-        "status": "same",
+        "status": "changed",
         "tree": "Arms",
         "row": 7,
         "col": 2,
@@ -721,11 +722,11 @@
        "passive": true,
        "icon": "spell_shadow_unholyfrenzy",
        "desc": [
-        "Gives you a 30% chance to deal 2% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 5% increased Physical damage for 12 sec after being the victim of a critical strike.",
-        "Gives you a 30% chance to deal 4% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 10% increased Physical damage for 12 sec after being the victim of a critical strike.",
-        "Gives you a 30% chance to deal 6% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 15% increased Physical damage for 12 sec after being the victim of a critical strike.",
-        "Gives you a 30% chance to deal 8% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 20% increased Physical damage for 12 sec after being the victim of a critical strike.",
-        "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage for 12 sec after being the victim of a critical strike."
+        "Gives you a 30% chance to deal 2% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 5% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+        "Gives you a 30% chance to deal 4% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 10% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+        "Gives you a 30% chance to deal 6% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 15% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+        "Gives you a 30% chance to deal 8% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 20% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+        "Gives you a 30% chance to deal 10% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec."
        ],
        "complete": true,
        "confirmed": [
@@ -736,7 +737,7 @@
         5
        ],
        "src": "beta",
-       "hotfix": "2026-12-12",
+       "hotfix": "2026-12-15",
        "classic": {
         "status": "changed",
         "tree": "Fury",
@@ -1095,27 +1096,24 @@
       },
       {
        "name": "Iron Will",
-       "max": 5,
+       "max": 3,
        "row": 1,
        "col": 3,
        "passive": true,
        "icon": "spell_magic_magearmor",
        "desc": [
-        "Reduces the duration of Stun and Fear effects inflicted on you by 3%.",
-        "Reduces the duration of Stun and Fear effects inflicted on you by 6%.",
-        "Reduces the duration of Stun and Fear effects inflicted on you by 9%.",
-        "Reduces the duration of Stun and Fear effects inflicted on you by 12%.",
+        "Reduces the duration of Stun and Fear effects inflicted on you by 5%.",
+        "Reduces the duration of Stun and Fear effects inflicted on you by 10%.",
         "Reduces the duration of Stun and Fear effects inflicted on you by 15%."
        ],
        "complete": true,
        "confirmed": [
         1,
         2,
-        3,
-        4,
-        5
+        3
        ],
        "src": "beta",
+       "hotfix": "2026-12-15",
        "classic": {
         "status": "changed",
         "tree": "Protection",
@@ -1479,11 +1477,11 @@
        "passive": true,
        "icon": "inv_shield_04",
        "desc": [
-        "Increases all damage you deal by 2% while a shield is equipped.",
-        "Increases all damage you deal by 4% while a shield is equipped.",
-        "Increases all damage you deal by 6% while a shield is equipped.",
-        "Increases all damage you deal by 8% while a shield is equipped.",
-        "Increases all damage you deal by 10% while a shield is equipped."
+        "Increases all Physical damage you deal by 2% while a shield is equipped.",
+        "Increases all Physical damage you deal by 4% while a shield is equipped.",
+        "Increases all Physical damage you deal by 6% while a shield is equipped.",
+        "Increases all Physical damage you deal by 8% while a shield is equipped.",
+        "Increases all Physical damage you deal by 10% while a shield is equipped."
        ],
        "complete": true,
        "confirmed": [
@@ -1494,6 +1492,7 @@
         5
        ],
        "src": "beta",
+       "hotfix": "2026-12-21",
        "classic": {
         "status": "changed",
         "tree": "Protection",
@@ -1553,7 +1552,7 @@
      ]
     }
    ],
-   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Warrior numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Warrior trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Warrior trees carry the server's hotfixes of 4 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Warrior trees carry the server's hotfixes of 6 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. Some Warrior numbers follow Blizzard's development notes of 12 Dec 2026, ahead of any game data.",
+   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Warrior numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Warrior trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Warrior trees carry the server's hotfixes of 4 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Warrior trees carry the server's hotfixes of 6 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Warrior trees carry the server's hotfixes of 15 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Warrior trees carry the server's hotfixes of 21 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
    "classic_total": 52
   },
   "Paladin": {
@@ -1784,7 +1783,7 @@
         5
        ],
        "src": "beta",
-       "hotfix": "2026-12-12",
+       "hotfix": "2026-12-15",
        "req": "Reverence",
        "classic": {
         "status": "changed",
@@ -1847,8 +1846,8 @@
        "passive": true,
        "icon": "ability_paladin_infusionoflight",
        "desc": [
-        "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light casts by 0.5 sec for 15 sec.",
-        "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light casts by 1.0 sec for 15 sec."
+        "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 0.5 sec for 15 sec.",
+        "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 1.0 sec for 15 sec."
        ],
        "complete": true,
        "confirmed": [
@@ -1856,7 +1855,7 @@
         2
        ],
        "src": "beta",
-       "hotfix": "2026-12-12",
+       "hotfix": "2026-12-15",
        "classic": {
         "status": "new"
        }
@@ -1876,7 +1875,7 @@
         1
        ],
        "src": "beta",
-       "hotfix": "2026-12-12",
+       "hotfix": "2026-12-15",
        "cost": "40 yd range | Instant",
        "classic": {
         "status": "new"
@@ -1918,7 +1917,7 @@
         1
        ],
        "src": "beta",
-       "hotfix": "2026-12-12",
+       "hotfix": "2026-12-15",
        "cost": "160 Mana | Enemy: 20 yd range | Friendly: 40 yd range | Instant | 10 sec cooldown",
        "classic": {
         "status": "changed",
@@ -2000,9 +1999,9 @@
         1
        ],
        "src": "beta",
-       "hotfix": "2026-12-12",
+       "hotfix": "2026-12-15",
        "req": "Holy Shock",
-       "cost": "584 Mana | 40 yd range | 1.5 sec cast | 6 sec cooldown",
+       "cost": "585 Mana | 40 yd range | 1.5 sec cast | 6 sec cooldown",
        "classic": {
         "status": "new"
        }
@@ -3015,7 +3014,7 @@
      ]
     }
    ],
-   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Paladin numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Paladin trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Paladin trees carry the server's hotfixes of 25 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Paladin trees carry the server's hotfixes of 4 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. Some Paladin numbers follow Blizzard's development notes of 12 Dec 2026, ahead of any game data.",
+   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Paladin numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Paladin trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Paladin trees carry the server's hotfixes of 25 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Paladin trees carry the server's hotfixes of 4 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Paladin trees carry the server's hotfixes of 15 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
    "classic_total": 44
   },
   "Hunter": {
@@ -6450,7 +6449,7 @@
         1
        ],
        "src": "beta",
-       "hotfix": "2026-12-12",
+       "hotfix": "2026-12-15",
        "req": "Improved Power Word: Shield",
        "classic": {
         "status": "new"
@@ -6464,14 +6463,14 @@
        "passive": false,
        "icon": "spell_holy_penance",
        "desc": [
-        "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 266 healing to an ally, instantly and every 1 sec for 2 sec."
+        "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 259 healing to an ally, instantly and every 1 sec for 2 sec."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
-       "hotfix": "2026-12-12",
+       "hotfix": "2026-12-15",
        "cost": "150 Mana | Enemy: 36 yd range | Friendly: 40 yd range | Channeled | 12 sec cooldown",
        "classic": {
         "status": "new"
@@ -6536,14 +6535,14 @@
        "passive": false,
        "icon": "spell_holy_powerinfusion",
        "desc": [
-        "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec. Always applies to you as well."
+        "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
-       "hotfix": "2026-12-12",
+       "hotfix": "2026-12-15",
        "req": "Penance",
        "cost": "20% of base mana | 30 yd range | Instant | 3 min cooldown",
        "classic": {
@@ -7573,7 +7572,7 @@
      ]
     }
    ],
-   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. The Priest trees carry the server's hotfixes of 17 to 18 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Priest trees carry the server's hotfixes of 4 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. Some Priest numbers follow Blizzard's development notes of 12 Dec 2026, ahead of any game data.",
+   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. The Priest trees carry the server's hotfixes of 17 to 18 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Priest trees carry the server's hotfixes of 4 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Priest trees carry the server's hotfixes of 15 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
    "classic_total": 47
   },
   "Shaman": {
@@ -8638,7 +8637,7 @@
         5
        ],
        "src": "beta",
-       "hotfix": "2026-12-12",
+       "hotfix": "2026-12-15",
        "classic": {
         "status": "changed",
         "tree": "Restoration",
@@ -8918,7 +8917,7 @@
         1
        ],
        "src": "beta",
-       "hotfix": "2026-12-12",
+       "hotfix": "2026-12-15",
        "cost": "10 Mana | Instant | 5 min cooldown | Tools: Water Totem",
        "classic": {
         "status": "changed",
@@ -8993,11 +8992,11 @@
        "passive": true,
        "icon": "spell_frost_wizardmark",
        "desc": [
-        "Increases the effectiveness of your healing spells by 2%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.1 sec.",
-        "Increases the effectiveness of your healing spells by 4%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.2 sec.",
-        "Increases the effectiveness of your healing spells by 6%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.3 sec.",
-        "Increases the effectiveness of your healing spells by 8%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.4 sec.",
-        "Increases the effectiveness of your healing spells by 10%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.5 sec."
+        "Increases the effectiveness of your healing spells by 2% and reduces the cast time of Healing Wave and Chain Heal by 0.1 sec.",
+        "Increases the effectiveness of your healing spells by 4% and reduces the cast time of Healing Wave and Chain Heal by 0.2 sec.",
+        "Increases the effectiveness of your healing spells by 6% and reduces the cast time of Healing Wave and Chain Heal by 0.3 sec.",
+        "Increases the effectiveness of your healing spells by 8% and reduces the cast time of Healing Wave and Chain Heal by 0.4 sec.",
+        "Increases the effectiveness of your healing spells by 10% and reduces the cast time of Healing Wave and Chain Heal by 0.5 sec."
        ],
        "complete": true,
        "confirmed": [
@@ -9008,7 +9007,7 @@
         5
        ],
        "src": "beta",
-       "hotfix": "2026-12-12",
+       "hotfix": "2026-12-15",
        "classic": {
         "status": "changed",
         "tree": "Restoration",
@@ -9033,7 +9032,7 @@
         1
        ],
        "src": "beta",
-       "hotfix": "2026-12-12",
+       "hotfix": "2026-12-15",
        "req": "Healing Way",
        "cost": "150 Mana | 40 yd range | Instant | 8 sec cooldown",
        "classic": {
@@ -9057,7 +9056,7 @@
      ]
     }
    ],
-   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Shaman numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Shaman trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Shaman trees carry the server's hotfixes of 10 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Shaman trees carry the server's hotfixes of 4 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. Some Shaman numbers follow Blizzard's development notes of 12 Dec 2026, ahead of any game data.",
+   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Shaman numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Shaman trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Shaman trees carry the server's hotfixes of 10 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Shaman trees carry the server's hotfixes of 4 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Shaman trees carry the server's hotfixes of 15 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
    "classic_total": 46
   },
   "Mage": {
@@ -10506,11 +10505,11 @@
        "passive": true,
        "icon": "spell_frost_chillingblast",
        "desc": [
-        "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 20% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
-        "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 40% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
-        "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 60% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
-        "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 80% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
-        "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 100% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times."
+        "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 20% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+        "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 40% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+        "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 60% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+        "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 80% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+        "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 100% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times."
        ],
        "complete": true,
        "confirmed": [
@@ -10521,7 +10520,7 @@
         5
        ],
        "src": "beta",
-       "hotfix": "2026-11-03",
+       "hotfix": "2026-12-14",
        "classic": {
         "status": "changed",
         "tree": "Frost",
@@ -10539,13 +10538,14 @@
        "passive": false,
        "icon": "spell_ice_lament",
        "desc": [
-        "Shield yourself, absorbing 447 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage."
+        "Shield yourself, absorbing 537 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage."
        ],
        "complete": true,
        "confirmed": [
         1
        ],
        "src": "beta",
+       "hotfix": "2026-12-11",
        "req": "Cold Snap",
        "cost": "305 Mana | Instant | 30 sec cooldown",
        "classic": {
@@ -10569,7 +10569,7 @@
      ]
     }
    ],
-   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Mage numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Mage trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
+   "source": "Talent trees and every rank's text from the WoW Forever client, build 1.60.1.70755. Some Mage numbers follow Blizzard's development notes of 2 Nov 2026, ahead of any game data. The Mage trees carry the server's hotfixes of 3 Nov 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Mage trees carry the server's hotfixes of 11 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files. The Mage trees carry the server's hotfixes of 14 Dec 2026 over that build, read from the game's hotfix data and cross-checked with Blizzard's notes or Wowhead's tooltips; those are not in the client's files.",
    "classic_total": 49
   },
   "Warlock": {
@@ -24737,15 +24737,17 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+   "d": "A vicious strike that deals 150% weapon damage plus 127 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 40",
    "id": 12294,
    "sc": "Physical",
    "nt": 3,
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cd": "A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec."
   },
   "Warrior|Mortal Strike|Rank 2": {
    "l": [
@@ -24758,14 +24760,16 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "A vicious strike that deals weapon damage plus 110 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+   "d": "A vicious strike that deals 150% weapon damage plus 165 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 48",
    "id": 21551,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cd": "A vicious strike that deals weapon damage plus 110 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec."
   },
   "Warrior|Mortal Strike|Rank 3": {
    "l": [
@@ -24778,14 +24782,16 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "A vicious strike that deals weapon damage plus 135 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+   "d": "A vicious strike that deals 150% weapon damage plus 202 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 54",
    "id": 21552,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cd": "A vicious strike that deals weapon damage plus 135 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec."
   },
   "Warrior|Mortal Strike|Rank 4": {
    "l": [
@@ -24798,14 +24804,16 @@
      "6 sec cooldown"
     ]
    ],
-   "d": "A vicious strike that deals weapon damage plus 160 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+   "d": "A vicious strike that deals 150% weapon damage plus 240 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 60",
    "id": 21553,
    "sc": "Physical",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "r",
+   "cd": "A vicious strike that deals weapon damage plus 160 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec."
   },
   "Warrior|Overpower|Rank 1": {
    "l": [
@@ -25110,16 +25118,16 @@
     ],
     [
      "Instant",
-     "20 sec cooldown"
+     "15 sec cooldown"
     ],
     [
      "Requires Battle Stance",
      ""
     ]
    ],
-   "d": "A brutal attack that deals 75% weapon damage and generates 15 Rage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage absorb. Mounted targets are dismounted.",
+   "d": "A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 25",
    "id": 1310222,
@@ -28131,7 +28139,7 @@
    ],
    "d": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 264 to 284 healing to an ally.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 30",
    "id": 1311606,
@@ -28158,7 +28166,7 @@
    ],
    "d": "Blasts the target with Holy energy, causing 175 to 189 Holy damage to an enemy, or 360 to 388 healing to an ally.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 40",
    "id": 20473,
@@ -28193,9 +28201,9 @@
      "10 sec cooldown"
     ]
    ],
-   "d": "Blasts the target with Holy energy, causing 248 to 268 Holy damage to an enemy, or 532 to 572 healing to an ally.",
+   "d": "Blasts the target with Holy energy, causing 248 to 268 Holy damage to an enemy, or 531 to 573 healing to an ally.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 48",
    "id": 20929,
@@ -28232,7 +28240,7 @@
    ],
    "d": "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 738 to 798 healing to an ally.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 56",
    "id": 20930,
@@ -28397,7 +28405,7 @@
   "Paladin|Light's Vigil|Rank 1": {
    "l": [
     [
-     "584 Mana",
+     "585 Mana",
      "40 yd range"
     ],
     [
@@ -28407,7 +28415,7 @@
    ],
    "d": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 325 to 343. Only one Vigil per Paladin may be active in each party.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 40",
    "id": 1310911,
@@ -28429,7 +28437,7 @@
    ],
    "d": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 486 to 514. Only one Vigil per Paladin may be active in each party.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 50",
    "id": 1311590,
@@ -28440,7 +28448,7 @@
   "Paladin|Light's Vigil|Rank 3": {
    "l": [
     [
-     "1,072 Mana",
+     "1,070 Mana",
      "40 yd range"
     ],
     [
@@ -28450,7 +28458,7 @@
    ],
    "d": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 684 to 724. Only one Vigil per Paladin may be active in each party.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 60",
    "id": 1311595,
@@ -28469,9 +28477,9 @@
      ""
     ]
    ],
-   "d": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 380, your Flash of Light by up to 221, and your Holy Shock by up to 380. Only one Oath of Light may be sworn by the Paladin at any one time.",
+   "d": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 350, and your Holy Shock by up to 600. Only one Oath of Light may be sworn by the Paladin at any one time.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 25",
    "id": 1328548,
@@ -31434,15 +31442,24 @@
      ""
     ]
    ],
-   "d": "Heals your pet 20 health every second while you focus. Lasts 5 sec.",
+   "d": "Heals your pet 25 health every second while you focus. Lasts 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 12",
    "id": 136,
-   "co": "14% of spell power (per tick)",
+   "co": "17.5% of spell power (per tick)",
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Heals your pet 20 health every second while you focus. Lasts 5 sec.",
+   "cc": "14% of spell power (per tick)",
+   "cl": [
+    [
+     "scales with 14% of spell power (per tick)",
+     ""
+    ]
+   ]
   },
   "Hunter|Mend Pet|Rank 2": {
    "l": [
@@ -31455,15 +31472,24 @@
      ""
     ]
    ],
-   "d": "Heals your pet 38 health every second while you focus. Lasts 5 sec.",
+   "d": "Heals your pet 48 health every second while you focus. Lasts 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 20",
    "id": 3111,
-   "co": "20% of spell power (per tick)",
+   "co": "25% of spell power (per tick)",
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Heals your pet 38 health every second while you focus. Lasts 5 sec.",
+   "cc": "20% of spell power (per tick)",
+   "cl": [
+    [
+     "scales with 20% of spell power (per tick)",
+     ""
+    ]
+   ]
   },
   "Hunter|Mend Pet|Rank 3": {
    "l": [
@@ -31476,15 +31502,24 @@
      ""
     ]
    ],
-   "d": "Heals your pet 68 health every second while you focus. Lasts 5 sec.",
+   "d": "Heals your pet 85 health every second while you focus. Lasts 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 28",
    "id": 3661,
-   "co": "20% of spell power (per tick)",
+   "co": "25% of spell power (per tick)",
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Heals your pet 68 health every second while you focus. Lasts 5 sec.",
+   "cc": "20% of spell power (per tick)",
+   "cl": [
+    [
+     "scales with 20% of spell power (per tick)",
+     ""
+    ]
+   ]
   },
   "Hunter|Mend Pet|Rank 4": {
    "l": [
@@ -31497,15 +31532,24 @@
      ""
     ]
    ],
-   "d": "Heals your pet 103 health every second while you focus. Lasts 5 sec.",
+   "d": "Heals your pet 129 health every second while you focus. Lasts 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 36",
    "id": 3662,
-   "co": "20% of spell power (per tick)",
+   "co": "25% of spell power (per tick)",
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Heals your pet 103 health every second while you focus. Lasts 5 sec.",
+   "cc": "20% of spell power (per tick)",
+   "cl": [
+    [
+     "scales with 20% of spell power (per tick)",
+     ""
+    ]
+   ]
   },
   "Hunter|Mend Pet|Rank 5": {
    "l": [
@@ -31518,15 +31562,24 @@
      ""
     ]
    ],
-   "d": "Heals your pet 142 health every second while you focus. Lasts 5 sec.",
+   "d": "Heals your pet 178 health every second while you focus. Lasts 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 44",
    "id": 13542,
-   "co": "20% of spell power (per tick)",
+   "co": "25% of spell power (per tick)",
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Heals your pet 142 health every second while you focus. Lasts 5 sec.",
+   "cc": "20% of spell power (per tick)",
+   "cl": [
+    [
+     "scales with 20% of spell power (per tick)",
+     ""
+    ]
+   ]
   },
   "Hunter|Mend Pet|Rank 6": {
    "l": [
@@ -31539,15 +31592,24 @@
      ""
     ]
    ],
-   "d": "Heals your pet 189 health every second while you focus. Lasts 5 sec.",
+   "d": "Heals your pet 236 health every second while you focus. Lasts 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 52",
    "id": 13543,
-   "co": "20% of spell power (per tick)",
+   "co": "25% of spell power (per tick)",
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Heals your pet 189 health every second while you focus. Lasts 5 sec.",
+   "cc": "20% of spell power (per tick)",
+   "cl": [
+    [
+     "scales with 20% of spell power (per tick)",
+     ""
+    ]
+   ]
   },
   "Hunter|Mend Pet|Rank 7": {
    "l": [
@@ -31560,15 +31622,24 @@
      ""
     ]
    ],
-   "d": "Heals your pet 245 health every second while you focus. Lasts 5 sec.",
+   "d": "Heals your pet 306 health every second while you focus. Lasts 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 60",
    "id": 13544,
-   "co": "20% of spell power (per tick)",
+   "co": "25% of spell power (per tick)",
    "sc": "Nature",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Heals your pet 245 health every second while you focus. Lasts 5 sec.",
+   "cc": "20% of spell power (per tick)",
+   "cl": [
+    [
+     "scales with 20% of spell power (per tick)",
+     ""
+    ]
+   ]
   },
   "Hunter|Revive Pet|": {
    "l": [
@@ -41541,9 +41612,9 @@
      "12 sec cooldown"
     ]
    ],
-   "d": "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 266 healing to an ally, instantly and every 1 sec for 2 sec.",
+   "d": "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 259 healing to an ally, instantly and every 1 sec for 2 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 30",
    "id": 402174,
@@ -41567,9 +41638,9 @@
      "12 sec cooldown"
     ]
    ],
-   "d": "Launches a volley of holy light at the target, causing 52 Holy damage to an enemy, or 416 healing to an ally, instantly and every 1 sec for 2 sec.",
+   "d": "Launches a volley of holy light at the target, causing 52 Holy damage to an enemy, or 408 healing to an ally, instantly and every 1 sec for 2 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 40",
    "id": 1240720,
@@ -41592,9 +41663,9 @@
      "12 sec cooldown"
     ]
    ],
-   "d": "Launches a volley of holy light at the target, causing 71 Holy damage to an enemy, or 558 healing to an ally, instantly and every 1 sec for 2 sec.",
+   "d": "Launches a volley of holy light at the target, causing 71 Holy damage to an enemy, or 547 healing to an ally, instantly and every 1 sec for 2 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 50",
    "id": 1240721,
@@ -41619,7 +41690,7 @@
    ],
    "d": "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 850 healing to an ally, instantly and every 1 sec for 2 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 60",
    "id": 1316995,
@@ -41638,9 +41709,9 @@
      "3 min cooldown"
     ]
    ],
-   "d": "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec. Always applies to you as well.",
+   "d": "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 40",
    "id": 10060,
@@ -41793,14 +41864,16 @@
      "4 sec cooldown"
     ]
    ],
-   "d": "Draws on the soul of the party member to shield them, absorbing 48 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+   "d": "Draws on the soul of the party member to shield them, absorbing 62 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 6",
    "id": 17,
    "sc": "Holy",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Draws on the soul of the party member to shield them, absorbing 48 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec."
   },
   "Priest|Power Word: Shield|Rank 2": {
    "l": [
@@ -41813,9 +41886,9 @@
      "4 sec cooldown"
     ]
    ],
-   "d": "Draws on the soul of the party member to shield them, absorbing 92 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+   "d": "Draws on the soul of the party member to shield them, absorbing 120 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 12",
    "id": 592,
@@ -41835,9 +41908,9 @@
      "4 sec cooldown"
     ]
    ],
-   "d": "Draws on the soul of the party member to shield them, absorbing 162 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+   "d": "Draws on the soul of the party member to shield them, absorbing 210 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 18",
    "id": 600,
@@ -41857,9 +41930,9 @@
      "4 sec cooldown"
     ]
    ],
-   "d": "Draws on the soul of the party member to shield them, absorbing 236 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+   "d": "Draws on the soul of the party member to shield them, absorbing 307 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 24",
    "id": 3747,
@@ -41879,9 +41952,9 @@
      "4 sec cooldown"
     ]
    ],
-   "d": "Draws on the soul of the party member to shield them, absorbing 302 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+   "d": "Draws on the soul of the party member to shield them, absorbing 393 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 30",
    "id": 6065,
@@ -41901,9 +41974,9 @@
      "4 sec cooldown"
     ]
    ],
-   "d": "Draws on the soul of the party member to shield them, absorbing 381 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+   "d": "Draws on the soul of the party member to shield them, absorbing 495 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 36",
    "id": 6066,
@@ -41923,9 +41996,9 @@
      "4 sec cooldown"
     ]
    ],
-   "d": "Draws on the soul of the party member to shield them, absorbing 485 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+   "d": "Draws on the soul of the party member to shield them, absorbing 582 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 42",
    "id": 10898,
@@ -41945,9 +42018,9 @@
      "4 sec cooldown"
     ]
    ],
-   "d": "Draws on the soul of the party member to shield them, absorbing 608 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+   "d": "Draws on the soul of the party member to shield them, absorbing 699 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 48",
    "id": 10899,
@@ -41967,9 +42040,9 @@
      "4 sec cooldown"
     ]
    ],
-   "d": "Draws on the soul of the party member to shield them, absorbing 768 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
+   "d": "Draws on the soul of the party member to shield them, absorbing 822 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 54",
    "id": 10900,
@@ -50707,7 +50780,7 @@
    ],
    "d": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 110 mana every 3 seconds to group members within 30 yards.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 25",
    "id": 16190,
@@ -50748,7 +50821,7 @@
    ],
    "d": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 166 mana every 3 seconds to group members within 30 yards.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 38",
    "id": 17354,
@@ -50788,7 +50861,7 @@
    ],
    "d": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 246 mana every 3 seconds to group members within 30 yards.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 48",
    "id": 17359,
@@ -50828,7 +50901,7 @@
    ],
    "d": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 363 mana every 3 seconds to group members within 30 yards.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 58",
    "id": 1325256,
@@ -50912,7 +50985,7 @@
    ],
    "d": "Heals a friendly target for 445 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 40",
    "id": 408521,
@@ -50934,7 +51007,7 @@
    ],
    "d": "Heals a friendly target for 575 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 50",
    "id": 1239242,
@@ -50955,7 +51028,7 @@
    ],
    "d": "Heals a friendly target for 805 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%.",
    "s": "beta",
-   "src": "game client 1.60.1.70755, Blizzard's notes 2026-12-12",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-15",
    "r": "",
    "lv": "Learned at level 60",
    "id": 1239243,
@@ -52531,14 +52604,16 @@
      ""
     ]
    ],
-   "d": "Absorbs 120 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+   "d": "Absorbs 144 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 20",
    "id": 1463,
    "sc": "Arcane",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Absorbs 120 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min."
   },
   "Mage|Mana Shield|Rank 2": {
    "l": [
@@ -52551,14 +52626,16 @@
      ""
     ]
    ],
-   "d": "Absorbs 210 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+   "d": "Absorbs 252 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 28",
    "id": 8494,
    "sc": "Arcane",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Absorbs 210 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min."
   },
   "Mage|Mana Shield|Rank 3": {
    "l": [
@@ -52571,14 +52648,16 @@
      ""
     ]
    ],
-   "d": "Absorbs 300 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+   "d": "Absorbs 360 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 36",
    "id": 8495,
    "sc": "Arcane",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Absorbs 300 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min."
   },
   "Mage|Mana Shield|Rank 4": {
    "l": [
@@ -52591,14 +52670,16 @@
      ""
     ]
    ],
-   "d": "Absorbs 390 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+   "d": "Absorbs 468 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 44",
    "id": 10191,
    "sc": "Arcane",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Absorbs 390 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min."
   },
   "Mage|Mana Shield|Rank 5": {
    "l": [
@@ -52611,14 +52692,16 @@
      ""
     ]
    ],
-   "d": "Absorbs 480 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
+   "d": "Absorbs 518 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 52",
    "id": 10192,
    "sc": "Arcane",
-   "cs": "same"
+   "cs": "changed",
+   "ck": "n",
+   "cd": "Absorbs 480 physical damage, draining mana instead. Drains 2 mana per damage absorbed. Lasts 1 min."
   },
   "Mage|Mana Shield|Rank 6": {
    "l": [
@@ -53478,9 +53561,9 @@
      "30 sec cooldown"
     ]
    ],
-   "d": "Absorbs 162 Fire damage. Lasts 30 sec.",
+   "d": "Absorbs 211 Fire damage. Lasts 30 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 20",
    "id": 543,
@@ -53500,9 +53583,9 @@
      "30 sec cooldown"
     ]
    ],
-   "d": "Absorbs 285 Fire damage. Lasts 30 sec.",
+   "d": "Absorbs 369 Fire damage. Lasts 30 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 30",
    "id": 8457,
@@ -53522,9 +53605,9 @@
      "30 sec cooldown"
     ]
    ],
-   "d": "Absorbs 463 Fire damage. Lasts 30 sec.",
+   "d": "Absorbs 602 Fire damage. Lasts 30 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 40",
    "id": 8458,
@@ -53544,9 +53627,9 @@
      "30 sec cooldown"
     ]
    ],
-   "d": "Absorbs 668 Fire damage. Lasts 30 sec.",
+   "d": "Absorbs 768 Fire damage. Lasts 30 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 50",
    "id": 10223,
@@ -54889,9 +54972,9 @@
      "30 sec cooldown"
     ]
    ],
-   "d": "Absorbs 162 Frost damage. Lasts 30 sec.",
+   "d": "Absorbs 211 Frost damage. Lasts 30 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 22",
    "id": 6143,
@@ -54911,9 +54994,9 @@
      "30 sec cooldown"
     ]
    ],
-   "d": "Absorbs 284 Frost damage. Lasts 30 sec.",
+   "d": "Absorbs 369 Frost damage. Lasts 30 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 32",
    "id": 8461,
@@ -54933,9 +55016,9 @@
      "30 sec cooldown"
     ]
    ],
-   "d": "Absorbs 463 Frost damage. Lasts 30 sec.",
+   "d": "Absorbs 602 Frost damage. Lasts 30 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 42",
    "id": 8462,
@@ -54955,9 +55038,9 @@
      "30 sec cooldown"
     ]
    ],
-   "d": "Absorbs 668 Frost damage. Lasts 30 sec.",
+   "d": "Absorbs 768 Frost damage. Lasts 30 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 52",
    "id": 10177,
@@ -55355,9 +55438,9 @@
      "30 sec cooldown"
     ]
    ],
-   "d": "Shield yourself, absorbing 447 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+   "d": "Shield yourself, absorbing 537 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 40",
    "id": 11426,
@@ -55378,9 +55461,9 @@
      "30 sec cooldown"
     ]
    ],
-   "d": "Shield yourself, absorbing 561 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+   "d": "Shield yourself, absorbing 672 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 46",
    "id": 13031,
@@ -55400,9 +55483,9 @@
      "30 sec cooldown"
     ]
    ],
-   "d": "Shield yourself, absorbing 692 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+   "d": "Shield yourself, absorbing 762 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 52",
    "id": 13032,
@@ -56582,9 +56665,9 @@
      ""
     ]
    ],
-   "d": "Transfers 10 health every 1 second from the target to the caster. Lasts 5 sec.",
+   "d": "Transfers 12 health every 1 second from the target to the caster. Lasts 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 14",
    "id": 689,
@@ -56612,9 +56695,9 @@
      ""
     ]
    ],
-   "d": "Transfers 14 health every 1 second from the target to the caster. Lasts 5 sec.",
+   "d": "Transfers 17 health every 1 second from the target to the caster. Lasts 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 22",
    "id": 699,
@@ -56635,9 +56718,9 @@
      ""
     ]
    ],
-   "d": "Transfers 22 health every 1 second from the target to the caster. Lasts 5 sec.",
+   "d": "Transfers 26 health every 1 second from the target to the caster. Lasts 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 30",
    "id": 709,
@@ -56658,9 +56741,9 @@
      ""
     ]
    ],
-   "d": "Transfers 28 health every 1 second from the target to the caster. Lasts 5 sec.",
+   "d": "Transfers 34 health every 1 second from the target to the caster. Lasts 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 38",
    "id": 7651,
@@ -56681,9 +56764,9 @@
      ""
     ]
    ],
-   "d": "Transfers 39 health every 1 second from the target to the caster. Lasts 5 sec.",
+   "d": "Transfers 43 health every 1 second from the target to the caster. Lasts 5 sec.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-11",
    "r": "",
    "lv": "Learned at level 46",
    "id": 11699,
@@ -57380,9 +57463,9 @@
      ""
     ]
    ],
-   "d": "Creates a Minor Healthstone that can be used to instantly restore 120 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+   "d": "Creates a Minor Healthstone that can be used to instantly restore 150 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 10",
    "id": 6201,
@@ -57407,9 +57490,9 @@
      ""
     ]
    ],
-   "d": "Creates a Lesser Healthstone that can be used to instantly restore 300 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+   "d": "Creates a Lesser Healthstone that can be used to instantly restore 375 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 22",
    "id": 6202,
@@ -57434,9 +57517,9 @@
      ""
     ]
    ],
-   "d": "Creates a Healthstone that can be used to instantly restore 600 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+   "d": "Creates a Healthstone that can be used to instantly restore 750 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 34",
    "id": 5699,
@@ -57460,9 +57543,9 @@
      ""
     ]
    ],
-   "d": "Creates a Greater Healthstone that can be used to instantly restore 960 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+   "d": "Creates a Greater Healthstone that can be used to instantly restore 1,200 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 46",
    "id": 11729,
@@ -57487,9 +57570,9 @@
      ""
     ]
    ],
-   "d": "Creates a Major Healthstone that can be used to instantly restore 1,440 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+   "d": "Creates a Major Healthstone that can be used to instantly restore 1,800 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 58",
    "id": 11730,
@@ -57997,9 +58080,9 @@
      ""
     ]
    ],
-   "d": "Gives 12 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+   "d": "Gives 15 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 12",
    "id": 755,
@@ -58019,9 +58102,9 @@
      ""
     ]
    ],
-   "d": "Gives 24 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+   "d": "Gives 30 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 20",
    "id": 3698,
@@ -58041,9 +58124,9 @@
      ""
     ]
    ],
-   "d": "Gives 43 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+   "d": "Gives 54 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 28",
    "id": 3699,
@@ -58063,9 +58146,9 @@
      ""
     ]
    ],
-   "d": "Gives 64 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+   "d": "Gives 80 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 36",
    "id": 3700,
@@ -58095,9 +58178,9 @@
      ""
     ]
    ],
-   "d": "Gives 89 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+   "d": "Gives 111 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 44",
    "id": 11693,
@@ -58127,9 +58210,9 @@
      ""
     ]
    ],
-   "d": "Gives 119 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+   "d": "Gives 149 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 52",
    "id": 11694,
@@ -58159,9 +58242,9 @@
      ""
     ]
    ],
-   "d": "Gives 153 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+   "d": "Gives 191 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
    "s": "beta",
-   "src": "game client 1.60.1.70755",
+   "src": "game client 1.60.1.70755, server hotfix 2026-12-08",
    "r": "",
    "lv": "Learned at level 60",
    "id": 11695,
@@ -66956,7 +67039,7 @@
      ],
      [
       "Touch of the Grave",
-      "Your spells and attacks with a damage part have a chance (30% for casters, 20% for Paladins, Rogues and Warriors) to drain Health from the target, up to 5% of your maximum Health. 15 sec internal cooldown. Does not break crowd control.",
+      "Your spells and attacks with a damage part have a chance (30% for casters, 20% for Paladins, Rogues and Warriors) to drain Health from the target, dealing up to 4% of your maximum Health and healing you for up to 5%. 15 sec internal cooldown. Does not break crowd control.",
       "spell_shadow_fingerofdeath"
      ]
     ]

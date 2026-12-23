@@ -786,6 +786,18 @@ def fin_beta_page():
 # Van 22-10: «una sección de cosas nuevas a medias, así no liamos a la gente». Todo lo que no está confirmado del todo, con su etiqueta.
 # Fuentes: pódcast oficial 5 (22-10), anuncios de Blizzard y guías que sacan datos de la beta. Al confirmarse algo, sale de aquí y va a su página.
 A_MEDIAS = [  # (nivel, icono, título, texto, fuente)
+    ('juego', 'inv_potion_83', 'Aceites y consumibles: sin poder de hechizo en efectos de arma',
+     'Según Wowhead, los arreglos del martes 22 quitan el coeficiente de poder de hechizo a varios efectos que saltan al golpear cuerpo a cuerpo (o con el disparo del cazador): Shadow Oil, Dragonbreath Chili, Frost Oil y Arcane Infused Gem, y también a efectos de objetos y bonificaciones de set como Venomhide Poison, Lightning Shield, Zulian Slice, Serpent\'s Hiss o Chain Lightning. El objetivo parece ser que chamanes de mejora, paladines de protección y de reprensión ya no se beneficien de forma desigual, ni de pociones de poder de hechizo, en ataques que no son de hechizo. No hay nota oficial con la lista.',
+     'Visto en el juego (Wowhead)'),
+    ('juego', 'inv_misc_note_01', 'Arcanum of Rapidity: ahora da un 1 % de celeridad también a los lanzadores',
+     'Según Wowhead, este encantamiento de casco y piernas (sale de la Libram of Rapidity) decía dar celeridad, pero solo subía la velocidad de ataque cuerpo a cuerpo y a distancia. Tras los últimos arreglos pone «Haste +1%» y sube también la velocidad de hechizo, así que pasa a ser muy buena opción para lanzadores. No hay nota oficial.',
+     'Visto en el juego (Wowhead)'),
+    ('juego', 'inv_misc_coin_01', 'Dire Maul Tributo: el pícaro ya no puede dejar a Cho\'Rush dormido',
+     'Según Wowhead, con el reinicio semanal del martes 22 Cho\'Rush the Observer es inmune a Agitar (Sap). Los pícaros hacían la mazmorra en solitario, sigilosos hasta el rey Gordok, por unos 100-150 de oro por hora; ahora recibirán mucho más daño y quizá interrupciones. También se ha visto a Warder Stilgiss, en Profundidades de Roca Negra, inmune a Agitar. Es lo visto en el juego, no una nota oficial.',
+     'Visto en el juego (Wowhead)'),
+    ('juego', 'ability_mount_ridingelekk', 'Montura rara de Hyjal Summit: ahora se llama Mossmane Groverunner',
+     'Según Wowhead, la montura rara que puede soltar el último jefe de Hyjal Summit (el Rey Salvaje) se llamaba Gray Druid Moose Mount, un nombre que parecía provisional, y ya figura como Mossmane Groverunner. Con los nerfeos de la banda cada vez más hermandades llegan a ese jefe. Esta semana la misión semanal de oro pide completar Stratholme (vivo y no muerto) y Scholomance, donde caen el casco y los pantalones del Tier 0 de la cadena 0.5.',
+     'Visto en el juego (Wowhead)'),
     ('juego', 'inv_misc_coin_02', 'Otra granja de oro del mago, retocada: Shaper\'s Terrace',
      'Según Wowhead, tras arreglar la semana pasada la granja de Bastión Krol\'dok, muchos magos se pasaron a Shaper\'s Terrace, donde saltaban un cristal verde cerca del último jefe para que los enemigos dieran toda la vuelta, y se sacaban unos 150-180 de oro o más por hora. Con los últimos arreglos los Lashers ya lanzan Poison Bolt y se habla de otros enemigos con ataques a distancia, así que esa granja ya no funciona igual. No hay nota oficial con el detalle.',
      'Visto en el juego (Wowhead)'),
